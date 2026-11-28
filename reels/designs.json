@@ -3,6 +3,46 @@
  "entries": [
   {
    "date": "2026-11-28",
+   "episode": "035-permit-keys-guns",
+   "scene": "loot",
+   "variant": "wreck: a wrecked wooden boat at sea, a deck hatch opens with a gold glow, a gold pistol rises with a name card",
+   "new": true,
+   "note": "new scene type 'loot' (modes wreck / beach / shared) with gold gun icons"
+  },
+  {
+   "date": "2026-11-28",
+   "episode": "035-permit-keys-guns",
+   "scene": "loot",
+   "variant": "beach: night sandbar, a smuggler's boat beached on its side, a flashlight cone sweeps and lands on a gold shotgun with a glint, name card",
+   "new": true,
+   "note": "second mode"
+  },
+  {
+   "date": "2026-11-28",
+   "episode": "035-permit-keys-guns",
+   "scene": "loot",
+   "variant": "shared: two portraits each get both gold guns dropped in under them, YOURS FOR GOOD stamp",
+   "new": true,
+   "note": "third mode"
+  },
+  {
+   "date": "2026-11-28",
+   "episode": "035-permit-keys-guns",
+   "scene": "location",
+   "variant": "neon",
+   "new": false,
+   "note": "last location episodes used hud (031) and paper + gps (030)"
+  },
+  {
+   "date": "2026-11-28",
+   "episode": "035-permit-keys-guns",
+   "scene": "location",
+   "variant": "radar",
+   "new": false,
+   "note": "second map: sail north to the next island"
+  },
+  {
+   "date": "2026-11-28",
    "episode": "034-missing-persons-softlock",
    "scene": "switchwheel",
    "variant": "lock: side-case card with COMPLETE stamp and chapter chip, character wheel opens, one portrait greys under a padlock, selector bounces red, STORY bar stops",
