@@ -856,13 +856,32 @@ export type SwitchwheelScene = Base & {
   ar?: string;
 };
 
+// Loot found at a spot, drawn (times in seconds into the scene). wreck: a hatch on a wrecked boat
+// opens (`openAt`) and a gold gun rises with its name card (`itemAt`). beach: a flashlight sweeps a
+// sandbar by a beached boat and lands on a gold gun (`itemAt`). shared: two portraits get every gun
+// in `items` (`itemAt`), then a stamp (`stampAt`).
+export type LootScene = Base & {
+  type: 'loot';
+  step: string;
+  label: string;
+  mode: 'wreck' | 'beach' | 'shared';
+  openAt?: number;
+  itemAt?: number;
+  item?: {name: string; sub?: string; kind: 'pistol' | 'shotgun'};
+  items?: ('pistol' | 'shotgun')[];
+  people?: [string, string][]; // [name, colour], default Jason and Lucia
+  stampAt?: number;
+  stampText?: string; // default "YOURS FOR GOOD"
+  ar?: string;
+};
+
 export type Scene =
   | PhotosScene | ConsolesScene | ChainScene | AppScene | BoostScene | AltScene
   | HookScene | LocationScene | TimeScene | TriggerScene | TwistScene | RewardScene | CtaScene
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene;
 
 export type Sfx = {src: string; at: number; volume?: number};
 
