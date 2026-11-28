@@ -2073,7 +2073,11 @@
    "hook": "reel",
    "instagram": "6b0b27b9c2c05b6cf4954781",
    "instagram_at": "2026-11-28T19:13:07+00:00",
-   "instagram_title": "Don't finish this GTA 6 side case early 🔒"
+   "instagram_title": "Don't finish this GTA 6 side case early 🔒",
+   "status": "error",
+   "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+   "instagram_status": "sent",
+   "instagram_link": "https://www.instagram.com/reel/DgS-pEIhBKp/"
   }
  },
  "skipped": {
