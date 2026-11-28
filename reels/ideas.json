@@ -3270,5 +3270,119 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-11-28",
+  "wake_up": "22:41 UTC",
+  "ideas": [
+   {
+    "format": "SECRET FILE",
+    "idea": "Two free unique guns on one boat trip to the Permit Keys: the silenced Assassin Nipper .38 in a wrecked boat on the southeastern island, the Smuggler Gorse 425 shotgun beside an abandoned smuggler's boat on the northernmost island; unique variants stay yours for good, for both Jason and Lucia",
+    "demand": 7,
+    "payoff": 8,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 6,
+    "confidence": 8,
+    "score": 7.2,
+    "chosen": "035-permit-keys-guns",
+    "why_not": null,
+    "sources": [
+     "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
+     "https://www.gtabase.com/gta-6/weapons/assassin-nipper-38",
+     "https://beebom.com/gta-6-secret-silenced-pistol-location/",
+     "https://beebom.com/gta-6-smuggler-gorse-425-shotgun-location-stats/",
+     "https://gamerant.com/gta-6-how-get-smuggler-gorse-425-shotgun-legendary/",
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-assassin-pistol-smuggler-shotgun-locations/",
+     "https://gta6.house/library/weapons/assassin-nipper-38",
+     "https://gamesfuze.com/guides/how-to-get-legendary-weapons-in-gta-6-early/",
+     "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/"
+    ],
+    "note": "Earlier the Nipper alone was under the gate; now its spot agrees across five guides and the pair has a stronger ending. Not said: the hatch, the direction from Key Lento or Mile Zero, '425', the chapter."
+   },
+   {
+    "format": "SECRET FILE",
+    "idea": "Kingfishers Laird 350 sniper at the Manatee Motel south of Hamlet",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 6,
+    "fresh": 5,
+    "visual": 6,
+    "confidence": 7,
+    "score": 6.5,
+    "chosen": null,
+    "why_not": "the manual studio already made the Manatee Motel (m142-tiger-motel)",
+    "sources": [
+     "https://gta6.house/library/weapons/kingfishers-laird-350-sniper",
+     "https://howtovideogame.com/gta-6-kingfishers-laird-350/"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "idea": "Hunter's Laird 350 from a roadside incident near Hamlet; Kingfisher W-22 at the Kingfisher Compound, Grassrivers",
+    "demand": 6,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 6,
+    "visual": 5,
+    "confidence": 5,
+    "score": 5.8,
+    "chosen": null,
+    "why_not": "confidence 5: one guide",
+    "sources": [
+     "https://gamesfuze.com/guides/how-to-get-legendary-weapons-in-gta-6-early/"
+    ]
+   },
+   {
+    "format": "GTA 6 NEWS",
+    "idea": "A Naughty Dog director compares GTA VI's graphics to a Bugatti Veyron (Nov 28)",
+    "demand": 4,
+    "payoff": 4,
+    "retention": 4,
+    "fresh": 6,
+    "visual": 4,
+    "confidence": 6,
+    "score": 4.5,
+    "chosen": null,
+    "why_not": "low interest; not gameplay",
+    "sources": [
+     "https://shattered.io/gta-vi-looks-like-future-naughty-dog-barclay-19-years-nov-28/"
+    ]
+   },
+   {
+    "format": "MONEY FILE",
+    "idea": "Money by chapter: stick-ups and gang hideouts early, bank robberies late (general guide)",
+    "demand": 7,
+    "payoff": 5,
+    "retention": 5,
+    "fresh": 3,
+    "visual": 6,
+    "confidence": 7,
+    "score": 5.7,
+    "chosen": null,
+    "why_not": "score 5.6; too general and close to episode 002",
+    "sources": [
+     "https://www.videogameschronicle.com/guide/how-to-make-money-in-gta-6/",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Kraken statue on a sunken ship (re-checked)",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 6,
+    "fresh": 7,
+    "visual": 7,
+    "confidence": 6,
+    "score": 6.7,
+    "chosen": null,
+    "why_not": "confidence 6: location disputed",
+    "sources": [
+     "https://www.dualshockers.com/gta-6-how-to-find-the-kraken/",
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/kraken-easter-egg/"
+    ]
+   }
+  ]
  }
 ]
