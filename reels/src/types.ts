@@ -895,6 +895,7 @@ export type MotelScene = Base & {
   openText?: string; // default "OPEN NOW"
   bathAt?: number;
   bathText?: string; // default "MINUS THE CHAINSAW"
+  strikeAt?: number; // when the red strike crosses the chainsaw (default just after bathAt)
   ar?: string;
 };
 

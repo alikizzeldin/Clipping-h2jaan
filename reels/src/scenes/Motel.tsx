@@ -125,7 +125,8 @@ const Room: React.FC<{s: MotelScene; frame: number}> = ({s, frame}) => {
   const inn = pop(frame, 2, 12, 0.6, 160);
   const swing = interpolate(frame, [openAt, openAt + 14], [0, 1], {...clamp, easing: (t) => 1 - Math.pow(1 - t, 3)});
   const bath = pop(frame, bathAt, 11, 0.55, 180);
-  const strike = interpolate(frame, [bathAt + 10, bathAt + 18], [0, 1], clamp);
+  const strikeAt = s.strikeAt !== undefined ? sec(s.strikeAt) : bathAt + 10;
+  const strike = interpolate(frame, [strikeAt, strikeAt + 8], [0, 1], clamp);
   const DX = 540;
   const DY = 820;
   const DW = 340;

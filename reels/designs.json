@@ -2,6 +2,46 @@
  "about": "One entry per scene that uses a variant or a new design. Studios read it to avoid repeating a variant used by either of the last two episodes with that scene (PLAYBOOK step 6¾).",
  "entries": [
   {
+   "date": "2026-11-29",
+   "episode": "036-scarface-little-friend",
+   "scene": "motel",
+   "variant": "hall: blueprint floor plan of the upstairs corridor, a walker dot reaches the first door (red LOCKED padlock), near stairs crossed out, dashed route to the far stairwell with EXIT HERE",
+   "new": true,
+   "note": "new scene type 'motel' (modes hall / room)"
+  },
+  {
+   "date": "2026-11-29",
+   "episode": "036-scarface-little-friend",
+   "scene": "motel",
+   "variant": "room: a motel door swings open in 3D on a dark room (OPEN NOW), a bathroom card with a bloody shower curtain and a chainsaw struck through on cue",
+   "new": true,
+   "note": "second mode; door swing checked in a real video render"
+  },
+  {
+   "date": "2026-11-29",
+   "episode": "036-scarface-little-friend",
+   "scene": "loot",
+   "variant": "floor: a gold SMG spins down onto a patterned motel carpet with a glint and a name card",
+   "new": true,
+   "note": "new fourth mode of the loot scene (and an SMG icon); 035 used wreck/beach/shared"
+  },
+  {
+   "date": "2026-11-29",
+   "episode": "036-scarface-little-friend",
+   "scene": "location",
+   "variant": "gps",
+   "new": false,
+   "note": "last location episodes used neon + radar (035) and hud (031)"
+  },
+  {
+   "date": "2026-11-29",
+   "episode": "036-scarface-little-friend",
+   "scene": "twist",
+   "variant": "blackout, typed OUTSIDE…, slam AMBUSH / IN THE STREET",
+   "new": false,
+   "note": "last used by 027 and 028"
+  },
+  {
    "date": "2026-11-28",
    "episode": "035-permit-keys-guns",
    "scene": "loot",

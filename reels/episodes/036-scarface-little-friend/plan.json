@@ -1,0 +1,394 @@
+{
+ "episode": 36,
+ "kind": "easter-egg",
+ "topic": "Scarface motel scene: at a motel in Ocean Beach around noon the first room upstairs is locked; leave by the far stairwell and a Scarface-style ambush plays out in the street; back at the door it's open, the bathroom nods to the chainsaw scene, and the Little Friend W-10 SMG is on the floor",
+ "title": {
+  "en": "Rockstar hid a Scarface scene in GTA 6 🔫",
+  "ar": "روكستار خبّت مشهد سكارفيس في GTA 6 🔫"
+ },
+ "summary": "Rockstar hid a Scarface scene in GTA 6. Go to a motel in Ocean Beach around noon. The first room upstairs is locked: leave by the far stairwell, not the one you came up, and a Scarface-style ambush plays out in the street. Go back to that door and it's open: the bathroom nods to the chainsaw scene, minus the chainsaw, and on the floor is the Little Friend SMG.",
+ "summary_ar": "روكستار خبّت مشهد من سكارفيس في GTA 6. روح لموتيل في أوشن بيتش وقت الظهر. أول غرفة فوق مقفلة: اطلع من الدرج اللي في آخر الممر، مو الدرج اللي طلعت منه، وبيصير كمين على طريقة سكارفيس في الشارع. ارجع للباب وبتلقاه مفتوح: الحمّام يذكّرك بمشهد المنشار، بدون المنشار، وعلى الأرض رشاش Little Friend.",
+ "keywords": [
+  "GTA6",
+  "GTA6EasterEgg",
+  "GTA6Scarface",
+  "GTA6Secrets",
+  "GTA6Weapons",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 8,
+  "payoff": 8,
+  "retention": 8,
+  "fresh": 7,
+  "visual": 7,
+  "confidence": 7,
+  "score": 7.7
+ },
+ "sources": [
+  "https://www.gtaboom.com/gta-6-scarface-easter-egg-little-friend-w10-be00",
+  "https://gamerant.com/gta-6-scarface-tony-montana-little-friend-smg-location-easter-egg/",
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/scarface/",
+  "https://rockstarintel.com/how-to-find-the-gta-vi-scarface-easter-egg-unlock-a-special-weapon/",
+  "https://www.vice.com/en/article/gta-6-scarface-easter-egg-little-friend-smg/",
+  "https://gta6.house/guides/gta-6-scarface-easter-egg-little-friend-smg",
+  "https://gta6bugs.com/easter-eggs/scarface-chainsaw-motel-sunlite-motel-ocean-beach"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 14.0,
+     "dur": 3.6,
+     "x": 900
+    }
+   ]
+  },
+  "map": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 26.0,
+     "dur": 3.2,
+     "x": 760
+    }
+   ]
+  },
+  "hall": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 8.6,
+     "dur": 5.9,
+     "x": 500
+    }
+   ]
+  },
+  "ambush": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 6.0,
+     "dur": 3.6,
+     "x": 900
+    }
+   ]
+  },
+  "room": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/93/clip_01M7RP0WZYS0W8VVWWZ4CR5M7B/playlist.m3u8",
+     "channel": "adinross",
+     "start": 17.4,
+     "dur": 6.8,
+     "x": 760
+    }
+   ]
+  },
+  "floor": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 12.6,
+     "dur": 3.4,
+     "x": 500
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 20.0,
+     "dur": 3.8,
+     "x": 900
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "mystery",
+  "bpm": 100,
+  "seed": 361,
+  "drop": 3.52,
+  "break": 12.52,
+  "back": 14.08,
+  "outro": 26.16
+ },
+ "reel": {
+  "series": "EASTER EGG",
+  "episode": 36,
+  "duration": 29.9,
+  "musicVolume": 0.42,
+  "style": "leonida-sports-night",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 3.52,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "night",
+     "dim": 0.35,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "EASTER EGG",
+    "kicker": "ROCKSTAR HID A",
+    "title": [
+     "SCARFACE",
+     "SCENE"
+    ],
+    "color": "red",
+    "tag": "…in GTA 6",
+    "tagAt": 2.0,
+    "ar": "روكستار خبّت مشهد سكارفيس"
+   },
+   {
+    "type": "location",
+    "from": 3.52,
+    "to": 6.64,
+    "style": "gps",
+    "broll": {
+     "src": "map",
+     "grade": "warm",
+     "dim": 0.3,
+     "zoom": [
+      1.02,
+      1.1
+     ]
+    },
+    "step": "01",
+    "label": "THE MOTEL",
+    "place": "VICE CITY",
+    "target": "OCEAN BEACH MOTEL",
+    "direction": "AT NOON",
+    "region": "OCEAN BEACH",
+    "ar": "موتيل في أوشن بيتش… وقت الظهر"
+   },
+   {
+    "type": "motel",
+    "from": 6.64,
+    "to": 12.52,
+    "broll": {
+     "src": "hall",
+     "grade": "warm",
+     "dim": 0.3
+    },
+    "step": "02",
+    "label": "UPSTAIRS",
+    "mode": "hall",
+    "lockAt": 1.36,
+    "exitAt": 2.88,
+    "ar": "الغرفة مقفلة… اطلع من الدرج البعيد"
+   },
+   {
+    "type": "twist",
+    "from": 12.52,
+    "to": 16.08,
+    "broll": {
+     "src": "ambush",
+     "grade": "night",
+     "dim": 0.4
+    },
+    "pre": "OUTSIDE…",
+    "slamAt": 1.56,
+    "lines": [
+     {
+      "text": "AMBUSH",
+      "at": 1.56,
+      "color": "red",
+      "size": 180
+     },
+     {
+      "text": "IN THE STREET",
+      "at": 2.52,
+      "size": 110
+     }
+    ],
+    "ar": "برّا… كمين في الشارع"
+   },
+   {
+    "type": "motel",
+    "from": 16.08,
+    "to": 22.8,
+    "broll": {
+     "src": "room",
+     "grade": "warm",
+     "dim": 0.35
+    },
+    "step": "03",
+    "label": "GO BACK",
+    "mode": "room",
+    "roomNo": "1",
+    "openAt": 1.6,
+    "bathAt": 2.88,
+    "strikeAt": 5.28,
+    "ar": "ارجع… الباب صار مفتوح"
+   },
+   {
+    "type": "loot",
+    "from": 22.8,
+    "to": 26.16,
+    "broll": {
+     "src": "floor",
+     "grade": "warm",
+     "dim": 0.35
+    },
+    "step": "04",
+    "label": "ON THE FLOOR",
+    "mode": "floor",
+    "itemAt": 1.28,
+    "item": {
+     "name": "LITTLE FRIEND W-10",
+     "sub": "SMG · SCARFACE NOD",
+     "kind": "smg"
+    },
+    "ar": "وعلى الأرض… رشاش Little Friend"
+   },
+   {
+    "type": "cta",
+    "from": 26.16,
+    "to": 29.9,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "night",
+     "dim": 0.25
+    },
+    "line1": "A new GTA 6 secret",
+    "line2": "every day",
+    "button": "FOLLOW @GTA6FIED",
+    "ar": "تابعنا… كل يوم سر جديد في GTA 6",
+    "next": "NEXT GAME · TOMORROW"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.55
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 0.88,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 3.46,
+    "volume": 0.5
+   },
+   {
+    "src": "ping.wav",
+    "at": 5.0,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 6.58,
+    "volume": 0.5
+   },
+   {
+    "src": "error.wav",
+    "at": 8.0,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 9.52,
+    "volume": 0.4
+   },
+   {
+    "src": "ping.wav",
+    "at": 10.3,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 12.46,
+    "volume": 0.5
+   },
+   {
+    "src": "riser.wav",
+    "at": 12.8,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 14.08,
+    "volume": 0.75
+   },
+   {
+    "src": "glitch.wav",
+    "at": 14.1,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 16.02,
+    "volume": 0.5
+   },
+   {
+    "src": "tick.wav",
+    "at": 17.68,
+    "volume": 0.4
+   },
+   {
+    "src": "impact.wav",
+    "at": 18.96,
+    "volume": 0.5
+   },
+   {
+    "src": "error.wav",
+    "at": 21.36,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 22.74,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 24.24,
+    "volume": 0.7
+   },
+   {
+    "src": "trophy.wav",
+    "at": 24.3,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 26.1,
+    "volume": 0.55
+   },
+   {
+    "src": "impact.wav",
+    "at": 26.18,
+    "volume": 0.5
+   }
+  ]
+ }
+}
