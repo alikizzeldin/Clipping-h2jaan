@@ -50,6 +50,7 @@ import {Switchwheel} from './scenes/Switchwheel';
 import {Loot} from './scenes/Loot';
 import {Motel} from './scenes/Motel';
 import {Tower} from './scenes/Tower';
+import {Qrscan} from './scenes/Qrscan';
 import {Reel as ReelProps, Scene} from './types';
 import {FPS} from './theme';
 import {applyLook, look} from './looks/state';
@@ -123,6 +124,7 @@ const render = (s: Scene, words: ReelProps['words']) => {
     case 'loot': return <Loot s={s} />;
     case 'motel': return <Motel s={s} />;
     case 'tower': return <Tower s={s} />;
+    case 'qrscan': return <Qrscan s={s} />;
   }
 };
 

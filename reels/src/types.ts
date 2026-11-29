@@ -922,13 +922,38 @@ export type TowerScene = Base & {
   ar?: string;
 };
 
+// A real phone scanning a QR code off the TV, then the page it opens (times in seconds into the
+// scene). scan: the phone rises (`phoneAt`), frames the code, an OPEN LINK pill pops (`scanAt`).
+// seized: the page fills the frame, its headline types in (`headAt`), ad tiles slide in (`adsAt`),
+// a stamp lands on them (`stampAt`).
+export type QrscanScene = Base & {
+  type: 'qrscan';
+  step: string;
+  label: string;
+  mode: 'scan' | 'seized';
+  posterText?: string; // default "SCAN ME"
+  phoneText?: string; // default "YOUR REAL PHONE"
+  linkText?: string; // default "OPEN LINK"
+  phoneAt?: number;
+  scanAt?: number;
+  urlText?: string;
+  headline?: string; // default "THIS WEBSITE HAS BEEN SEIZED"
+  headAt?: number;
+  adsLabel?: string; // default "SPONSORED · AD SPACE FOR SALE"
+  ads?: string[];
+  adsAt?: number;
+  stampText?: string; // default "SHADY"
+  stampAt?: number;
+  ar?: string;
+};
+
 export type Scene =
   | PhotosScene | ConsolesScene | ChainScene | AppScene | BoostScene | AltScene
   | HookScene | LocationScene | TimeScene | TriggerScene | TwistScene | RewardScene | CtaScene
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene;
 
 export type Sfx = {src: string; at: number; volume?: number};
 
