@@ -3384,5 +3384,155 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "wake_up": "08:41 UTC",
+  "ideas": [
+   {
+    "format": "EASTER EGG",
+    "idea": "Scarface motel scene: at a motel in Ocean Beach around noon, the first room upstairs is locked; leave by the far stairwell (not the one you came up) and a Scarface-style ambush plays out in the street; go back, the door is open, a bloody chainsaw-scene bathroom, and the Little Friend W-10 SMG on the floor",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 7,
+    "visual": 7,
+    "confidence": 7,
+    "score": 7.7,
+    "chosen": "036-scarface-little-friend",
+    "why_not": null,
+    "sources": [
+     "https://www.gtaboom.com/gta-6-scarface-easter-egg-little-friend-w10-be00",
+     "https://gamerant.com/gta-6-scarface-tony-montana-little-friend-smg-location-easter-egg/",
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/scarface/",
+     "https://rockstarintel.com/how-to-find-the-gta-vi-scarface-easter-egg-unlock-a-special-weapon/",
+     "https://www.vice.com/en/article/gta-6-scarface-easter-egg-little-friend-smg/",
+     "https://gta6.house/guides/gta-6-scarface-easter-egg-little-friend-smg",
+     "https://gta6bugs.com/easter-eggs/scarface-chainsaw-motel-sunlite-motel-ocean-beach"
+    ],
+    "note": "Rejected on Nov 24-25 because the location differed; now most sources agree on an Ocean Beach motel. Not said: the motel's name (Sunlite / Atlantic / across from Sandy Muscles Gym), the exact time window (12-1, 12-2 or 12-3 PM), the gun's specs."
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Haunted St. Lucia lighthouse (Little Hardin Island) after midnight: ghost keepers fight, Frank's logbook, a sunken boat with the Cursed Knife, a ghost ship on the horizon",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 8,
+    "visual": 9,
+    "confidence": 7,
+    "score": 7.5,
+    "chosen": null,
+    "why_not": "passes (7.5); kept for a later wake-up (one reel per wake-up); timing details differ",
+    "sources": [
+     "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+     "https://gamerant.com/gta-6-ghost-ship-lighthouse-mystery-easter-egg/",
+     "https://www.gtabase.com/gta-6/weapons/cursed-knife"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "The Immortal Man: scope pedestrians from the Key Lento radio tower and one draws a finger across his throat, then hunts you; bullets don't stop him",
+    "demand": 8,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 7,
+    "visual": 8,
+    "confidence": 7,
+    "score": 7.6,
+    "chosen": null,
+    "why_not": "passes (7.6); kept for a later wake-up; shares the tower with the manual studio's SM-69 sniper episode; the '$2,000 fist fight' is one report",
+    "sources": [
+     "https://gamerant.com/gta-6-strange-demonic-npc-encounter/",
+     "https://www.gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de",
+     "https://vgtimes.com/gaming-news/175432-gta-vi-players-report-an-invulnerable-pursuer-as-a-terrifying-easter-egg.html"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Leonida's in-game 'No Paws Clause' outlaws furries (TV spot, headline, a fox-suited escape encounter)",
+    "demand": 7,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 8,
+    "visual": 7,
+    "confidence": 8,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "score 6.9; the reward is one report",
+    "sources": [
+     "https://www.thepinknews.com/2026/11/19/gta-6-furry-law/",
+     "https://www.dexerto.com/gta/gta-6-outlaws-furries-and-lets-you-help-them-escape-the-cops-3429724/"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "The Cut-off Tool (Chapter 3, Meet the Heders) opens SCOOP containers with weapons, cash and vehicles",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 6,
+    "fresh": 7,
+    "visual": 7,
+    "confidence": 7,
+    "score": 6.8,
+    "chosen": null,
+    "why_not": "score 6.8; container colour and count differ",
+    "sources": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/",
+     "https://www.sportskeeda.com/esports/gta-6-how-unlock-grinder-cut-off-tool"
+    ]
+   },
+   {
+    "format": "DON'T MISS",
+    "idea": "Tootsie the talking cow: calm her and she whispers 'Save me'; return her or set her free",
+    "demand": 7,
+    "payoff": 6,
+    "retention": 7,
+    "fresh": 8,
+    "visual": 8,
+    "confidence": 6,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "confidence 6: location and outcome differ",
+    "sources": [
+     "https://www.gfinityesports.com/article/gta-6-how-to-find-the-talking-cow-tootsie-save-her",
+     "https://howtovideogame.com/gta-6-free-tootsie/"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "idea": "Features Rockstar cut (tennis, cinema trips, crawling, furnishing) per one PC Games interview",
+    "demand": 6,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 8,
+    "visual": 5,
+    "confidence": 6,
+    "score": 6.1,
+    "chosen": null,
+    "why_not": "one interview, older than 48 h",
+    "sources": [
+     "https://www.ggrecon.com/articles/gta-6-cut-features-tennis-cinema/",
+     "https://maketecheasier.com/gta-6-cut-features-tennis-crawling-rockstar-north/"
+    ]
+   },
+   {
+    "format": "MONEY FILE",
+    "idea": "Kenton's sunken treasure dives after 'Island Dreams' (about $2,600 a haul)",
+    "demand": 7,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 7,
+    "visual": 8,
+    "confidence": 5,
+    "score": 6.4,
+    "chosen": null,
+    "why_not": "confidence 5: payouts differ widely",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
+     "https://www.slashgear.com/2322274/gta-6-how-to-make-money-early-underwater-shipwreck-treasure-dives-locations/"
+    ]
+   }
+  ]
  }
 ]
