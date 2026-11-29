@@ -3647,5 +3647,114 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "wake_up": "18:41 UTC",
+  "ideas": [
+   {
+    "format": "EASTER EGG",
+    "idea": "QR codes on some Leonida posters work with your real phone: they open Rockstar's fake FIB page 'THIS WEBSITE HAS BEEN SEIZED', and the joke goes on: the broke FIB sells ad space on it, and the ads are shady",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 8,
+    "visual": 7,
+    "confidence": 8,
+    "score": 7.3,
+    "chosen": "038-qr-seized",
+    "why_not": null,
+    "sources": [
+     "https://www.tweaktown.com/news/114883/rockstar-games-website-seized-by-authorities-after-players-scan-in-game-gta-6-qr-code/index.html",
+     "https://en.gamespark.jp/article/2026/11/26/2719.html",
+     "https://stupiddope.com/2026/11/gta-vi-qr-codes-scanning-leonida-posters-with-a-real-phone-opens-rockstars-fake-fib-seizure-page/",
+     "https://www.taishgaming.com/news/gta-6-qr-code-scan"
+    ],
+    "note": "Not said: which posters (bathroom posters per one post), the short link, Peekhole, the exact ad texts. Different from episode 012 (the 'don't flush' QR read in-game with WAiNK)."
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Leave the engine running (double-tap Triangle/Y when getting out); hold Circle/B to duck in the car",
+    "demand": 6,
+    "payoff": 5,
+    "retention": 4,
+    "fresh": 5,
+    "visual": 7,
+    "confidence": 7,
+    "score": 5.6,
+    "chosen": null,
+    "why_not": "too close to episode 003's hidden controls; no ending",
+    "sources": [
+     "https://www.ggrecon.com/articles/gta-6-tips-game-doesnt-tell-you/",
+     "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/"
+    ]
+   },
+   {
+    "format": "MONEY FILE",
+    "idea": "$250,000 cheat after the story (saving off)",
+    "demand": 7,
+    "payoff": 5,
+    "retention": 5,
+    "fresh": 3,
+    "visual": 6,
+    "confidence": 8,
+    "score": 5.9,
+    "chosen": null,
+    "why_not": "covered by m105 and 005 (cheats)",
+    "sources": [
+     "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-money-cheat"
+    ]
+   },
+   {
+    "format": "MONEY FILE",
+    "idea": "Red-barn loot 'unlimited money' method",
+    "demand": 7,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 4,
+    "visual": 6,
+    "confidence": 5,
+    "score": 5.9,
+    "chosen": null,
+    "why_not": "covered by 018 (barn glitch); unreliable",
+    "sources": [
+     "https://beebom.com/gta-6-unlimited-money-glitch/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Leonida's 'No Paws Clause' outlaws furries (re-checked)",
+    "demand": 7,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 8,
+    "visual": 7,
+    "confidence": 8,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "score 6.9",
+    "sources": [
+     "https://www.thepinknews.com/2026/11/19/gta-6-furry-law/",
+     "https://www.dexerto.com/gta/gta-6-outlaws-furries-and-lets-you-help-them-escape-the-cops-3429724/"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Cut-off Tool and SCOOP containers (re-checked)",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 6,
+    "fresh": 7,
+    "visual": 7,
+    "confidence": 7,
+    "score": 6.8,
+    "chosen": null,
+    "why_not": "score 6.8",
+    "sources": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/",
+     "https://www.sportskeeda.com/esports/gta-6-how-unlock-grinder-cut-off-tool"
+    ]
+   }
+  ]
  }
 ]
