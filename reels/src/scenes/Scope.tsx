@@ -53,6 +53,26 @@ const Croc: React.FC<{x: number; y: number; t: number; hit: number}> = ({x, y, t
   );
 };
 
+// A white-hot figure standing still in the lens; on `gesture` (0→1) he looks up and drags a finger
+// across his throat.
+const Starer: React.FC<{x: number; y: number; g: number}> = ({x, y, g}) => {
+  const hx = 48 + 6 * g;
+  return (
+    <svg width={120} height={210} viewBox="0 0 120 210" style={{position: 'absolute', left: x - 60, top: y - 200, filter: 'blur(0.8px)', overflow: 'visible'}}>
+      <g fill="#f4fff6" stroke="#bfffd6" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
+        <circle cx={hx + 12} cy={26} r={18} />
+        <path d="M44 50 L40 124 L80 124 L76 50 Z" />
+        {/* left arm hangs; right arm rises and draws across the throat */}
+        <path d="M46 56 L34 112" strokeWidth={13} fill="none" />
+        <path d={`M74 56 L${88 - 40 * g} ${110 - 64 * g} L${96 - 70 * g + 40 * Math.max(0, g - 0.6) * 2.5} ${116 - 72 * g}`} strokeWidth={12} fill="none" />
+        <path d="M46 124 L42 204" strokeWidth={14} fill="none" />
+        <path d="M74 124 L78 204" strokeWidth={14} fill="none" />
+      </g>
+      {g > 0.5 ? <circle cx={hx + 18} cy={22} r={4} fill={C.red} /> : null}
+    </svg>
+  );
+};
+
 export const Scope: React.FC<{s: ScopeScene}> = ({s}) => {
   const frame = useCurrentFrame();
   const lockAt = sec(s.lockAt);
@@ -61,6 +81,9 @@ export const Scope: React.FC<{s: ScopeScene}> = ({s}) => {
   const open = interpolate(frame, [0, 12], [0.2, 1], {...clamp, easing: (t) => 1 - Math.pow(1 - t, 3)});
   const r = LR * open;
   const croc = s.target === 'croc';
+  const stare = s.target === 'stare';
+  const gestureAt = s.gestureAt !== undefined ? sec(s.gestureAt) : 99999;
+  const gesture = interpolate(frame, [gestureAt, gestureAt + 14], [0, 1], {...clamp, easing: (t) => t * t * (3 - 2 * t)});
   const shotAt = s.shotAt !== undefined ? sec(s.shotAt) : 99999;
   const shot = frame >= shotAt;
   // after the shot the crocodile stops and the scope kicks up with the recoil
@@ -71,10 +94,14 @@ export const Scope: React.FC<{s: ScopeScene}> = ({s}) => {
   const ty = croc ? LY + 60 + Math.sin(ft / 14) * 10 : LY + 120 + Math.sin(frame / 9) * 30;
   // the crosshair lags behind until it locks
   const lag = locked ? 0 : 26;
-  const cx = croc
+  const cx = stare
+    ? (locked ? LX + 32 : LX - 160 + 190 * Math.min(1, frame / 40) + 30 * Math.sin(frame / 9))
+    : croc
     ? (locked ? tx - 100 : tx - 100 - 120 + 40 * Math.sin(frame / 7))
     : LX - 220 + (((frame - lag) * 4.2) % 460 + 460) % 460 + (locked ? 0 : 40 * Math.sin(frame / 7));
-  const cy = croc ? (locked ? ty - 15 : ty - 80 + Math.sin(frame / 11) * 50) - kick : (locked ? ty - 70 : LY + 40 + Math.sin(frame / 11) * 60);
+  const cy = stare
+    ? (locked ? LY + 16 : LY + 60 + Math.sin(frame / 11) * 40)
+    : croc ? (locked ? ty - 15 : ty - 80 + Math.sin(frame / 11) * 50) - kick : (locked ? ty - 70 : LY + 40 + Math.sin(frame / 11) * 60);
   const tone = locked ? C.red : '#d9ffe6';
   const lockPop = pop(frame, lockAt, 9, 0.5, 240);
   const dog = pop(frame, dogAt, 10, 0.5, 220);
@@ -86,7 +113,7 @@ export const Scope: React.FC<{s: ScopeScene}> = ({s}) => {
       {/* night-vision tint inside the lens */}
       <AbsoluteFill style={{background: 'rgba(60,255,140,0.22)', mixBlendMode: 'overlay', clipPath: `circle(${r}px at ${LX}px ${LY}px)`}} />
       <AbsoluteFill style={{background: 'repeating-linear-gradient(180deg, rgba(0,0,0,0.12) 0 2px, rgba(0,0,0,0) 2px 4px)', clipPath: `circle(${r}px at ${LX}px ${LY}px)`}} />
-      {croc ? <Croc x={tx} y={ty} t={ft} hit={shot ? 1 : 0} /> : <Runner x={tx} y={ty} step={frame / 2.5} />}
+      {croc ? <Croc x={tx} y={ty} t={ft} hit={shot ? 1 : 0} /> : stare ? <Starer x={LX + 20} y={LY + 190} g={gesture} /> : <Runner x={tx} y={ty} step={frame / 2.5} />}
       {/* the muzzle flash fills the lens for a few frames */}
       {shot ? <AbsoluteFill style={{background: '#f4fff6', opacity: interpolate(frame, [shotAt, shotAt + 1, shotAt + 6], [0, 0.9, 0], clamp), clipPath: `circle(${r}px at ${LX}px ${LY}px)`}} /> : null}
       {/* everything outside the lens is black */}

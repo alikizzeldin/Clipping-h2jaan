@@ -18,8 +18,18 @@ import {LootScene} from '../types';
 
 const GOLD = '#FFC83D';
 
-export const GunIcon: React.FC<{kind: 'pistol' | 'shotgun' | 'smg'; w: number; color?: string}> = ({kind, w, color = GOLD}) =>
-  kind === 'smg' ? (
+export const GunIcon: React.FC<{kind: 'pistol' | 'shotgun' | 'smg' | 'sniper'; w: number; color?: string}> = ({kind, w, color = GOLD}) =>
+  kind === 'sniper' ? (
+    <svg width={w} height={w * 0.3} viewBox="0 0 240 72">
+      <g fill={color} stroke="#2a1d00" strokeWidth={4} strokeLinejoin="round">
+        <rect x={4} y={34} width={120} height={8} rx={3} />
+        <rect x={118} y={28} width={60} height={18} rx={4} />
+        <path d="M176 28 L236 34 L232 62 L196 60 L176 46 Z" />
+        <rect x={112} y={10} width={56} height={14} rx={6} />
+        <line x1={124} y1={24} x2={124} y2={30} /><line x1={156} y1={24} x2={156} y2={30} />
+      </g>
+    </svg>
+  ) : kind === 'smg' ? (
     <svg width={w} height={w * 0.5} viewBox="0 0 200 100">
       <g fill={color} stroke="#2a1d00" strokeWidth={4} strokeLinejoin="round">
         <rect x={4} y={30} width={60} height={12} rx={3} />

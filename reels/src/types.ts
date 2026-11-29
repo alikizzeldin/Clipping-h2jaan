@@ -715,7 +715,8 @@ export type ScopeScene = Base & {
   dogAt?: number; // a chip below the lens
   dogText?: string; // default "+ TRACKING DOG"
   zoom?: string; // the small readout (default "ZOOM 8×")
-  target?: 'runner' | 'croc'; // what crosses the lens (default the running figure)
+  target?: 'runner' | 'croc' | 'stare'; // what is in the lens (default the running figure; stare: a man standing still)
+  gestureAt?: number; // stare: he looks up and drags a finger across his throat
   shotAt?: number; // a muzzle flash in the lens and a recoil kick; the target stops
   chipIcon?: 'paw' | 'round'; // the chip's icon (default the paw)
   ar?: string;
@@ -867,8 +868,8 @@ export type LootScene = Base & {
   mode: 'wreck' | 'beach' | 'shared' | 'floor';
   openAt?: number;
   itemAt?: number;
-  item?: {name: string; sub?: string; kind: 'pistol' | 'shotgun' | 'smg'};
-  items?: ('pistol' | 'shotgun' | 'smg')[];
+  item?: {name: string; sub?: string; kind: 'pistol' | 'shotgun' | 'smg' | 'sniper'};
+  items?: ('pistol' | 'shotgun' | 'smg' | 'sniper')[];
   people?: [string, string][]; // [name, colour], default Jason and Lucia
   stampAt?: number;
   stampText?: string; // default "YOURS FOR GOOD"
@@ -899,13 +900,35 @@ export type MotelScene = Base & {
   ar?: string;
 };
 
+// A lattice radio tower at dusk, side on (times in seconds into the scene). climb: a dot climbs to
+// the top (`topAt`) and gear chips pop (`items`). chase: a red figure sprints for the tower
+// (`runAt`), tracers from the top hit him and do nothing (`shootAt`), a chip (`chipAt`). jump: the
+// player leaps and the parachute opens and glides off while he climbs (`jumpAt`), a stamp (`doneAt`).
+export type TowerScene = Base & {
+  type: 'tower';
+  step: string;
+  label: string;
+  mode: 'climb' | 'chase' | 'jump';
+  towerLabel?: string;
+  topAt?: number;
+  items?: string[]; // default ["SNIPER RIFLE", "PARACHUTE"]
+  runAt?: number;
+  shootAt?: number;
+  chipAt?: number;
+  chipText?: string; // default "BULLETS WON'T STOP HIM"
+  jumpAt?: number;
+  doneAt?: number;
+  doneText?: string; // default "ESCAPED"
+  ar?: string;
+};
+
 export type Scene =
   | PhotosScene | ConsolesScene | ChainScene | AppScene | BoostScene | AltScene
   | HookScene | LocationScene | TimeScene | TriggerScene | TwistScene | RewardScene | CtaScene
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene;
 
 export type Sfx = {src: string; at: number; volume?: number};
 
