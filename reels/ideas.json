@@ -3756,5 +3756,117 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "wake_up": "22:41 UTC",
+  "ideas": [
+   {
+    "format": "SECRET FILE",
+    "idea": "Capri Cops secret mission: in Capri let the police arrest you; you wake up in a cage; take down the cop, take his keys, free the other prisoners; your gear is in the patrol car's trunk, and so is a rare shotgun, the CPD Moreland 850: grab it before you leave",
+    "demand": 7,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 8,
+    "visual": 7,
+    "confidence": 7,
+    "score": 7.5,
+    "chosen": "039-capri-cops",
+    "why_not": null,
+    "sources": [
+     "https://www.videogameschronicle.com/guide/gta-6-secret-mission-in-capri-how-to-find-and-complete-the-hidden-mission/",
+     "https://game8.co/games/GTA-6/archives/640531",
+     "https://holdtoreset.com/how-to-find-the-secret-capri-cops-mission-in-gta-6/",
+     "https://gameshorizon.com/guides/gta-6-secret-mission-capri-cops-kidnap-you/",
+     "https://gamerhour.net/guides/gta-6-secret-mission-capri-cops-kidnap-you-guide/",
+     "https://leonidaplayers.com/guides/gta-6-capri-cops-mission-how-to-get-arrested-and-unlock-the-secret-quest",
+     "https://showgamer.com/en/guides/8389-sekretnaya-missiya-v-kapri-v-gta-6-kak-nachat-i-poluchit-redkiy-drobovik"
+    ],
+    "note": "Not said: the exact spot (central plaza / Beacon Circle vs anywhere in Capri), the Coffee Break prerequisite (Game8 only), whether a wanted level is needed, 'lost forever' (one guide), the ritual warehouse."
+   },
+   {
+    "format": "DON'T MISS",
+    "idea": "Chapter 1 checklist before Tourist Trap (house repairs, meditation, Shirley's jobs, manual save)",
+    "demand": 5,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 4,
+    "visual": 6,
+    "confidence": 6,
+    "score": 5.6,
+    "chosen": null,
+    "why_not": "confidence 6 and most players are past Chapter 1",
+    "sources": [
+     "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/",
+     "https://bloxodes.com/articles/gta-6-missable-trophies-and-missions"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Hidden alien questline: abduction, dream puzzles, rescue an alien for permanent stat boosts",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 7,
+    "fresh": 5,
+    "visual": 7,
+    "confidence": 6,
+    "score": 7.1,
+    "chosen": null,
+    "why_not": "covered by 001 (UFO) and the Alien Dream idea; reward is player-reported",
+    "sources": [
+     "https://vgtimes.com/gaming-news/175841-how-to-get-abducted-by-aliens-and-complete-the-secret-quest-in-gta-6.html"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Leonida's 'No Paws Clause' outlaws furries (re-checked)",
+    "demand": 7,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 8,
+    "visual": 7,
+    "confidence": 8,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "score 6.9",
+    "sources": [
+     "https://www.thepinknews.com/2026/11/19/gta-6-furry-law/",
+     "https://www.dexerto.com/gta/gta-6-outlaws-furries-and-lets-you-help-them-escape-the-cops-3429724/"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Cut-off Tool and SCOOP containers (re-checked)",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 6,
+    "fresh": 7,
+    "visual": 7,
+    "confidence": 7,
+    "score": 6.8,
+    "chosen": null,
+    "why_not": "score 6.8",
+    "sources": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/",
+     "https://www.sportskeeda.com/esports/gta-6-how-unlock-grinder-cut-off-tool"
+    ]
+   },
+   {
+    "format": "DON'T MISS",
+    "idea": "Tootsie the talking cow (re-checked)",
+    "demand": 7,
+    "payoff": 6,
+    "retention": 7,
+    "fresh": 8,
+    "visual": 8,
+    "confidence": 6,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "confidence 6",
+    "sources": [
+     "https://www.gfinityesports.com/article/gta-6-how-to-find-the-talking-cow-tootsie-save-her"
+    ]
+   }
+  ]
  }
 ]
