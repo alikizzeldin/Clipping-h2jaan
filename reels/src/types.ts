@@ -573,7 +573,7 @@ export type TrunkScene = Base & {
   titleAt?: number;
   color?: string; // palette slot for the car (default red)
   openAt: number; // seconds into the scene; 0 or less = already open
-  items: {name: string; sub?: string; icon: 'gascan' | 'revolver' | 'cash'; at: number; hero?: boolean}[];
+  items: {name: string; sub?: string; icon: 'gascan' | 'revolver' | 'cash' | 'shotgun' | 'bag'; at: number; hero?: boolean}[];
   heroChip?: {text: string; at: number}; // e.g. UNIQUE, on the hero card
   burnAt?: number; // the car goes up in flames, the cards turn grey
   gone?: {text: string; at: number}; // a stamp over the cards
@@ -955,7 +955,25 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene;
+
+// A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
+// from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
+// swings in (`keysAt`), the padlock drops and the door swings open (`openAt`), prisoners run (`runAt`).
+export type CageScene = Base & {
+  type: 'cage';
+  step: string;
+  label: string;
+  mode: 'locked' | 'free';
+  wakeAt?: number;
+  slamAt?: number;
+  stampText?: string; // default "LOCKED UP"
+  keysAt?: number;
+  openAt?: number;
+  runAt?: number;
+  freeText?: string; // default "FREE THE OTHERS"
+  ar?: string;
+};
 
 export type Sfx = {src: string; at: number; volume?: number};
 

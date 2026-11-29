@@ -7,6 +7,7 @@ import {Arabic, Particles, SceneIn, Stamp, StepLabel} from '../ui/Pieces';
 import {C, F} from '../theme';
 import {look} from '../looks/state';
 import {TrunkScene} from '../types';
+import {GunIcon} from './Loot';
 
 // A car seen from behind: the trunk lid swings open, what is inside rises out as cards
 // (one can be the hero, with a glow), and optionally the whole car goes up in flames and the
@@ -55,7 +56,19 @@ const Cash: React.FC<{size: number}> = ({size}) => (
   </svg>
 );
 
-const ICONS = {gascan: GasCan, revolver: Revolver, cash: Cash};
+const Shotgun: React.FC<{size: number}> = ({size}) => <GunIcon kind="shotgun" w={size * 1.5} color={C.gold} />;
+
+// a duffel bag (your gear)
+const Bag: React.FC<{size: number}> = ({size}) => (
+  <svg width={size} height={size * 0.7} viewBox="0 0 100 70">
+    <path d="M30 16 Q50 2 70 16" fill="none" stroke="#15171d" strokeWidth={6} />
+    <rect x="6" y="16" width="88" height="48" rx="20" fill="#3d4a5c" stroke="#15171d" strokeWidth={4} />
+    <line x1="20" y1="22" x2="80" y2="22" stroke="#9aa3b5" strokeWidth={3} strokeDasharray="6 5" />
+    <rect x="40" y="34" width="20" height="12" rx="3" fill="#9aa3b5" stroke="#15171d" strokeWidth={2} />
+  </svg>
+);
+
+const ICONS = {gascan: GasCan, revolver: Revolver, cash: Cash, shotgun: Shotgun, bag: Bag};
 
 const Flames: React.FC<{frame: number; heat: number}> = ({frame, heat}) => {
   if (heat <= 0) return null;
