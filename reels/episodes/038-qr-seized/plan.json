@@ -1,0 +1,268 @@
+{
+ "episode": 38,
+ "kind": "easter-egg",
+ "topic": "QR codes on some Leonida posters work with your real phone: they open Rockstar's fake FIB page 'THIS WEBSITE HAS BEEN SEIZED'; the broke FIB is selling ad space on it, and the ads are shady",
+ "title": {
+  "en": "GTA 6's QR codes work on your REAL phone 📱",
+  "ar": "أكواد QR في GTA 6 تشتغل بجوالك 📱"
+ },
+ "summary": "Scan GTA 6's QR codes with your real phone. Some posters in Leonida carry QR codes, and they're not the in-game kind: point your actual phone at the TV. It opens a page from the FIB: this website has been seized. And the joke goes deeper: the FIB is out of money, so it's selling ad space on the page, and every ad is shady.",
+ "summary_ar": "صوّر أكواد QR في GTA 6 بجوالك الحقيقي. بعض البوسترات في ليونيدا فيها أكواد QR، ومو للجوال اللي في اللعبة: وجّه جوالك الحقيقي على الشاشة. بيفتح لك صفحة من الـFIB: هذا الموقع تمت مصادرته. والنكتة أعمق: الـFIB مفلس، فيبيع مساحات إعلانية على الصفحة، وكل الإعلانات مشبوهة.",
+ "keywords": [
+  "GTA6",
+  "GTA6EasterEgg",
+  "GTA6Secrets",
+  "GTA6QRCode",
+  "GTA6Tips",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 7,
+  "payoff": 7,
+  "retention": 7,
+  "fresh": 8,
+  "visual": 7,
+  "confidence": 8,
+  "score": 7.3
+ },
+ "sources": [
+  "https://www.tweaktown.com/news/114883/rockstar-games-website-seized-by-authorities-after-players-scan-in-game-gta-6-qr-code/index.html",
+  "https://en.gamespark.jp/article/2026/11/26/2719.html",
+  "https://stupiddope.com/2026/11/gta-vi-qr-codes-scanning-leonida-posters-with-a-real-phone-opens-rockstars-fake-fib-seizure-page/",
+  "https://www.taishgaming.com/news/gta-6-qr-code-scan"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 8.6,
+     "dur": 3.92,
+     "x": 500
+    }
+   ]
+  },
+  "tv": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 8.0,
+     "dur": 7.3,
+     "x": 900
+    }
+   ]
+  },
+  "page": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 62.5,
+     "dur": 12.4,
+     "x": 760
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7b/clip_01M7VRW5RA71X4HP9C6P4KQ7KT/playlist.m3u8",
+     "channel": "paymoneywubby",
+     "start": 5.0,
+     "dur": 3.8,
+     "x": 700
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "money",
+  "bpm": 110,
+  "seed": 383,
+  "drop": 3.92,
+  "break": 15.6,
+  "back": 17.44,
+  "outro": 23.6
+ },
+ "reel": {
+  "series": "EASTER EGG",
+  "episode": 38,
+  "duration": 27.2,
+  "musicVolume": 0.42,
+  "style": "leonida-sports-night",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 3.92,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "warm",
+     "dim": 0.45,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "EASTER EGG",
+    "kicker": "SCAN GTA 6'S QR CODES WITH YOUR",
+    "title": [
+     "REAL",
+     "PHONE"
+    ],
+    "color": "gold",
+    "ar": "صوّر أكواد QR بجوالك الحقيقي"
+   },
+   {
+    "type": "qrscan",
+    "from": 3.92,
+    "to": 11.2,
+    "broll": {
+     "src": "tv",
+     "grade": "night",
+     "dim": 0.3
+    },
+    "step": "01",
+    "label": "FIND A POSTER",
+    "mode": "scan",
+    "phoneAt": 3.04,
+    "scanAt": 6.12,
+    "ar": "وجّه جوالك الحقيقي على الشاشة"
+   },
+   {
+    "type": "qrscan",
+    "from": 11.2,
+    "to": 23.6,
+    "broll": {
+     "src": "page",
+     "grade": "warm",
+     "dim": 0.35
+    },
+    "step": "02",
+    "label": "WHAT OPENS",
+    "mode": "seized",
+    "headAt": 2.24,
+    "noteAt": 7.08,
+    "adsAt": 8.4,
+    "stampAt": 11.36,
+    "ar": "هذا الموقع تمت مصادرته… والإعلانات مشبوهة"
+   },
+   {
+    "type": "cta",
+    "from": 23.6,
+    "to": 27.2,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "warm",
+     "dim": 0.25
+    },
+    "line1": "A new GTA 6 secret",
+    "line2": "every day",
+    "button": "FOLLOW @GTA6FIED",
+    "ar": "تابعنا… كل يوم سر جديد في GTA 6",
+    "next": "NEXT GAME · TOMORROW"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.55
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 2.72,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 3.86,
+    "volume": 0.5
+   },
+   {
+    "src": "tick.wav",
+    "at": 4.8,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 6.96,
+    "volume": 0.45
+   },
+   {
+    "src": "scan.wav",
+    "at": 8.8,
+    "volume": 0.35
+   },
+   {
+    "src": "ping.wav",
+    "at": 10.04,
+    "volume": 0.5
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 11.14,
+    "volume": 0.5
+   },
+   {
+    "src": "tick.wav",
+    "at": 13.44,
+    "volume": 0.3
+   },
+   {
+    "src": "impact.wav",
+    "at": 14.64,
+    "volume": 0.55
+   },
+   {
+    "src": "error.wav",
+    "at": 14.7,
+    "volume": 0.35
+   },
+   {
+    "src": "ping.wav",
+    "at": 18.28,
+    "volume": 0.4
+   },
+   {
+    "src": "coins.wav",
+    "at": 19.6,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 22.56,
+    "volume": 0.7
+   },
+   {
+    "src": "trophy.wav",
+    "at": 22.6,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 23.54,
+    "volume": 0.55
+   },
+   {
+    "src": "impact.wav",
+    "at": 23.62,
+    "volume": 0.5
+   }
+  ]
+ }
+}

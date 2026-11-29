@@ -3,6 +3,22 @@
  "entries": [
   {
    "date": "2026-11-29",
+   "episode": "038-qr-seized",
+   "scene": "qrscan",
+   "variant": "scan: a TV with an in-game poster and a QR code, a real phone rises in front, a scan line sweeps its camera view, OPEN LINK pill",
+   "new": true,
+   "note": "new scene type 'qrscan' (modes scan / seized); the QR is drawn from seeded random, not a real code"
+  },
+  {
+   "date": "2026-11-29",
+   "episode": "038-qr-seized",
+   "scene": "qrscan",
+   "variant": "seized: the phone fills the frame, a navy banner with a seal types THIS WEBSITE HAS BEEN SEIZED, a sticky note, sponsored ad tiles slide in, SHADY stamp",
+   "new": true,
+   "note": "second mode; ad tiles are generic (blurred lines), no invented page copy"
+  },
+  {
+   "date": "2026-11-29",
    "episode": "037-immortal-man",
    "scene": "tower",
    "variant": "climb: lattice radio tower against a dusk sky, a dot climbs to the platform, SNIPER RIFLE and PARACHUTE chips pop",

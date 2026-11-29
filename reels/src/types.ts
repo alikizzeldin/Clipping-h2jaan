@@ -939,6 +939,8 @@ export type QrscanScene = Base & {
   urlText?: string;
   headline?: string; // default "THIS WEBSITE HAS BEEN SEIZED"
   headAt?: number;
+  noteAt?: number; // a sticky note pops over the phone
+  noteText?: string; // default "OUT OF MONEY"
   adsLabel?: string; // default "SPONSORED · AD SPACE FOR SALE"
   ads?: string[];
   adsAt?: number;

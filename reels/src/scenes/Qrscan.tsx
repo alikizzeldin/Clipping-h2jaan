@@ -10,7 +10,8 @@ import {QrscanScene} from '../types';
 //   scan:   a TV shows a poster with a QR code; a real phone rises in front (`phoneAt`), its camera
 //           frames the code and a scan line sweeps; an OPEN LINK pill pops (`scanAt`).
 //   seized: the phone fills the frame: a browser bar, a navy banner with a seal, the headline types in
-//           (`headAt`); ad tiles slide in under it (`adsAt`) and a stamp lands on them (`stampAt`).
+//           (`headAt`); a note pops (`noteAt`); ad tiles slide in under it (`adsAt`) and a stamp lands
+//           on them (`stampAt`).
 
 const QR: React.FC<{size: number; seed: string; color?: string}> = ({size, seed, color = '#0b0b0b'}) => {
   const n = 21;
@@ -60,7 +61,8 @@ const Scan: React.FC<{s: QrscanScene; frame: number}> = ({s, frame}) => {
         </div>
         <div style={{position: 'absolute', left: 24, bottom: 18, fontFamily: F.mono, fontSize: 22, letterSpacing: 3, color: 'rgba(255,255,255,0.6)'}}>IN-GAME · ON YOUR TV</div>
       </div>
-      {/* the real phone */}
+      {/* the real phone (hidden until it rises) */}
+      {frame >= phoneAt - 1 ? (
       <div style={{position: 'absolute', left: 580, top: 700 + (1 - rise) * 700, width: 380, height: 640, borderRadius: 52, background: '#111', border: '10px solid #2a2a30',
         boxShadow: '0 40px 80px rgba(0,0,0,0.7)', transform: `rotate(${-6 + 4 * rise}deg)`, overflow: 'hidden'}}>
         <div style={{position: 'absolute', left: 140, top: 14, width: 80, height: 22, borderRadius: 11, background: '#000'}} />
@@ -84,6 +86,7 @@ const Scan: React.FC<{s: QrscanScene; frame: number}> = ({s, frame}) => {
           <div style={{width: 120, height: 8, borderRadius: 4, background: 'rgba(255,255,255,0.5)'}} />
         </div>
       </div>
+      ) : null}
       {frame >= phoneAt + 6 ? (
         <div style={{position: 'absolute', left: 80, top: 1000, fontFamily: F.brand, fontSize: 36, letterSpacing: 2, color: '#071629', background: C.green, padding: '8px 18px',
           borderRadius: 10, transform: `scale(${pop(frame, phoneAt + 6, 9, 0.5, 220)}) rotate(-3deg)`, boxShadow: '0 8px 0 rgba(0,0,0,0.45)'}}>{s.phoneText ?? 'YOUR REAL PHONE'}</div>
@@ -102,6 +105,8 @@ const Seized: React.FC<{s: QrscanScene; frame: number}> = ({s, frame}) => {
   const typed = Math.floor(interpolate(frame, [headAt, headAt + head.length * 1.3], [0, head.length], clamp));
   const stamp = pop(frame, stampAt, 8, 0.4, 260);
   const ads = s.ads ?? ['AD', 'AD', 'AD'];
+  const noteAt = s.noteAt !== undefined ? sec(s.noteAt) : 99999;
+  const note = pop(frame, noteAt, 10, 0.5, 220);
   return (
     <>
       <div style={{position: 'absolute', left: 120, right: 120, top: 360, height: 980, borderRadius: 60, background: '#111', border: '12px solid #2a2a30',
@@ -126,6 +131,10 @@ const Seized: React.FC<{s: QrscanScene; frame: number}> = ({s, frame}) => {
             </div>
           </div>
           <div style={{height: 10, background: '#b3001b'}} />
+          {/* the page's body text, as grey lines */}
+          <div style={{padding: '22px 22px 0', display: 'flex', flexDirection: 'column', gap: 12}}>
+            {[92, 84, 88, 60].map((w, i) => <div key={i} style={{height: 14, width: `${w}%`, borderRadius: 7, background: '#cfd3da'}} />)}
+          </div>
           {/* ad tiles */}
           <div style={{padding: '24px 22px', display: 'flex', flexDirection: 'column', gap: 18}}>
             {frame >= adsAt - 4 ? (
@@ -157,6 +166,10 @@ const Seized: React.FC<{s: QrscanScene; frame: number}> = ({s, frame}) => {
           ) : null}
         </div>
       </div>
+      {frame >= noteAt ? (
+        <div style={{position: 'absolute', right: 70, top: 300, transform: `rotate(6deg) scale(${note})`, background: C.green, color: '#071629', fontFamily: F.brand, fontSize: 38,
+          letterSpacing: 2, padding: '12px 22px', borderRadius: 8, boxShadow: '0 12px 0 rgba(0,0,0,0.45)'}}>{s.noteText ?? 'OUT OF MONEY'}</div>
+      ) : null}
       <Flash at={stampAt} length={6} color={C.red} strength={0.25} />
     </>
   );
