@@ -3534,5 +3534,118 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "wake_up": "12:41 UTC",
+  "ideas": [
+   {
+    "format": "SECRET FILE",
+    "idea": "The Immortal Man: climb the Key Lento radio tower near Jason's house (free sniper and parachute up top), scope the pedestrians; one drags a finger across his throat and sprints for the tower; bullets don't stop him; the escape is to jump with the parachute",
+    "demand": 8,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 7,
+    "visual": 8,
+    "confidence": 7,
+    "score": 7.4,
+    "chosen": "037-immortal-man",
+    "why_not": null,
+    "sources": [
+     "https://www.gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de",
+     "https://gta6.house/guides/gta-6-immortal-man-unkillable-npc-sniper",
+     "https://gta6bugs.com/easter-eggs/immortal-man-key-lento-badger-radio-tower-sniper",
+     "https://pro-gamer.gg/gta-6-terminator-npc-immortal-man-key-lento-how-to-survive-beat-guide/",
+     "https://howtovideogame.com/gta-6-immortal-man/",
+     "https://www.notebookcheck.net/GTA-6-has-an-unkillable-NPC-that-hunts-down-players-but-there-might-be-way-to-kill-him.1458771.0.html",
+     "https://gamerant.com/gta-6-strange-demonic-npc-encounter/"
+    ],
+    "note": "Not said: teleporting, kill methods ($2,000 fist fight, parachuting onto him: unverified), any reward (none confirmed), the Badger building name."
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Ghost ship and Cursed Knife at the St. Lucia lighthouse (re-checked)",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 8,
+    "visual": 9,
+    "confidence": 6,
+    "score": 7.4,
+    "chosen": null,
+    "why_not": "confidence 6: a fresh search found no matching source; timings differ",
+    "sources": [
+     "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+     "https://gamerant.com/gta-6-ghost-ship-lighthouse-mystery-easter-egg/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Leonida's 'No Paws Clause' outlaws furries (re-checked)",
+    "demand": 7,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 8,
+    "visual": 7,
+    "confidence": 8,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "score 6.9",
+    "sources": [
+     "https://www.thepinknews.com/2026/11/19/gta-6-furry-law/",
+     "https://www.dexerto.com/gta/gta-6-outlaws-furries-and-lets-you-help-them-escape-the-cops-3429724/"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Cut-off Tool and SCOOP containers (re-checked)",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 6,
+    "fresh": 7,
+    "visual": 7,
+    "confidence": 7,
+    "score": 6.8,
+    "chosen": null,
+    "why_not": "score 6.8",
+    "sources": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/",
+     "https://www.sportskeeda.com/esports/gta-6-how-unlock-grinder-cut-off-tool"
+    ]
+   },
+   {
+    "format": "DON'T MISS",
+    "idea": "Tootsie the talking cow (re-checked)",
+    "demand": 7,
+    "payoff": 6,
+    "retention": 7,
+    "fresh": 8,
+    "visual": 8,
+    "confidence": 6,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "confidence 6",
+    "sources": [
+     "https://www.gfinityesports.com/article/gta-6-how-to-find-the-talking-cow-tootsie-save-her",
+     "https://howtovideogame.com/gta-6-free-tootsie/"
+    ]
+   },
+   {
+    "format": "MONEY FILE",
+    "idea": "Kenton's treasure dives (re-checked)",
+    "demand": 7,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 7,
+    "visual": 8,
+    "confidence": 5,
+    "score": 6.4,
+    "chosen": null,
+    "why_not": "confidence 5: payouts differ",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures"
+    ]
+   }
+  ]
  }
 ]
