@@ -3,10 +3,11 @@
 import {Look} from './types';
 import {evidenceLocker} from './catalog/evidence-locker';
 import {leonidaArcade} from './catalog/leonida-arcade';
+import {leonidaSportsNight} from './catalog/leonida-sports-night';
 import {leonidaHerald} from './catalog/leonida-herald';
 import {leonidaSunset} from './catalog/leonida-sunset';
 import {viceTape} from './catalog/vice-tape';
 
 export const LOOKS: Record<string, Look> = Object.fromEntries(
-  [viceTape, leonidaHerald, evidenceLocker, leonidaArcade, leonidaSunset].map((l) => [l.id, l]),
+  [viceTape, leonidaHerald, evidenceLocker, leonidaArcade, leonidaSportsNight, leonidaSunset].map((l) => [l.id, l]),
 );

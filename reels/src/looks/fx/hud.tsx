@@ -145,5 +145,32 @@ export const ArcadeHud: React.FC<HudProps> = ({series, episode}) => {
   );
 };
 
-export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud};
+// A sports broadcast score bug: the brand block, the episode as the "score", the series on a team
+// tab, a running game clock, a pulsing LIVE dot, and the reel's progress as a thin bar under it.
+export const ScorebugHud: React.FC<HudProps> = ({series, episode}) => {
+  const {frame, enter, progress} = useEnter();
+  const secs = Math.floor(frame / FPS);
+  const clock = `${String(Math.floor(secs / 60)).padStart(2, '0')}:${String(secs % 60).padStart(2, '0')}`;
+  const live = 0.55 + 0.45 * Math.sin(frame / 6);
+  const cell: React.CSSProperties = {height: 64, display: 'flex', alignItems: 'center', padding: '0 18px'};
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none', opacity: enter, transform: `translateX(${(1 - enter) * -60}px)`}}>
+      <div style={{position: 'absolute', top: 126, left: 56, display: 'flex', alignItems: 'stretch', boxShadow: '0 10px 0 rgba(0,0,0,0.35)'}}>
+        <div style={{...cell, background: C.green, fontFamily: F.brand, fontSize: 32, letterSpacing: 1, color: '#071629'}}>GTA6FIED</div>
+        <div style={{...cell, background: '#071629', fontFamily: F.display, fontSize: 46, color: '#fff', minWidth: 90, justifyContent: 'center'}}>{num(episode)}</div>
+        <div style={{...cell, background: C.red, fontFamily: F.mono, fontSize: 22, letterSpacing: 2, color: '#fff'}}>{series}</div>
+        <div style={{...cell, background: '#0d2442', fontFamily: F.mono, fontSize: 26, letterSpacing: 2, color: '#fff'}}>{clock}</div>
+      </div>
+      <div style={{position: 'absolute', top: 196, left: 56, width: 560, height: 6, background: 'rgba(255,255,255,0.2)'}}>
+        <div style={{width: `${progress * 100}%`, height: '100%', background: C.green}} />
+      </div>
+      <div style={{position: 'absolute', top: 134, right: 56, display: 'flex', alignItems: 'center', gap: 10, fontFamily: F.brand, fontSize: 28, letterSpacing: 3, color: '#fff',
+        background: 'rgba(7,22,41,0.85)', padding: '8px 16px', borderRadius: 8}}>
+        <span style={{width: 18, height: 18, borderRadius: 9, background: C.red, opacity: live, boxShadow: `0 0 12px ${C.red}`}} />LIVE
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud};
 export const lookHud = () => HUDS[look().hud.style];

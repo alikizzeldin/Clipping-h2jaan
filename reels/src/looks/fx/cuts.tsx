@@ -182,7 +182,31 @@ const Pixels: React.FC<{f: number}> = ({f}) => {
   return <AbsoluteFill>{cells}</AbsoluteFill>;
 };
 
-const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels};
+// A sports replay stinger: three slanted stripes in the team colours sweep in from the left and
+// cover the cut while a round brand badge spins in the middle, then everything sweeps off right.
+const Stinger: React.FC<{f: number}> = ({f}) => {
+  if (f < -LEAD || f > 9) return null;
+  const p = interpolate(f, [-LEAD, 0, 9], [0, 0.5, 1], clamp);
+  const colors = [C.red, C.green, '#071629'];
+  const badge = interpolate(f, [-3, 0, 5, 8], [0, 1, 1, 0], clamp);
+  return (
+    <AbsoluteFill style={{overflow: 'hidden'}}>
+      {colors.map((c, i) => {
+        const lag = (2 - i) * 0.06;
+        const x = interpolate(p, [lag, 0.5, 1 - (i * 0.06)], [-1900, -300, 1500], clamp);
+        return <div key={i} style={{position: 'absolute', top: -400, left: x + i * 140, width: 1500, height: 2800, background: c, transform: 'skewX(-24deg)',
+          boxShadow: '0 0 0 6px rgba(255,255,255,0.12)'}} />;
+      })}
+      <div style={{position: 'absolute', left: 540 - 150, top: 960 - 150, width: 300, height: 300, borderRadius: 150, background: '#fff', opacity: badge,
+        transform: `scale(${0.6 + 0.4 * badge}) rotateY(${(1 - badge) * 180}deg)`, display: 'flex', alignItems: 'center', justifyContent: 'center',
+        boxShadow: '0 0 0 14px #071629, 0 20px 60px rgba(0,0,0,0.5)', fontFamily: "'Space Grotesk Bold', sans-serif", fontSize: 54, color: '#071629', letterSpacing: 1}}>
+        GTA6FIED
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger};
 
 export const CutFx: React.FC<{kind: CutStyle; n?: number}> = ({kind, n}) => {
   const frame = useCurrentFrame();

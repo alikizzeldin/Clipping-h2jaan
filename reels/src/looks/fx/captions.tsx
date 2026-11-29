@@ -262,3 +262,38 @@ export const ArcadeCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) => 
     </Row>
   );
 };
+
+// A sports broadcast lower third: the whole line sits on a slanted navy strap with an accent tab on
+// its left edge; the word being said turns the accent colour and a yellow telestrator stroke is
+// drawn under it, like an analyst's pen on a replay.
+export const LowerthirdCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) => {
+  const size = sizeOf(84);
+  const accent = accentOf();
+  return (
+    <div style={{position: 'absolute', top: y, left: 0, right: 0, display: 'flex', justifyContent: 'center',
+      transform: `translateX(${(1 - enter) * -80}px)`, opacity: Math.min(1, enter * 1.5)}}>
+      <div style={{position: 'relative', maxWidth: 960, padding: '12px 34px 16px 46px', background: 'linear-gradient(90deg, rgba(7,22,41,0.94), rgba(10,34,66,0.9))',
+        transform: 'skewX(-10deg)', boxShadow: '0 14px 0 rgba(0,0,0,0.35)', borderBottom: `5px solid ${accent}`}}>
+        <div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: 18, background: accent}} />
+        <div style={{transform: 'skewX(10deg)', display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', gap: '4px 22px'}}>
+          {words.map((w, i) => {
+            const on = isActive(w, t);
+            const draw = on ? Math.min(1, (t - (w.start - 0.03)) / 0.22) : 0;
+            return (
+              <span key={i} style={{position: 'relative', display: 'inline-block', fontFamily: fontOf(), fontSize: size, lineHeight: 1.12, textTransform: 'uppercase',
+                letterSpacing: '0.01em', color: on ? accent : '#ffffff', textShadow: '0 3px 0 rgba(0,0,0,0.55)'}}>
+                {clean(w)}
+                {on ? (
+                  <svg viewBox="0 0 100 14" preserveAspectRatio="none" style={{position: 'absolute', left: '-4%', bottom: -10, width: '108%', height: 16, overflow: 'visible'}}>
+                    <path d="M2 9 Q 30 3 55 8 T 98 6" fill="none" stroke={accent} strokeWidth={5} strokeLinecap="round" vectorEffect="non-scaling-stroke"
+                      pathLength={1} strokeDasharray={1} strokeDashoffset={1 - draw} />
+                  </svg>
+                ) : null}
+              </span>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+};

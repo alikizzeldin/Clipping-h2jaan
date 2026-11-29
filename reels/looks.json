@@ -57,6 +57,17 @@
     "hud: arcade (1UP blinking over a running score, GTA6FIED as the HI-SCORE holder, STAGE = episode, the reel's progress as a row of pixel blocks, over a dark bezel band)",
     "cuts: pixels (square pixel blocks in the palette fill the frame in a diagonal sweep, hide the cut, then clear in the same order)"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "id": "leonida-sports-night",
+   "name": "Leonida Sports Night",
+   "mood": "A late-night sports broadcast from Leonida: a score bug with a live clock, lower-third captions with a telestrator stroke under the spoken word, punchy contrast, and a replay stinger on every cut.",
+   "new_code": [
+    "captions: lowerthird (the line sits on a slanted navy broadcast strap with an accent tab; the spoken word turns yellow and a telestrator pen stroke draws under it)",
+    "hud: scorebug (brand block, episode as the score, series on a team tab, a running game clock, a pulsing LIVE pill, a thin progress bar)",
+    "cuts: stinger (three slanted team-colour stripes sweep across the cut while a round brand badge spins in, then sweep off)"
+   ]
   }
  ],
  "ready": []
