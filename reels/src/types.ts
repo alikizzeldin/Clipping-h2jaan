@@ -859,19 +859,42 @@ export type SwitchwheelScene = Base & {
 // Loot found at a spot, drawn (times in seconds into the scene). wreck: a hatch on a wrecked boat
 // opens (`openAt`) and a gold gun rises with its name card (`itemAt`). beach: a flashlight sweeps a
 // sandbar by a beached boat and lands on a gold gun (`itemAt`). shared: two portraits get every gun
-// in `items` (`itemAt`), then a stamp (`stampAt`).
+// in `items` (`itemAt`), then a stamp (`stampAt`). floor: a gun spins down onto a motel carpet (`itemAt`).
 export type LootScene = Base & {
   type: 'loot';
   step: string;
   label: string;
-  mode: 'wreck' | 'beach' | 'shared';
+  mode: 'wreck' | 'beach' | 'shared' | 'floor';
   openAt?: number;
   itemAt?: number;
-  item?: {name: string; sub?: string; kind: 'pistol' | 'shotgun'};
-  items?: ('pistol' | 'shotgun')[];
+  item?: {name: string; sub?: string; kind: 'pistol' | 'shotgun' | 'smg'};
+  items?: ('pistol' | 'shotgun' | 'smg')[];
   people?: [string, string][]; // [name, colour], default Jason and Lucia
   stampAt?: number;
   stampText?: string; // default "YOURS FOR GOOD"
+  ar?: string;
+};
+
+// A motel, drawn (times in seconds into the scene). hall: a top-down plan of the upstairs corridor;
+// the first door flashes LOCKED (`lockAt`), then the near stairs are crossed out and a route runs to
+// the far stairwell (`exitAt`). room: the door swings open (`openAt`), a bathroom card with a struck-
+// through chainsaw pops (`bathAt`).
+export type MotelScene = Base & {
+  type: 'motel';
+  step: string;
+  label: string;
+  mode: 'hall' | 'room';
+  planLabel?: string; // default "MOTEL · UPSTAIRS"
+  lockAt?: number;
+  lockText?: string; // default "LOCKED"
+  exitAt?: number;
+  nearText?: string; // default "NOT THIS ONE"
+  exitText?: string; // default "EXIT HERE ▼"
+  roomNo?: string;
+  openAt?: number;
+  openText?: string; // default "OPEN NOW"
+  bathAt?: number;
+  bathText?: string; // default "MINUS THE CHAINSAW"
   ar?: string;
 };
 
@@ -881,7 +904,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene;
 
 export type Sfx = {src: string; at: number; volume?: number};
 

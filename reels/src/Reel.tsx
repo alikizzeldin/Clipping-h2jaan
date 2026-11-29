@@ -48,6 +48,7 @@ import {Citymap} from './scenes/Citymap';
 import {Loadout} from './scenes/Loadout';
 import {Switchwheel} from './scenes/Switchwheel';
 import {Loot} from './scenes/Loot';
+import {Motel} from './scenes/Motel';
 import {Reel as ReelProps, Scene} from './types';
 import {FPS} from './theme';
 import {applyLook, look} from './looks/state';
@@ -119,6 +120,7 @@ const render = (s: Scene, words: ReelProps['words']) => {
     case 'loadout': return <Loadout s={s} />;
     case 'switchwheel': return <Switchwheel s={s} />;
     case 'loot': return <Loot s={s} />;
+    case 'motel': return <Motel s={s} />;
   }
 };
 

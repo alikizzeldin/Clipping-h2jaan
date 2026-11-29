@@ -13,11 +13,23 @@ import {LootScene} from '../types';
 //           sand and lands on a gold gun lying beside it (`itemAt`), name card.
 //   shared: two portraits; the guns in `items` drop in under each one (`itemAt`), then a stamp
 //           (`stampAt`).
+//   floor:  a patterned motel carpet seen from above; the gun spins down onto it and settles with a
+//           glint, name card (`itemAt`).
 
 const GOLD = '#FFC83D';
 
-export const GunIcon: React.FC<{kind: 'pistol' | 'shotgun'; w: number; color?: string}> = ({kind, w, color = GOLD}) =>
-  kind === 'pistol' ? (
+export const GunIcon: React.FC<{kind: 'pistol' | 'shotgun' | 'smg'; w: number; color?: string}> = ({kind, w, color = GOLD}) =>
+  kind === 'smg' ? (
+    <svg width={w} height={w * 0.5} viewBox="0 0 200 100">
+      <g fill={color} stroke="#2a1d00" strokeWidth={4} strokeLinejoin="round">
+        <rect x={4} y={30} width={60} height={12} rx={3} />
+        <rect x={60} y={22} width={96} height={30} rx={6} />
+        <path d="M150 26 L196 34 L192 52 L150 50 Z" />
+        <path d="M96 52 L112 52 L108 96 L92 96 Z" />
+        <path d="M124 52 L140 52 L146 78 L130 80 Z" />
+      </g>
+    </svg>
+  ) : kind === 'pistol' ? (
     <svg width={w} height={w * 0.45} viewBox="0 0 200 90">
       <g fill={color} stroke="#2a1d00" strokeWidth={4} strokeLinejoin="round">
         <rect x={4} y={24} width={78} height={16} rx={4} />
@@ -184,6 +196,31 @@ const Shared: React.FC<{s: LootScene; frame: number}> = ({s, frame}) => {
   );
 };
 
+const Floor: React.FC<{s: LootScene; frame: number}> = ({s, frame}) => {
+  const itemAt = sec(s.itemAt ?? 0.6);
+  // a motel carpet seen from above; the gun spins down onto it and settles with a glint
+  const drop = interpolate(frame, [itemAt, itemAt + 14], [0, 1], {...clamp, easing: (t) => 1 - Math.pow(1 - t, 3)});
+  const glint = Math.max(0, 1 - Math.abs(frame - itemAt - 18) / 8);
+  const card = pop(frame, itemAt + 10, 10, 0.5, 200);
+  return (
+    <>
+      <div style={{position: 'absolute', left: 90, right: 90, top: 470, height: 620, borderRadius: 16, overflow: 'hidden', border: '6px solid rgba(0,0,0,0.6)',
+        background: 'repeating-linear-gradient(45deg, #5a2230 0 22px, #6b2a3a 22px 44px), #5a2230', boxShadow: 'inset 0 0 120px rgba(0,0,0,0.7)'}}>
+        <div style={{position: 'absolute', inset: 0, background: 'repeating-linear-gradient(-45deg, rgba(230,195,106,0.12) 0 4px, transparent 4px 44px)'}} />
+      </div>
+      {frame >= itemAt ? (
+        <div style={{position: 'absolute', left: 540 - 220, top: 780 - 110, width: 440, display: 'flex', justifyContent: 'center',
+          transform: `scale(${2.2 - 1.2 * drop}) rotate(${(1 - drop) * 220 - 12}deg)`, opacity: Math.min(1, drop * 2), filter: `drop-shadow(0 18px 0 rgba(0,0,0,0.45)) drop-shadow(0 0 ${20 + 30 * glint}px ${GOLD})`}}>
+          <GunIcon kind={s.item?.kind ?? 'smg'} w={420} />
+        </div>
+      ) : null}
+      {glint > 0 ? <div style={{position: 'absolute', left: 680, top: 700, width: 90, height: 90, opacity: glint, background: `radial-gradient(circle, #fff 0%, ${GOLD} 30%, transparent 70%)`}} /> : null}
+      {frame >= itemAt + 10 && s.item ? <Card name={s.item.name} sub={s.item.sub} s={card} top={1150} /> : null}
+      <Flash at={itemAt + 14} length={7} color={GOLD} strength={0.35} />
+    </>
+  );
+};
+
 export const Loot: React.FC<{s: LootScene}> = ({s}) => {
   const frame = useCurrentFrame();
   return (
@@ -192,7 +229,7 @@ export const Loot: React.FC<{s: LootScene}> = ({s}) => {
         <Background broll={s.broll} />
       </SceneIn>
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(6,6,12,0.55) 0%, rgba(6,6,12,0.75) 60%, rgba(6,6,12,0.9) 100%)'}} />
-      {s.mode === 'wreck' ? <Wreck s={s} frame={frame} /> : s.mode === 'beach' ? <Beach s={s} frame={frame} /> : <Shared s={s} frame={frame} />}
+      {s.mode === 'wreck' ? <Wreck s={s} frame={frame} /> : s.mode === 'beach' ? <Beach s={s} frame={frame} /> : s.mode === 'floor' ? <Floor s={s} frame={frame} /> : <Shared s={s} frame={frame} />}
       <StepLabel step={s.step} label={s.label} />
       <Arabic text={s.ar} delay={16} top={1420} size={50} />
     </AbsoluteFill>
