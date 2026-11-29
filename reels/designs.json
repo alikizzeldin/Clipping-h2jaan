@@ -3,6 +3,38 @@
  "entries": [
   {
    "date": "2026-11-29",
+   "episode": "039-capri-cops",
+   "scene": "cage",
+   "variant": "locked: waking from black with blinks under a bare bulb, steel bars slam down with a shake, padlock, LOCKED UP stamp",
+   "new": true,
+   "note": "new scene type 'cage' (modes locked / free)"
+  },
+  {
+   "date": "2026-11-29",
+   "episode": "039-capri-cops",
+   "scene": "cage",
+   "variant": "free: a key ring swings in, the padlock drops, the door bars swing open, prisoner silhouettes run, FREE THE OTHERS chip",
+   "new": true,
+   "note": "second mode"
+  },
+  {
+   "date": "2026-11-29",
+   "episode": "039-capri-cops",
+   "scene": "trunk",
+   "variant": "car from behind, trunk opens, a bag card and a hero shotgun card rise, GRAB IT chip",
+   "new": false,
+   "note": "only 019 used the trunk before; new bag and shotgun icons added"
+  },
+  {
+   "date": "2026-11-29",
+   "episode": "039-capri-cops",
+   "scene": "location",
+   "variant": "paper",
+   "new": false,
+   "note": "last location episodes used hud (037) and gps (036)"
+  },
+  {
+   "date": "2026-11-29",
    "episode": "038-qr-seized",
    "scene": "qrscan",
    "variant": "scan: a TV with an in-game poster and a QR code, a real phone rises in front, a scan line sweeps its camera view, OPEN LINK pill",
