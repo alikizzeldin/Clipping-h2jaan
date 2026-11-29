@@ -112,7 +112,8 @@ export const Tower: React.FC<{s: TowerScene}> = ({s}) => {
       <SceneIn>
         <Background broll={s.broll} />
       </SceneIn>
-      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(40,20,40,0.55) 0%, rgba(120,60,40,0.45) 45%, rgba(10,8,12,0.9) 70%)'}} />
+      {/* a dusk sky behind the tower so its silhouette reads */}
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(28,18,58,0.9) 0%, rgba(120,52,88,0.88) 30%, rgba(236,118,64,0.86) 58%, rgba(14,12,18,0.96) 66%)'}} />
       <svg width={1080} height={1920} style={{position: 'absolute', left: 0, top: 0}}>
         <rect x={0} y={BASE_Y} width={1080} height={200} fill="#0e0d10" />
         <Lattice blink={blink} />

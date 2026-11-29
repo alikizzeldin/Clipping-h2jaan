@@ -718,7 +718,7 @@ export type ScopeScene = Base & {
   target?: 'runner' | 'croc' | 'stare'; // what is in the lens (default the running figure; stare: a man standing still)
   gestureAt?: number; // stare: he looks up and drags a finger across his throat
   shotAt?: number; // a muzzle flash in the lens and a recoil kick; the target stops
-  chipIcon?: 'paw' | 'round'; // the chip's icon (default the paw)
+  chipIcon?: 'paw' | 'round' | 'none'; // the chip's icon (default the paw)
   ar?: string;
 };
 

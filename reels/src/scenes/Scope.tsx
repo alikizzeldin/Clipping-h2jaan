@@ -154,7 +154,7 @@ export const Scope: React.FC<{s: ScopeScene}> = ({s}) => {
         <div style={{position: 'absolute', left: 0, right: 0, top: LY + LR + 34, display: 'flex', justifyContent: 'center', transform: `scale(${dog})`}}>
           <div style={{display: 'flex', alignItems: 'center', gap: 16, fontFamily: F.brand, fontSize: 44, letterSpacing: 3, color: '#0b0b0b', background: C.gold,
             padding: '10px 28px', borderRadius: 14}}>
-            {s.chipIcon === 'round' ? (
+            {s.chipIcon === 'none' ? null : s.chipIcon === 'round' ? (
               <svg width={46} height={46} viewBox="0 0 40 40"><g fill="#0b0b0b"><path d="M16 4 Q20 -1 24 4 L24 12 L16 12 Z" /><rect x={15} y={13} width={10} height={20} rx={1} /><rect x={13.5} y={33} width={13} height={4} rx={1} /></g></svg>
             ) : (
               <svg width={46} height={46} viewBox="0 0 40 40"><g fill="#0b0b0b"><circle cx={20} cy={26} r={9} /><circle cx={9} cy={15} r={4.5} /><circle cx={16} cy={9} r={4.5} /><circle cx={24} cy={9} r={4.5} /><circle cx={31} cy={15} r={4.5} /></g></svg>

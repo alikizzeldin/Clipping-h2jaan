@@ -3,6 +3,46 @@
  "entries": [
   {
    "date": "2026-11-29",
+   "episode": "037-immortal-man",
+   "scene": "tower",
+   "variant": "climb: lattice radio tower against a dusk sky, a dot climbs to the platform, SNIPER RIFLE and PARACHUTE chips pop",
+   "new": true,
+   "note": "new scene type 'tower' (modes climb / chase / jump)"
+  },
+  {
+   "date": "2026-11-29",
+   "episode": "037-immortal-man",
+   "scene": "tower",
+   "variant": "chase: a red figure sprints in for the tower's foot, tracers from the top hit him and do nothing, BULLETS WON'T STOP HIM chip",
+   "new": true,
+   "note": "second mode"
+  },
+  {
+   "date": "2026-11-29",
+   "episode": "037-immortal-man",
+   "scene": "tower",
+   "variant": "jump: the player leaps, the parachute opens and glides off while the red figure starts to climb, ESCAPED stamp",
+   "new": true,
+   "note": "third mode"
+  },
+  {
+   "date": "2026-11-29",
+   "episode": "037-immortal-man",
+   "scene": "scope",
+   "variant": "stare: a white-hot man standing still in the lens looks up and drags a finger across his throat; lock HE SEES YOU; RUN! chip with no icon",
+   "new": true,
+   "note": "new scope variant (target 'stare', gestureAt, chipIcon 'none'); 031 used croc, 028 runner"
+  },
+  {
+   "date": "2026-11-29",
+   "episode": "037-immortal-man",
+   "scene": "location",
+   "variant": "hud",
+   "new": false,
+   "note": "last location episodes used gps (036) and neon + radar (035)"
+  },
+  {
+   "date": "2026-11-29",
    "episode": "036-scarface-little-friend",
    "scene": "motel",
    "variant": "hall: blueprint floor plan of the upstairs corridor, a walker dot reaches the first door (red LOCKED padlock), near stairs crossed out, dashed route to the far stairwell with EXIT HERE",
