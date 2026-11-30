@@ -955,7 +955,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -972,6 +972,42 @@ export type CageScene = Base & {
   openAt?: number;
   runAt?: number;
   freeText?: string; // default "FREE THE OTHERS"
+  ar?: string;
+};
+
+// A store safe with a keypad and an LCD (times in seconds into the scene). list: a search card of
+// codes; one is typed (`tryAt`), ERROR (`errAt`), a stamp (`stampAt`). random: the LCD code rolls
+// (`rollAt`) to a new one (`newAt`) for robbery #2. blast: a sticky bomb (`bombAt`) blows the door
+// (`boomAt`) and burnt bills fly. threat: a worker behind the counter, a reticle locks on (`aimAt`),
+// a push-in (`approachAt`), a chip (`threatAt`). code: a "Safe Code?" prompt (`promptAt`), the worker
+// tells the code while the LCD types it (`tellAt`), the door opens on the cash (`openAt`).
+export type SafeScene = Base & {
+  type: 'safe';
+  step: string;
+  label: string;
+  mode: 'list' | 'random' | 'blast' | 'threat' | 'code';
+  codes?: string[]; // 4-digit codes: [tried or first, second]
+  code?: string; // the code the worker tells (code mode)
+  tag?: string; // pill over the safe; random mode default "SAME STORE"
+  tryAt?: number;
+  errAt?: number;
+  stampAt?: number;
+  stampText?: string; // default "WON'T WORK"
+  randomAt?: number;
+  rollAt?: number;
+  newAt?: number;
+  newText?: string; // default "NEW CODE"
+  bombAt?: number;
+  boomAt?: number;
+  aimAt?: number;
+  approachAt?: number;
+  threatAt?: number;
+  promptAt?: number;
+  promptText?: string; // default "Safe Code?"
+  tellAt?: number;
+  openAt?: number;
+  chipAt?: number;
+  chipText?: string;
   ar?: string;
 };
 

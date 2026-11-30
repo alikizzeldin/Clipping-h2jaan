@@ -3868,5 +3868,185 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "wake_up": "08:41 UTC",
+  "ideas": [
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Stop Googling safe codes: store and bank safe codes are random (rob the same shop twice and you can get a new code), so online lists fail; explosives work but can damage the loot; threaten a worker again and a 'Safe Code?' prompt appears; if one won't talk, try another",
+    "demand": 9,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 8,
+    "visual": 8,
+    "confidence": 7,
+    "score": 7.7,
+    "chosen": "040-safe-codes",
+    "why_not": null,
+    "sources": [
+     "https://beebom.com/gta-6-safe-codes/",
+     "https://www.playnews.gg/en/guides/gta-6-safe-codes-where-to-find-them-and-what-to-do-without-them",
+     "https://gamesfuze.com/guides/gta-6-how-to-unlock-safes-when-robbing-stores/",
+     "https://www.gfinityesports.com/article/gta-6-how-to-open-safe-boxes",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-codes-combinations/"
+    ],
+    "note": "Not said: the count of fixed story codes (4 vs 10), criminal-profile penalty for explosives (one guide), which explosive to use, notes on computer screens and guards."
+   },
+   {
+    "format": "MONEY FILE",
+    "idea": "BuckMe checking limit: money over the cap sits as 'pending', not lost; Family Savings goals unlock perks (20% off RydeMe at $10k, 20% off garages at $100k)",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 7,
+    "fresh": 8,
+    "visual": 6,
+    "confidence": 7,
+    "score": 7.5,
+    "chosen": null,
+    "why_not": "passes (7.5); kept for a later wake-up; tier limits and the Premium unlock differ between guides",
+    "sources": [
+     "https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi",
+     "https://www.powerpyx.com/?p=369740",
+     "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"
+    ]
+   },
+   {
+    "format": "MONEY FILE",
+    "idea": "Marked bills and the Dye Pack Jammer from 'Credit Check'; fences refuse marked cash until you own it",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 7,
+    "confidence": 7,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "6.9 < 7.0; overlaps bank vaults and best fence",
+    "sources": [
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-laundering-explained/",
+     "https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "GTA+ perks inside single-player (Elegy, Crosstown garage) and the GTA+ Boosts toggle to switch them off",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 6,
+    "fresh": 8,
+    "visual": 7,
+    "confidence": 7,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "6.9 < 7.0; discount rates and post-cancel access differ",
+    "sources": [
+     "https://support.rockstargames.com/articles/26KW2dEj0DijhIBv89ZlO6/toggling-gta-benefits-off-and-on-in-grand-theft-auto-vi",
+     "https://www.gtabase.com/gta-6/properties/gta-plus-crosstown-garage"
+    ]
+   },
+   {
+    "format": "DON'T MISS",
+    "idea": "The free GTA+ pre-order month auto-renews at full price unless you cancel",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 6,
+    "fresh": 7,
+    "visual": 4,
+    "confidence": 8,
+    "score": 6.7,
+    "chosen": null,
+    "why_not": "6.7 < 7.0; weak visuals",
+    "sources": [
+     "https://support.rockstargames.com/en-US/articles/3SZF8cy8dG7lHsLf38uWK1/redeeming-the-one-month-gta-membership-included-with-your-grand-theft-auto-vi-pre-order",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-free-pre-order-bonus-comes-with-a-catch-its-automatically-set-to-charge-you-a-month-after-redeeming-it/"
+    ]
+   },
+   {
+    "format": "DON'T MISS",
+    "idea": "$20,000 pocket-cash cap; carried cash is lost when Wasted or Busted",
+    "demand": 7,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 6,
+    "visual": 7,
+    "confidence": 7,
+    "score": 6.5,
+    "chosen": null,
+    "why_not": "6.5 < 7.0; cap figure disputed",
+    "sources": [
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-system-explained/",
+     "https://gtaintel.com/news/gta-6-money-system-explained"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Jason and Lucia's hidden relationship meter (4 tiers, hold Right on the D-pad)",
+    "demand": 7,
+    "payoff": 6,
+    "retention": 7,
+    "fresh": 7,
+    "visual": 8,
+    "confidence": 7,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "6.9 < 7.0; tier names differ",
+    "sources": [
+     "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Hold the touchpad to reset a stuck car",
+    "demand": 6,
+    "payoff": 6,
+    "retention": 5,
+    "fresh": 8,
+    "visual": 8,
+    "confidence": 6,
+    "score": 6.2,
+    "chosen": null,
+    "why_not": "6.2 < 7.0; lower-tier sources only",
+    "sources": [
+     "https://xboxplay.games/gta-6/gta-6-how-to-reset-a-stuck-vehicle-hold-touchpad-77424",
+     "https://allthings.how/?p=360510"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Push a flipped car back over (L3 + hold Square/X)",
+    "demand": 6,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 7,
+    "visual": 9,
+    "confidence": 5,
+    "score": 6.2,
+    "chosen": null,
+    "why_not": "6.2 < 7.0; one source, a pre-launch report said it was cut",
+    "sources": [
+     "https://kotaku.com/two-cool-hidden-features-gta-6-doesnt-explain-flipping-and-sitting-2000757835"
+    ]
+   },
+   {
+    "format": "GTA 6 NEWS",
+    "idea": "Schreier: Rockstar plans 'sideways expansion' with GTA 6's tools",
+    "demand": 8,
+    "payoff": 5,
+    "retention": 5,
+    "fresh": 6,
+    "visual": 5,
+    "confidence": 4,
+    "score": 5.7,
+    "chosen": null,
+    "why_not": "5.7 < 7.0; date not confirmed; a journalist's account, no announcement",
+    "sources": [
+     "https://www.tweaktown.com/news/114964/rockstar-plans-sideways-expansion-for-gta-6-to-deliver-more-stuff-faster/index.html",
+     "https://gamingbolt.com/rockstars-next-game-wont-take-8-years-as-gta-6-tools-allow-team-to-do-things-more-quickly"
+    ]
+   }
+  ]
  }
 ]
