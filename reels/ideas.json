@@ -4283,5 +4283,114 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "wake_up": "22:41 UTC",
+  "ideas": [
+   {
+    "format": "DON'T MISS",
+    "idea": "GTA+ in story mode: Chapter 3 with an active membership gives a widebody '90 Annis Elegy and a Crosstown garage (weapon locker, fence stolen goods); the free pre-order month auto-renews and charges you a month after redeeming",
+    "demand": 8,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 8,
+    "visual": 6,
+    "confidence": 8,
+    "score": 7.4,
+    "chosen": "043-gta-plus-elegy",
+    "why_not": null,
+    "sources": [
+     "https://www.rockstargames.com/VI/gta-plus",
+     "https://www.gtabase.com/gta-6/properties/gta-plus-crosstown-garage",
+     "https://www.gtaboom.com/gta-members-get-an-exclusive-car-and-garage-in-gta-6-c5ae",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-free-pre-order-bonus-comes-with-a-catch-its-automatically-set-to-charge-you-a-month-after-redeeming-it/",
+     "https://www.playnews.gg/en/guides/gta-6-on-ps5-how-to-disable-gta-before-getting-charged-and-ripped-off"
+    ],
+    "note": "Combines two earlier ideas (GTA+ perks 6.9, auto-renew 6.7), confidence 8 from Rockstar's own pages. Not said: whether you keep the car after cancelling (GTABoom vs Polygon disagree), discount percentages, claim deadlines. $7.99 is the US price."
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Outfits: your personal vehicle holds up to five outfits, change anywhere from the weapon wheel; a full change helps lose the cops",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 6,
+    "fresh": 7,
+    "visual": 7,
+    "confidence": 6,
+    "score": 6.7,
+    "chosen": null,
+    "why_not": "6.6 < 7.0; heat overlaps m112",
+    "sources": [
+     "https://www.purexbox.com/features/12-particularly-useful-gta-6-tips-the-game-hardly-tells-you-about",
+     "https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Double-tap exit to bail and jam the accelerator (car as a weapon); duck in a parked car to hide from police",
+    "demand": 6,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 5,
+    "visual": 8,
+    "confidence": 7,
+    "score": 6.2,
+    "chosen": null,
+    "why_not": "6.2 < 7.0; rated before (5.6)",
+    "sources": [
+     "https://www.purexbox.com/features/12-particularly-useful-gta-6-tips-the-game-hardly-tells-you-about",
+     "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-heres-11-cool-hidden-tips-and-tricks-the-game-doesnt-tell-you-about"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Literal Easter egg from the tower nest (re-checked)",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 7,
+    "visual": 8,
+    "confidence": 5,
+    "score": 6.8,
+    "chosen": null,
+    "why_not": "6.8 < 7.0; details unconfirmed",
+    "sources": [
+     "https://www.ibtimes.co.uk/gta-6-player-discovers-literal-easter-egg-leonida-1833342"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Jason and Lucia's hidden relationship meter (re-checked)",
+    "demand": 7,
+    "payoff": 6,
+    "retention": 7,
+    "fresh": 7,
+    "visual": 8,
+    "confidence": 7,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "6.9 < 7.0",
+    "sources": [
+     "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/"
+    ]
+   },
+   {
+    "format": "MONEY FILE",
+    "idea": "Marked bills and the Dye Pack Jammer (re-checked)",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 7,
+    "confidence": 7,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "6.9 < 7.0",
+    "sources": [
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-laundering-explained/"
+    ]
+   }
+  ]
  }
 ]

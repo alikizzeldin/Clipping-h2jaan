@@ -1,0 +1,381 @@
+{
+ "episode": 43,
+ "kind": "missable",
+ "topic": "GTA+ in GTA 6 story mode: reach Chapter 3 with an active membership for a widebody '90 Annis Venturas BLVD Elegy and a 1-car Crosstown garage with a weapon locker where you can fence stolen goods; the free pre-order month auto-renews and charges you a month after redeeming, so cancel auto-renew",
+ "title": {
+  "en": "Your free GTA+ month hides a car in GTA 6 🚗",
+  "ar": "شهر GTA+ المجاني فيه سيارة مخفية 🚗"
+ },
+ "summary": "Your free GTA+ month hides a car in GTA 6's story. Reach Chapter 3 with an active membership and you get a widebody '90 Annis Elegy, plus a Crosstown garage with a weapon locker where you can fence stolen goods. But the free pre-order month has a catch: it renews itself and charges you a month after you redeem it. Cancel auto-renew before then.",
+ "summary_ar": "شهر GTA+ المجاني فيه سيارة مخفية في قصة GTA 6. وصّل الفصل 3 وعضويتك فعّالة وتاخذ Annis Elegy موديل 90 ويدبودي، مع كراج في كروس تاون فيه خزنة سلاح وتقدر تبيع فيه المسروقات. بس الشهر المجاني له فخ: يتجدد لحاله ويسحب منك بعد شهر من التفعيل. ألغِ التجديد التلقائي قبلها.",
+ "keywords": [
+  "GTA6",
+  "GTA6Tips",
+  "GTAPlus",
+  "GTA6Cars",
+  "GTA6Garage",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 8,
+  "payoff": 7,
+  "retention": 7,
+  "fresh": 8,
+  "visual": 6,
+  "confidence": 8,
+  "score": 7.4
+ },
+ "sources": [
+  "https://www.rockstargames.com/VI/gta-plus",
+  "https://www.gtabase.com/gta-6/properties/gta-plus-crosstown-garage",
+  "https://www.gtaboom.com/gta-members-get-an-exclusive-car-and-garage-in-gta-6-c5ae",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-free-pre-order-bonus-comes-with-a-catch-its-automatically-set-to-charge-you-a-month-after-redeeming-it/",
+  "https://www.playnews.gg/en/guides/gta-6-on-ps5-how-to-disable-gta-before-getting-charged-and-ripped-off",
+  "https://support.rockstargames.com/en-US/articles/3SZF8cy8dG7lHsLf38uWK1/redeeming-the-one-month-gta-membership-included-with-your-grand-theft-auto-vi-pre-order",
+  "https://www.analyticsinsight.net/news/rockstar-is-giving-gta-members-a-free-supercar-alongside-several-exclusive-rewards"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7b/clip_01M7VRW5RA71X4HP9C6P4KQ7KT/playlist.m3u8",
+     "channel": "paymoneywubby",
+     "start": 0.0,
+     "dur": 4.56,
+     "x": 700
+    }
+   ]
+  },
+  "garage": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 6.0,
+     "dur": 5.72,
+     "x": 500
+    }
+   ]
+  },
+  "perks": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 103.0,
+     "dur": 4.52,
+     "x": 1000
+    }
+   ]
+  },
+  "catch": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 8.0,
+     "dur": 8.64,
+     "x": 900
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/09/clip_01M7Q6529T4FAM3XK3FBXA5MJY/playlist.m3u8",
+     "channel": "eray",
+     "start": 56.0,
+     "dur": 4.16,
+     "x": 420
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "mystery",
+  "bpm": 98,
+  "seed": 431,
+  "drop": 4.56,
+  "break": 14.8,
+  "back": 17.44,
+  "outro": 23.44
+ },
+ "reel": {
+  "series": "DON'T MISS",
+  "episode": 43,
+  "duration": 27.6,
+  "musicVolume": 0.42,
+  "style": "leonida-y2k",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 4.56,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "warm",
+     "dim": 0.4,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "DON'T MISS",
+    "kicker": "YOUR FREE GTA+ MONTH",
+    "title": [
+     "HIDES",
+     "A CAR"
+    ],
+    "color": "gold",
+    "tag": "STORY MODE",
+    "tagAt": 3.3,
+    "ar": "شهر GTA+ المجاني… فيه سيارة"
+   },
+   {
+    "type": "garage",
+    "from": 4.56,
+    "to": 10.28,
+    "broll": {
+     "src": "garage",
+     "grade": "night",
+     "dim": 0.45,
+     "blur": 3
+    },
+    "step": "01",
+    "label": "CHAPTER 3",
+    "code": "0003",
+    "typeAt": 0.32,
+    "typeEnd": 1.04,
+    "openAt": 2.56,
+    "car": "'90 ANNIS ELEGY",
+    "carSub": "WIDEBODY · GTA+ MEMBERS",
+    "carAt": 3.12,
+    "sign": "GTA+",
+    "ar": "الفصل 3… وتاخذ Elegy ويدبودي"
+   },
+   {
+    "type": "list",
+    "from": 10.28,
+    "to": 14.8,
+    "broll": {
+     "src": "perks",
+     "grade": "warm",
+     "dim": 0.12,
+     "zoom": [
+      1.02,
+      1.1
+     ]
+    },
+    "chip": "GTA+",
+    "label": "CROSSTOWN GARAGE",
+    "cardAt": 0.1,
+    "arAt": 0.6,
+    "items": [
+     {
+      "text": "1-CAR GARAGE",
+      "status": "CROSSTOWN",
+      "ok": true,
+      "at": 0.92,
+      "icon": "house"
+     },
+     {
+      "text": "WEAPON LOCKER",
+      "status": "INSIDE",
+      "ok": true,
+      "at": 1.64,
+      "icon": "gun"
+     },
+     {
+      "text": "FENCE STOLEN GOODS",
+      "status": "ON SITE",
+      "ok": true,
+      "at": 2.96,
+      "icon": "cash"
+     }
+    ],
+    "ar": "كراج كروس تاون… خزنة سلاح وبيع المسروقات"
+   },
+   {
+    "type": "receipt",
+    "from": 14.8,
+    "to": 23.44,
+    "broll": {
+     "src": "catch",
+     "grade": "warm",
+     "dim": 0.45,
+     "blur": 5
+    },
+    "step": "!!",
+    "label": "THE CATCH",
+    "title": "GTA+ MEMBERSHIP",
+    "sub": "PRE-ORDER BONUS",
+    "lines": [
+     {
+      "text": "FREE MONTH",
+      "amount": "$0.00",
+      "at": 0.4,
+      "color": "green"
+     },
+     {
+      "text": "AUTO-RENEW",
+      "amount": "ON",
+      "at": 2.84,
+      "color": "red"
+     },
+     {
+      "text": "AFTER 1 MONTH",
+      "amount": "$7.99/MO",
+      "at": 4.04,
+      "color": "red",
+      "big": true
+     }
+    ],
+    "stamp": {
+     "text": "CANCEL AUTO-RENEW",
+     "at": 6.32,
+     "color": "red"
+    },
+    "ar": "يتجدد لحاله ويسحب فلوس… ألغِ التجديد"
+   },
+   {
+    "type": "cta",
+    "from": 23.44,
+    "to": 27.6,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "warm",
+     "dim": 0.25
+    },
+    "line1": "A new GTA 6 secret",
+    "line2": "every day",
+    "button": "FOLLOW @GTA6FIED",
+    "ar": "تابعنا… كل يوم سر جديد في GTA 6",
+    "next": "NEXT GAME · TOMORROW"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.55
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 1.76,
+    "volume": 0.55
+   },
+   {
+    "src": "impact.wav",
+    "at": 2.24,
+    "volume": 0.6
+   },
+   {
+    "src": "ping.wav",
+    "at": 3.3,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 4.5,
+    "volume": 0.5
+   },
+   {
+    "src": "tick.wav",
+    "at": 4.9,
+    "volume": 0.4
+   },
+   {
+    "src": "tick.wav",
+    "at": 5.2,
+    "volume": 0.4
+   },
+   {
+    "src": "ping.wav",
+    "at": 5.62,
+    "volume": 0.4
+   },
+   {
+    "src": "riser.wav",
+    "at": 7.0,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 7.68,
+    "volume": 0.6
+   },
+   {
+    "src": "trophy.wav",
+    "at": 7.7,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 10.22,
+    "volume": 0.5
+   },
+   {
+    "src": "ping.wav",
+    "at": 11.2,
+    "volume": 0.4
+   },
+   {
+    "src": "ping.wav",
+    "at": 11.92,
+    "volume": 0.4
+   },
+   {
+    "src": "cash.wav",
+    "at": 13.24,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 14.74,
+    "volume": 0.5
+   },
+   {
+    "src": "tick.wav",
+    "at": 15.2,
+    "volume": 0.4
+   },
+   {
+    "src": "error.wav",
+    "at": 17.64,
+    "volume": 0.4
+   },
+   {
+    "src": "coins.wav",
+    "at": 18.84,
+    "volume": 0.45
+   },
+   {
+    "src": "impact.wav",
+    "at": 21.12,
+    "volume": 0.65
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 23.38,
+    "volume": 0.55
+   },
+   {
+    "src": "impact.wav",
+    "at": 23.46,
+    "volume": 0.5
+   }
+  ]
+ }
+}

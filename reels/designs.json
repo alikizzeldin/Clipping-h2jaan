@@ -3,6 +3,27 @@
  "entries": [
   {
    "date": "2026-11-30",
+   "episode": "043-gta-plus-elegy",
+   "scene": "garage",
+   "variant": "storage unit keypad + roll-up door reveal (GTA+ sign, '90 Annis Elegy chip)",
+   "new": false
+  },
+  {
+   "date": "2026-11-30",
+   "episode": "043-gta-plus-elegy",
+   "scene": "list",
+   "variant": "default list card (GTA+ chip: garage, weapon locker, fence)",
+   "new": false
+  },
+  {
+   "date": "2026-11-30",
+   "episode": "043-gta-plus-elegy",
+   "scene": "receipt",
+   "variant": "thermal receipt + rubber stamp (membership: free month, auto-renew ON, $7.99/MO, CANCEL AUTO-RENEW)",
+   "new": false
+  },
+  {
+   "date": "2026-11-30",
    "episode": "042-buckme-pending",
    "scene": "bankapp",
    "variant": "pending: BuckMe app on a phone, ACCOUNT FULL with a red limit bar, incoming rows slide in as PENDING with ticking clocks, STORY UPGRADE banner, bar grows, rows flip to RECEIVED",
