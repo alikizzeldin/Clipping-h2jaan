@@ -17,7 +17,7 @@ const BX = 44;
 const BW = 1080 - BX * 2;
 const BY = 400;
 const COL = (BW - 60) / 2;
-const CARD_H = 128;
+const CARD_H = 150;
 const GAP = 16;
 
 type Item = BugboardScene['items'][number];
@@ -65,7 +65,7 @@ const Card: React.FC<{item: Item; x: number; y: number; done: number; lift: numb
       border: `4px solid ${border}`, boxShadow: `0 ${10 + lift * 24}px ${24 + lift * 30}px rgba(0,0,0,${0.45 + lift * 0.2})`, transform: `rotate(${lift * -4}deg) scale(${1 + lift * 0.06})`,
       display: 'flex', alignItems: 'center', gap: 16, padding: '0 18px', boxSizing: 'border-box'}}>
       <div style={{flex: '0 0 auto'}}><Icon icon={item.icon} color={ok ? C.green : '#ff8a9a'} /></div>
-      <div style={{fontFamily: F.brand, fontSize: 29, lineHeight: 1.12, color: '#fff', letterSpacing: 0.5}}>{item.text}</div>
+      <div style={{fontFamily: F.brand, fontSize: 35, lineHeight: 1.08, color: '#fff', letterSpacing: 0.5}}>{item.text}</div>
       {ok ? (
         <div style={{position: 'absolute', right: -14, top: -16, width: 50, height: 50, borderRadius: 25, background: C.green, display: 'flex', alignItems: 'center', justifyContent: 'center',
           transform: `scale(${Math.min(1.25, done)})`, boxShadow: '0 6px 0 rgba(0,0,0,0.4)'}}>
@@ -172,6 +172,18 @@ const Rip: React.FC<{s: BugboardScene; frame: number}> = ({s, frame}) => {
         {/* the strike */}
         <div style={{position: 'absolute', left: 20, top: 160, height: 14, width: `${strike * 92}%`, background: C.red, borderRadius: 7, transform: 'rotate(-6deg)', boxShadow: '0 0 18px rgba(255,60,80,0.8)'}} />
       </div>
+      {/* unlimited: bottles keep popping in until the strike */}
+      {frame < strikeAt + 8 ? (
+        <div style={{position: 'absolute', left: 0, right: 0, top: 930, display: 'flex', justifyContent: 'center', alignItems: 'flex-end', gap: 18,
+          opacity: interpolate(frame, [strikeAt, strikeAt + 8], [1, 0], clamp)}}>
+          {[0, 1, 2, 3, 4].map((k) => {
+            const cyc = (frame - 8 - k * 6 + 300) % 30;
+            const sc = frame < 8 + k * 6 ? 0 : cyc < 8 ? pop(cyc, 0, 9, 0.4, 260) : 1;
+            return <div key={k} style={{transform: `scale(${sc}) translateY(${cyc < 8 ? (8 - cyc) * -3 : 0}px)`}}><Bottle size={84} /></div>;
+          })}
+          <div style={{fontFamily: F.display, fontSize: 120, lineHeight: 0.9, color: C.gold, marginLeft: 10}}>∞</div>
+        </div>
+      ) : null}
       {/* the tombstone */}
       {frame >= ripAt ? (
         <div style={{position: 'absolute', left: 340, width: 400, top: 900 + rise * 420, height: 300, overflow: 'hidden'}}>

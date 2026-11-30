@@ -1,0 +1,348 @@
+{
+ "episode": 41,
+ "kind": "news",
+ "topic": "GTA 6 update 1.003 (Nov 30) on PS5 and Xbox Series X|S with 100+ fixes: stuck weather, missing story missions, stuck in first person after the phone, mission blips gone from the map; the unlimited-Zombix mission bug is fixed too",
+ "title": {
+  "en": "GTA 6's new patch kills a glitch you'll miss 😬",
+  "ar": "تحديث GTA 6 قتل خلل بتفقده 😬"
+ },
+ "summary": "BREAKING: Rockstar just patched GTA 6 again. Update 1.003 landed today, November 30, on PS5 and Xbox Series X|S with over 100 fixes. Weather that never changes, story missions that never showed up, getting stuck in first person after using your phone, and mission blips vanishing from your map are all fixed. The bad news: the unlimited Zombix glitch is dead. Update now.",
+ "summary_ar": "عاجل: روكستار نزّلت تحديث جديد لـ GTA 6. التحديث 1.003 نزل اليوم 30 نوفمبر على PS5 وXbox Series X|S بأكثر من 100 إصلاح. الطقس اللي ما يتغير، مهمات القصة اللي ما تطلع، التعليق في منظور الشخص الأول بعد الجوال، وعلامات المهمات اللي تختفي من الخريطة: كلها انصلحت. الخبر السيئ: خلل الزومبكس اللامحدود انتهى. حدّث لعبتك الحين.",
+ "keywords": [
+  "GTA6",
+  "GTA6News",
+  "GTA6Update",
+  "GTA6Patch",
+  "GTA6PatchNotes",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 9,
+  "payoff": 7,
+  "retention": 7,
+  "fresh": 9,
+  "visual": 6,
+  "confidence": 8,
+  "score": 7.8
+ },
+ "sources": [
+  "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
+  "https://mp1st.com/title-updates-and-patches/gta-6-update-1-003-released-on-november-30",
+  "https://insider-gaming.com/gta-6-patch-notes-today-update/",
+  "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/Update-01-003-000-Patch-Notes-PS5-Xbox-1561471/"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7b/clip_01M7VRW5RA71X4HP9C6P4KQ7KT/playlist.m3u8",
+     "channel": "paymoneywubby",
+     "start": 0.0,
+     "dur": 3.92,
+     "x": 700
+    }
+   ]
+  },
+  "news": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 21.0,
+     "dur": 4.12,
+     "x": 760
+    }
+   ]
+  },
+  "board": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 158.0,
+     "dur": 12.12,
+     "x": 1000
+    }
+   ]
+  },
+  "rip": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 13.0,
+     "dur": 4.8,
+     "x": 900
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/09/clip_01M7Q6529T4FAM3XK3FBXA5MJY/playlist.m3u8",
+     "channel": "eray",
+     "start": 55.0,
+     "dur": 4.04,
+     "x": 420
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "mystery",
+  "bpm": 114,
+  "seed": 409,
+  "drop": 3.92,
+  "break": 20.16,
+  "back": 23.92,
+  "outro": 24.96
+ },
+ "reel": {
+  "series": "GTA 6 NEWS",
+  "episode": 41,
+  "duration": 29.0,
+  "musicVolume": 0.42,
+  "style": "leonida-y2k",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 3.92,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "cold",
+     "dim": 0.3,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "BREAKING",
+    "kicker": "ROCKSTAR JUST PATCHED",
+    "title": [
+     "GTA 6",
+     "AGAIN"
+    ],
+    "color": "red",
+    "tag": "UPDATE 1.003",
+    "tagAt": 3.2,
+    "ar": "عاجل: تحديث جديد لـ GTA 6"
+   },
+   {
+    "type": "headline",
+    "from": 3.92,
+    "to": 8.04,
+    "captions": true,
+    "broll": {
+     "src": "news",
+     "grade": "night",
+     "dim": 0.4,
+     "blur": 4
+    },
+    "tag": "PATCH NOTES",
+    "source": "ROCKSTAR GAMES",
+    "date": "NOV 30, 2026",
+    "headline": "Update 1.003 is live on PS5 and Xbox Series X|S: 100+ fixes",
+    "typeAt": 0.3,
+    "ar": "أكثر من 100 إصلاح… وواحد ما بيعجبك"
+   },
+   {
+    "type": "bugboard",
+    "from": 8.04,
+    "to": 20.16,
+    "broll": {
+     "src": "board",
+     "grade": "night",
+     "dim": 0.4
+    },
+    "step": "01",
+    "label": "WHAT'S FIXED",
+    "mode": "board",
+    "title": "UPDATE 1.003",
+    "items": [
+     {
+      "text": "WEATHER NEVER CHANGES",
+      "icon": "weather",
+      "at": 1.8
+     },
+     {
+      "text": "STORY MISSIONS MISSING",
+      "icon": "story",
+      "at": 4.84
+     },
+     {
+      "text": "STUCK IN FIRST PERSON AFTER PHONE",
+      "icon": "phone",
+      "at": 8.36
+     },
+     {
+      "text": "MISSION BLIPS GONE FROM MAP",
+      "icon": "map",
+      "at": 11.32
+     }
+    ],
+    "ar": "الطقس، المهمات، الجوال والخريطة… انصلحت"
+   },
+   {
+    "type": "bugboard",
+    "from": 20.16,
+    "to": 24.96,
+    "broll": {
+     "src": "rip",
+     "grade": "night",
+     "dim": 0.4
+    },
+    "step": "02",
+    "label": "THE BAD ONE",
+    "mode": "rip",
+    "items": [
+     {
+      "text": "UNLIMITED ZOMBIX",
+      "sub": "MISSION BUG",
+      "icon": "pill",
+      "at": 0
+     }
+    ],
+    "strikeAt": 2.96,
+    "ripAt": 3.3,
+    "updateAt": 3.76,
+    "sizeText": "PS5 1.18 GB · XBOX 2.34 GB",
+    "ar": "خلل الزومبكس اللامحدود… انتهى"
+   },
+   {
+    "type": "cta",
+    "from": 24.96,
+    "to": 29.0,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "warm",
+     "dim": 0.25
+    },
+    "line1": "Every day's",
+    "line2": "GTA 6 news",
+    "button": "FOLLOW @GTA6FIED",
+    "ar": "تابعنا… كل يوم أخبار GTA 6",
+    "next": "MORE NEWS TOMORROW"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.55
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 2.32,
+    "volume": 0.55
+   },
+   {
+    "src": "impact.wav",
+    "at": 3.04,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 3.86,
+    "volume": 0.5
+   },
+   {
+    "src": "tick.wav",
+    "at": 4.3,
+    "volume": 0.35
+   },
+   {
+    "src": "ping.wav",
+    "at": 7.0,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 7.98,
+    "volume": 0.5
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 9.84,
+    "volume": 0.35
+   },
+   {
+    "src": "ping.wav",
+    "at": 10.2,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 12.88,
+    "volume": 0.35
+   },
+   {
+    "src": "ping.wav",
+    "at": 13.24,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 16.4,
+    "volume": 0.35
+   },
+   {
+    "src": "ping.wav",
+    "at": 16.76,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 19.36,
+    "volume": 0.35
+   },
+   {
+    "src": "trophy.wav",
+    "at": 19.72,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 20.1,
+    "volume": 0.5
+   },
+   {
+    "src": "error.wav",
+    "at": 23.12,
+    "volume": 0.45
+   },
+   {
+    "src": "impact.wav",
+    "at": 23.46,
+    "volume": 0.6
+   },
+   {
+    "src": "ping.wav",
+    "at": 23.92,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 24.9,
+    "volume": 0.55
+   },
+   {
+    "src": "impact.wav",
+    "at": 24.98,
+    "volume": 0.5
+   }
+  ]
+ }
+}

@@ -3,6 +3,28 @@
  "entries": [
   {
    "date": "2026-11-30",
+   "episode": "041-patch-1003",
+   "scene": "bugboard",
+   "variant": "board: a bug tracker with BUGS and FIXED columns; each card lifts and arcs across to FIXED on the spoken 'Fixed', turns green with a tick; header counter n/4 FIXED",
+   "new": true,
+   "note": "new scene type 'bugboard' (modes board / rip)"
+  },
+  {
+   "date": "2026-11-30",
+   "episode": "041-patch-1003",
+   "scene": "bugboard",
+   "variant": "rip: a Zombix pill-bottle card with an infinity badge and a looping row of popping bottles; struck through, badge drops to x1, RIP tombstone rises, UPDATE NOW button with download bar and sizes",
+   "new": true
+  },
+  {
+   "date": "2026-11-30",
+   "episode": "041-patch-1003",
+   "scene": "headline",
+   "variant": "default (PATCH NOTES card typing the update line)",
+   "new": false
+  },
+  {
+   "date": "2026-11-30",
    "episode": "040-safe-codes",
    "scene": "safe",
    "variant": "list: a search card of codes that 'work' under a store safe; one is typed in, the LCD flashes ERROR with a shake, the row is struck through, WON'T WORK stamp",
