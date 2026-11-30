@@ -955,7 +955,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1027,6 +1027,28 @@ export type BugboardScene = Base & {
   updateAt?: number;
   updateText?: string; // default "UPDATE NOW"
   sizeText?: string;
+  ar?: string;
+};
+
+// A banking app on a phone (times in seconds into the scene). pending: checking at FULL, incoming
+// rows slide in as PENDING (`rows[].at`), a STORY UPGRADE (`upgradeAt`) grows the limit and the rows
+// flip to RECEIVED. locked: bills fly into Family Savings (`moveAt`), WITHDRAW is tapped and stays
+// locked (`lockAt`), a stamp (`stampAt`). perks: a savings-goal track; each milestone unlocks at its `at`.
+export type BankappScene = Base & {
+  type: 'bankapp';
+  step: string;
+  label: string;
+  mode: 'pending' | 'locked' | 'perks';
+  fullText?: string; // default "ACCOUNT FULL"
+  upText?: string; // default "LIMIT RAISED"
+  rows?: {amount: string; label: string; at: number}[];
+  upgradeAt?: number;
+  bannerText?: string; // default "STORY UPGRADE"
+  moveAt?: number;
+  lockAt?: number;
+  stampAt?: number;
+  stampText?: string; // default "NO WITHDRAWALS"
+  perks?: {goal: string; perk: string; at: number; icon?: 'car' | 'garage' | 'lock'}[];
   ar?: string;
 };
 
