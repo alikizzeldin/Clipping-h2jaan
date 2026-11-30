@@ -57,8 +57,7 @@ const Bottle: React.FC<{size: number}> = ({size}) => (
   </svg>
 );
 
-const Card: React.FC<{item: Item; x: number; y: number; done: number; lift: number; w: number}> = ({item, x, y, done, lift, w}) => {
-  const ok = done >= 1;
+const Card: React.FC<{item: Item; x: number; y: number; ok: boolean; done: number; lift: number; w: number}> = ({item, x, y, ok, done, lift, w}) => {
   const border = ok ? C.green : 'rgba(255,90,110,0.9)';
   return (
     <div style={{position: 'absolute', left: x, top: y, width: w, height: CARD_H, borderRadius: 18, background: ok ? 'rgba(18,40,30,0.96)' : 'rgba(34,16,24,0.96)',
@@ -132,7 +131,7 @@ const Board: React.FC<{s: BugboardScene; frame: number; intro: number}> = ({s, f
         const enter = interpolate(frame, [i * 2, i * 2 + 8], [0, 1], clamp);
         return (
           <div key={it.text} style={{opacity: enter, transform: `translateY(${(1 - enter) * 40}px)`}}>
-            <Card item={it} x={x} y={y} done={done} lift={lift} w={COL - 16} />
+            <Card item={it} x={x} y={y} ok={frame >= at + 10} done={done} lift={lift} w={COL - 16} />
           </div>
         );
       })}
