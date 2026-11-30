@@ -206,7 +206,37 @@ const Stinger: React.FC<{f: number}> = ({f}) => {
   );
 };
 
-const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger};
+// A Y2K sparkle cut: a four-point star bursts open and spins over the cut with a white flash, and
+// a ring of small sparkles flies outwards and fades.
+const StarPath = 'M0 -50 C6 -10 10 -6 50 0 C10 6 6 10 0 50 C-6 10 -10 6 -50 0 C-10 -6 -6 -10 0 -50 Z';
+const Sparkle: React.FC<{f: number}> = ({f}) => {
+  if (f < -LEAD || f > 9) return null;
+  const grow = interpolate(f, [-LEAD, 0, 6], [0, 1, 0.2], clamp);
+  const flash = interpolate(f, [-2, 0, 4], [0, 0.85, 0], clamp);
+  const burst = interpolate(f, [-2, 9], [0, 1], clamp);
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 50%, #ffffff 0%, #ffd6f5 35%, rgba(160,107,255,0.6) 70%, rgba(124,249,255,0) 100%)', opacity: flash}} />
+      <svg width={1080} height={1920} style={{position: 'absolute', left: 0, top: 0}}>
+        <g transform={`translate(540 960) rotate(${f * 9}) scale(${grow * 14})`} opacity={Math.min(1, grow * 1.4)}>
+          <path d={StarPath} fill="#ffffff" />
+        </g>
+        {Array.from({length: 10}).map((_, i) => {
+          const a = (i / 10) * Math.PI * 2;
+          const r = 120 + 620 * burst;
+          return (
+            <g key={i} transform={`translate(${540 + Math.cos(a) * r} ${960 + Math.sin(a) * r * 1.3}) rotate(${f * 20 + i * 30}) scale(${0.5 + 0.3 * Math.sin(i)})`}
+              opacity={1 - burst}>
+              <path d={StarPath} fill={i % 2 ? '#7cf9ff' : '#ff8be0'} />
+            </g>
+          );
+        })}
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
+const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle};
 
 export const CutFx: React.FC<{kind: CutStyle; n?: number}> = ({kind, n}) => {
   const frame = useCurrentFrame();

@@ -172,5 +172,47 @@ export const ScorebugHud: React.FC<HudProps> = ({series, episode}) => {
   );
 };
 
-export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud};
+// A Y2K media player: a translucent capsule with a play glyph, NOW PLAYING over the brand and the
+// episode, a bouncing equalizer and the elapsed / total time, plus a glossy progress slider.
+export const Mp3Hud: React.FC<HudProps> = ({series, episode}) => {
+  const {frame, enter, progress} = useEnter();
+  const {durationInFrames} = useVideoConfig();
+  const tm = (f: number) => {
+    const s = Math.floor(f / FPS);
+    return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+  };
+  const bars = 9;
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none', opacity: enter, transform: `translateY(${(1 - enter) * -30}px)`}}>
+      <div style={{position: 'absolute', top: 118, left: 50, right: 50, height: 92, borderRadius: 46, display: 'flex', alignItems: 'center', gap: 18, padding: '0 26px',
+        background: 'linear-gradient(180deg, rgba(255,255,255,0.55) 0%, rgba(200,210,240,0.28) 48%, rgba(60,40,110,0.45) 52%, rgba(30,20,70,0.6) 100%)',
+        border: '2px solid rgba(255,255,255,0.7)', boxShadow: '0 10px 30px rgba(0,0,0,0.35), inset 0 2px 0 rgba(255,255,255,0.8)'}}>
+        <div style={{width: 54, height: 54, borderRadius: 27, background: 'linear-gradient(180deg, #ffffff, #b9c2da)', display: 'flex', alignItems: 'center', justifyContent: 'center',
+          boxShadow: 'inset 0 -4px 8px rgba(0,0,0,0.25)'}}>
+          <svg width={22} height={24} viewBox="0 0 22 24"><path d="M3 2 L20 12 L3 22 Z" fill={C.magenta} /></svg>
+        </div>
+        <div style={{flex: 1, display: 'flex', flexDirection: 'column', gap: 2, overflow: 'hidden'}}>
+          <div style={{fontFamily: F.mono, fontSize: 18, letterSpacing: 3, color: 'rgba(255,255,255,0.85)'}}>NOW PLAYING</div>
+          <div style={{fontFamily: F.brand, fontSize: 30, color: '#ffffff', whiteSpace: 'nowrap', textShadow: '0 2px 6px rgba(40,0,80,0.6)'}}>
+            GTA6FIED <span style={{color: C.green}}>·</span> {series} {num(episode)}
+          </div>
+        </div>
+        <div style={{display: 'flex', alignItems: 'flex-end', gap: 4, height: 44}}>
+          {Array.from({length: bars}).map((_, i) => {
+            const h = 10 + 30 * Math.abs(Math.sin(frame / (3 + (i % 4)) + i * 1.7));
+            return <div key={i} style={{width: 7, height: h, borderRadius: 3, background: `linear-gradient(180deg, ${C.pink}, ${C.green})`}} />;
+          })}
+        </div>
+        <div style={{fontFamily: F.mono, fontSize: 20, color: '#fff', minWidth: 90, textAlign: 'right'}}>{tm(frame)}<span style={{opacity: 0.6}}>/{tm(durationInFrames)}</span></div>
+      </div>
+      <div style={{position: 'absolute', top: 226, left: 90, right: 90, height: 8, borderRadius: 4, background: 'rgba(255,255,255,0.25)'}}>
+        <div style={{width: `${progress * 100}%`, height: '100%', borderRadius: 4, background: `linear-gradient(90deg, ${C.green}, ${C.pink})`}} />
+        <div style={{position: 'absolute', top: -7, left: `calc(${progress * 100}% - 11px)`, width: 22, height: 22, borderRadius: 11, background: 'linear-gradient(180deg, #ffffff, #b9c2da)',
+          boxShadow: '0 2px 6px rgba(0,0,0,0.4)'}} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud};
 export const lookHud = () => HUDS[look().hud.style];

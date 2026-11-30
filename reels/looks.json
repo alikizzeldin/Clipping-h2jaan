@@ -68,6 +68,17 @@
     "hud: scorebug (brand block, episode as the score, series on a team tab, a running game clock, a pulsing LIVE pill, a thin progress bar)",
     "cuts: stinger (three slanted team-colour stripes sweep across the cut while a round brand badge spins in, then sweep off)"
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "id": "leonida-y2k",
+   "name": "Leonida Y2K",
+   "mood": "A turn-of-the-millennium music video from Leonida: chrome and iridescent pastels, glossy bubble captions with a twinkling sparkle, an MP3-player top bar, and a starburst on every cut.",
+   "new_code": [
+    "captions: bubble (each word sits in a glossy chrome capsule; the spoken word grows into an iridescent pink-to-cyan capsule with a twinkling four-point sparkle)",
+    "hud: mp3 (a chrome player capsule with a play glyph, NOW PLAYING, the episode as the track, a bouncing equalizer, elapsed/total time and a slider)",
+    "cuts: sparkle (a white four-point star flares across the cut with a flash and a spray of pink and cyan sparkles)"
+   ]
   }
  ],
  "ready": []

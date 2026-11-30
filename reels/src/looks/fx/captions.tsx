@@ -297,3 +297,45 @@ export const LowerthirdCaptions: React.FC<CaptionProps> = ({words, t, enter, y})
     </div>
   );
 };
+
+// Y2K chrome bubbles: every word sits in its own glossy capsule (silver with a white gloss band);
+// the word being said turns into an iridescent capsule, bobs up, and a four-point sparkle twinkles
+// on its corner.
+const Twinkle: React.FC<{size: number; spin: number}> = ({size, spin}) => (
+  <svg width={size} height={size} viewBox="-50 -50 100 100" style={{transform: `rotate(${spin}deg)`}}>
+    <path d="M0 -48 C6 -10 10 -6 48 0 C10 6 6 10 0 48 C-6 10 -10 6 -48 0 C-10 -6 -6 -10 0 -48 Z" fill="#ffffff" />
+    <circle r={8} fill="#ffffff" />
+  </svg>
+);
+
+export const BubbleCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) => {
+  const size = sizeOf(74);
+  return (
+    <Row y={y} enter={enter} gap="16px 14px">
+      {words.map((w, i) => {
+        const on = isActive(w, t);
+        const age = Math.max(0, t - (w.start - 0.03));
+        const twinkle = on ? 0.6 + 0.4 * Math.sin(age * 18) : 0;
+        return (
+          <span key={i} style={{position: 'relative', display: 'inline-block', padding: '10px 26px 12px', borderRadius: 999,
+            fontFamily: fontOf(), fontSize: size, lineHeight: 1, textTransform: 'uppercase', letterSpacing: '0.01em',
+            color: on ? '#1a0b33' : '#141a2e',
+            background: on
+              ? 'linear-gradient(120deg, #ff8be0 0%, #a7b6ff 35%, #7cf9ff 65%, #ffe9fb 100%)'
+              : 'linear-gradient(180deg, #ffffff 0%, #d9dde8 45%, #9aa3b8 100%)',
+            boxShadow: on
+              ? 'inset 0 6px 0 rgba(255,255,255,0.7), inset 0 -6px 12px rgba(80,40,140,0.35), 0 10px 24px rgba(255,95,210,0.45)'
+              : 'inset 0 5px 0 rgba(255,255,255,0.85), inset 0 -5px 10px rgba(40,50,80,0.35), 0 8px 16px rgba(0,0,0,0.45)',
+            transform: `translateY(${on ? -8 - 3 * Math.sin(age * 10) : 0}px) scale(${on ? 1.06 : 1})`}}>
+            {clean(w)}
+            {on ? (
+              <span style={{position: 'absolute', right: -16, top: -18, opacity: twinkle, filter: 'drop-shadow(0 0 8px #ffffff)'}}>
+                <Twinkle size={40 * (0.8 + 0.3 * twinkle)} spin={age * 90} />
+              </span>
+            ) : null}
+          </span>
+        );
+      })}
+    </Row>
+  );
+};
