@@ -1,9 +1,8 @@
 BREAKING: Rockstar just patched GTA 6 again.
-Over 100 fixes landed today on PS5 and Xbox, and you won't like one of them.
+Over 100 fixes landed today, and you won't like one of them.
 Weather that never changes? Fixed.
 Story missions that never showed up? Fixed.
 Stuck in first person after using your phone? Fixed.
-Xbox frame rate wrong after resuming? Fixed.
 Mission blips gone from your map? Fixed.
 The bad one? The unlimited Zombix glitch is dead.
 Update now.
