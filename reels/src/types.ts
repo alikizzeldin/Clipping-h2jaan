@@ -955,7 +955,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1008,6 +1008,25 @@ export type SafeScene = Base & {
   openAt?: number;
   chipAt?: number;
   chipText?: string;
+  ar?: string;
+};
+
+// A patch's bug tracker (times in seconds into the scene). board: cards move from BUGS to FIXED at
+// their `at`, with a fix counter in the header. rip: one card (items[0]) with a pill bottle and an
+// infinity badge, struck through (`strikeAt`), a RIP tombstone (`ripAt`), UPDATE NOW (`updateAt`).
+export type BugboardScene = Base & {
+  type: 'bugboard';
+  step: string;
+  label: string;
+  mode: 'board' | 'rip';
+  title?: string; // header, default "BUG TRACKER"
+  items: {text: string; sub?: string; icon?: 'weather' | 'story' | 'phone' | 'fps' | 'map' | 'pill' | 'bug'; at: number}[];
+  strikeAt?: number;
+  ripAt?: number;
+  ripText?: string; // default "∞ ZOMBIX"
+  updateAt?: number;
+  updateText?: string; // default "UPDATE NOW"
+  sizeText?: string;
   ar?: string;
 };
 
