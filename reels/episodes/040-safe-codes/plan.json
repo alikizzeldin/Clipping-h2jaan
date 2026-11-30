@@ -1,0 +1,421 @@
+{
+ "episode": 40,
+ "kind": "feature",
+ "topic": "Stop Googling safe codes: store safe codes are random (rob the same shop twice and you can get a new code), so online lists fail; explosives work but can damage the loot; aim at a worker, walk up and threaten them again and a 'Safe Code?' prompt appears; if one won't talk, try another worker",
+ "title": {
+  "en": "Stop Googling GTA 6 safe codes 🔐",
+  "ar": "لا تدوّر أكواد الخزنات في GTA 6 🔐"
+ },
+ "summary": "Stop Googling GTA 6 safe codes: those lists won't work. Store safe codes are random, and if you rob the same shop twice you can get a new code. Explosives work, but they can damage the loot inside. Do this instead: aim at a worker, then walk up and threaten them again. A Safe Code prompt pops up and they tell you the code. If one won't talk, try another worker.",
+ "summary_ar": "لا تدوّر أكواد الخزنات في GTA 6 بقوقل: القوائم ما تشتغل. أكواد خزنات المحلات عشوائية، ولو سرقت نفس المحل مرتين ممكن يطلع لك كود جديد. المتفجرات تفتحها، بس ممكن تخرّب الغنيمة اللي داخلها. سوّ كذا بدالها: صوّب على موظف، قرّب منه وهدّده مرة ثانية. يطلع لك خيار Safe Code ويقول لك الكود. لو واحد ما تكلم، جرّب موظف ثاني.",
+ "keywords": [
+  "GTA6",
+  "GTA6Tips",
+  "GTA6SafeCodes",
+  "GTA6Robbery",
+  "GTA6HiddenFeature",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 9,
+  "payoff": 7,
+  "retention": 7,
+  "fresh": 8,
+  "visual": 8,
+  "confidence": 7,
+  "score": 7.7
+ },
+ "sources": [
+  "https://beebom.com/gta-6-safe-codes/",
+  "https://www.playnews.gg/en/guides/gta-6-safe-codes-where-to-find-them-and-what-to-do-without-them",
+  "https://gamesfuze.com/guides/gta-6-how-to-unlock-safes-when-robbing-stores/",
+  "https://www.gfinityesports.com/article/gta-6-how-to-open-safe-boxes",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-codes-combinations/"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/11/clip_01M7WZ18VJJHYGG9M9ZES4XG4H/playlist.m3u8",
+     "channel": "gustavocsgo",
+     "start": 3.0,
+     "dur": 2.88,
+     "x": 860
+    }
+   ]
+  },
+  "list": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 21.0,
+     "dur": 1.62,
+     "x": 760
+    }
+   ]
+  },
+  "random": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 99.0,
+     "dur": 5.02,
+     "x": 1000
+    }
+   ]
+  },
+  "blast": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/11/clip_01M7WZ18VJJHYGG9M9ZES4XG4H/playlist.m3u8",
+     "channel": "gustavocsgo",
+     "start": 8.0,
+     "dur": 3.48,
+     "x": 800
+    }
+   ]
+  },
+  "threat": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 6.0,
+     "dur": 4.9,
+     "x": 900
+    }
+   ]
+  },
+  "code": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 56.0,
+     "dur": 5.94,
+     "x": 1000
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7b/clip_01M7VRW5RA71X4HP9C6P4KQ7KT/playlist.m3u8",
+     "channel": "paymoneywubby",
+     "start": 5.0,
+     "dur": 4.56,
+     "x": 700
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "money",
+  "bpm": 106,
+  "seed": 397,
+  "drop": 2.88,
+  "break": 13.0,
+  "back": 14.52,
+  "outro": 23.84
+ },
+ "reel": {
+  "series": "HIDDEN FEATURE",
+  "episode": 40,
+  "duration": 28.4,
+  "musicVolume": 0.42,
+  "style": "leonida-y2k",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 2.88,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "warm",
+     "dim": 0.45,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "SAFE TRICK",
+    "kicker": "STOP GOOGLING GTA 6",
+    "title": [
+     "SAFE",
+     "CODES"
+    ],
+    "color": "pink",
+    "ar": "لا تدوّر أكواد الخزنات في قوقل"
+   },
+   {
+    "type": "safe",
+    "from": 2.88,
+    "to": 4.5,
+    "broll": {
+     "src": "list",
+     "grade": "night",
+     "dim": 0.4
+    },
+    "step": "01",
+    "label": "THOSE LISTS",
+    "mode": "list",
+    "codes": [
+     "4197",
+     "0451"
+    ],
+    "tryAt": 0.2,
+    "errAt": 0.72,
+    "stampAt": 0.9,
+    "ar": "القوائم ما تشتغل"
+   },
+   {
+    "type": "safe",
+    "from": 4.5,
+    "to": 9.52,
+    "broll": {
+     "src": "random",
+     "grade": "night",
+     "dim": 0.4
+    },
+    "step": "02",
+    "label": "STORE SAFES",
+    "mode": "random",
+    "codes": [
+     "2846",
+     "9153"
+    ],
+    "randomAt": 1.02,
+    "rollAt": 2.78,
+    "newAt": 3.98,
+    "ar": "نفس المحل… كود جديد"
+   },
+   {
+    "type": "safe",
+    "from": 9.52,
+    "to": 13.0,
+    "broll": {
+     "src": "blast",
+     "grade": "warm",
+     "dim": 0.4
+    },
+    "step": "03",
+    "label": "EXPLOSIVES?",
+    "mode": "blast",
+    "codes": [
+     "9153"
+    ],
+    "bombAt": 0.08,
+    "boomAt": 0.72,
+    "chipAt": 1.92,
+    "ar": "المتفجرات تخرّب الغنيمة"
+   },
+   {
+    "type": "safe",
+    "from": 13.0,
+    "to": 17.9,
+    "broll": {
+     "src": "threat",
+     "grade": "night",
+     "dim": 0.4
+    },
+    "step": "04",
+    "label": "DO THIS INSTEAD",
+    "mode": "threat",
+    "aimAt": 1.52,
+    "approachAt": 2.92,
+    "threatAt": 3.64,
+    "ar": "صوّب على الموظف… وهدّده مرة ثانية"
+   },
+   {
+    "type": "safe",
+    "from": 17.9,
+    "to": 23.84,
+    "broll": {
+     "src": "code",
+     "grade": "warm",
+     "dim": 0.4
+    },
+    "step": "05",
+    "label": "THE PROMPT",
+    "mode": "code",
+    "code": "6072",
+    "promptAt": 0.26,
+    "tellAt": 1.94,
+    "openAt": 2.66,
+    "chipAt": 3.22,
+    "ar": "يقول لك الكود… والخزنة تنفتح"
+   },
+   {
+    "type": "cta",
+    "from": 23.84,
+    "to": 28.4,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "warm",
+     "dim": 0.25
+    },
+    "line1": "A new GTA 6 secret",
+    "line2": "every day",
+    "button": "FOLLOW @GTA6FIED",
+    "ar": "تابعنا… كل يوم سر جديد في GTA 6",
+    "next": "NEXT GAME · TOMORROW"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.55
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 1.84,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 2.82,
+    "volume": 0.5
+   },
+   {
+    "src": "tick.wav",
+    "at": 3.08,
+    "volume": 0.4
+   },
+   {
+    "src": "error.wav",
+    "at": 3.6,
+    "volume": 0.4
+   },
+   {
+    "src": "impact.wav",
+    "at": 3.8,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 4.44,
+    "volume": 0.5
+   },
+   {
+    "src": "ping.wav",
+    "at": 5.52,
+    "volume": 0.4
+   },
+   {
+    "src": "scan.wav",
+    "at": 7.28,
+    "volume": 0.4
+   },
+   {
+    "src": "ping.wav",
+    "at": 8.48,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 9.46,
+    "volume": 0.5
+   },
+   {
+    "src": "tick.wav",
+    "at": 9.6,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 9.95,
+    "volume": 0.45
+   },
+   {
+    "src": "impact.wav",
+    "at": 10.24,
+    "volume": 0.85
+   },
+   {
+    "src": "error.wav",
+    "at": 11.44,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 12.94,
+    "volume": 0.5
+   },
+   {
+    "src": "tick.wav",
+    "at": 14.52,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 15.92,
+    "volume": 0.3
+   },
+   {
+    "src": "impact.wav",
+    "at": 16.64,
+    "volume": 0.5
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 17.84,
+    "volume": 0.5
+   },
+   {
+    "src": "ping.wav",
+    "at": 18.16,
+    "volume": 0.4
+   },
+   {
+    "src": "tick.wav",
+    "at": 19.84,
+    "volume": 0.4
+   },
+   {
+    "src": "tick.wav",
+    "at": 20.17,
+    "volume": 0.4
+   },
+   {
+    "src": "cash.wav",
+    "at": 20.7,
+    "volume": 0.55
+   },
+   {
+    "src": "trophy.wav",
+    "at": 20.72,
+    "volume": 0.4
+   },
+   {
+    "src": "ping.wav",
+    "at": 21.12,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 23.78,
+    "volume": 0.55
+   },
+   {
+    "src": "impact.wav",
+    "at": 23.86,
+    "volume": 0.5
+   }
+  ]
+ }
+}

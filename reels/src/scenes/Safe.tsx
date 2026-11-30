@@ -310,7 +310,7 @@ const Bomb: React.FC<{frame: number; bombAt: number; boomAt: number; w: number; 
   const left = boomAt - frame;
   const on = Math.floor(frame / Math.max(2, Math.min(8, left / 2))) % 2 === 0;
   return (
-    <div style={{position: 'absolute', left: w / 2 - 70, top: h / 2 + 40, width: 140, height: 90, transform: `scale(${s}) rotate(-6deg)`, borderRadius: 12,
+    <div style={{position: 'absolute', left: w * 0.36 - 70, top: h / 2 + 90, width: 140, height: 90, transform: `scale(${s}) rotate(-6deg)`, borderRadius: 12,
       background: 'linear-gradient(180deg, #59613e, #353b22)', border: '5px solid #1a1d10', boxShadow: '0 10px 20px rgba(0,0,0,0.6)'}}>
       <div style={{position: 'absolute', left: 14, top: 14, width: 70, height: 18, borderRadius: 4, background: '#22261a'}} />
       <div style={{position: 'absolute', right: 16, top: 12, width: 24, height: 24, borderRadius: 12, background: on ? '#ff3030' : '#4a1010', boxShadow: on ? '0 0 22px 8px rgba(255,40,40,0.8)' : 'none'}} />
@@ -358,7 +358,7 @@ const Threat: React.FC<{frame: number; aimAt: number; approachAt: number; threat
   const up = interpolate(frame, [aimAt + 4, aimAt + 12], [0, 1], {...clamp, easing: (t) => 1 - Math.pow(1 - t, 2)});
   const zoom = interpolate(frame, [approachAt, approachAt + 18], [1, 1.32], {...clamp, easing: (t) => t * t * (3 - 2 * t)});
   const rx = interpolate(frame, [0, aimAt], [880, 540], {...clamp, easing: (t) => 1 - Math.pow(1 - t, 3)});
-  const ry = interpolate(frame, [0, aimAt], [1100, 790], {...clamp, easing: (t) => 1 - Math.pow(1 - t, 3)});
+  const ry = interpolate(frame, [0, aimAt], [1150, 900], {...clamp, easing: (t) => 1 - Math.pow(1 - t, 3)});
   const locked = frame >= aimAt;
   const chip = pop(frame, threatAt, 10, 0.5, 220);
   return (
@@ -374,7 +374,7 @@ const Threat: React.FC<{frame: number; aimAt: number; approachAt: number; threat
             ))}
           </div>
         ))}
-        <Worker x={540} feet={1250} scale={1.25} up={up} frame={frame} scared={frame >= aimAt} />
+        <Worker x={540} feet={1300} scale={1.5} up={up} frame={frame} scared={frame >= aimAt} />
         {/* the counter */}
         <div style={{position: 'absolute', left: 0, right: 0, top: 1010, height: 340, background: 'linear-gradient(180deg, #c9c2b6 0 22px, #5a4636 22px, #3b2d22)', boxShadow: '0 -8px 24px rgba(0,0,0,0.5)'}} />
         <div style={{position: 'absolute', left: 120, top: 930, width: 200, height: 90, borderRadius: 10, background: 'linear-gradient(180deg, #3a3f49, #22252c)', border: '4px solid #15171c'}}>
@@ -382,7 +382,7 @@ const Threat: React.FC<{frame: number; aimAt: number; approachAt: number; threat
         </div>
       </div>
       {/* the reticle */}
-      <svg width={180} height={180} viewBox="-90 -90 180 180" style={{position: 'absolute', left: rx - 90, top: ry - 90}}>
+      <svg width={180} height={180} viewBox="-90 -90 180 180" style={{position: 'absolute', left: rx - 90, top: ry - 90, filter: 'drop-shadow(0 0 3px #000) drop-shadow(0 0 6px rgba(0,0,0,0.8))'}}>
         <g stroke={locked ? C.red : '#ffffff'} strokeWidth={6} fill="none" opacity={0.95}>
           <circle r={locked ? 54 : 70} />
           <line x1={-86} y1={0} x2={-38} y2={0} /><line x1={38} y1={0} x2={86} y2={0} />
@@ -405,12 +405,12 @@ const Prompt: React.FC<{frame: number; promptAt: number; tellAt: number; openAt:
     <div style={{position: 'absolute', left: 60, top: 1100, transform: `scale(${s})`, transformOrigin: '0% 50%', opacity: fade}}>
       <div style={{display: 'flex', alignItems: 'center', gap: 18, background: 'rgba(10,10,14,0.88)', border: '3px solid rgba(255,255,255,0.85)', borderRadius: 40,
         padding: '12px 30px 12px 14px', boxShadow: '0 12px 30px rgba(0,0,0,0.5)'}}>
-        <svg width={64} height={64} viewBox="-32 -32 64 64">
+        <svg width={76} height={76} viewBox="-32 -32 64 64">
           <circle r={R} fill="none" stroke="rgba(255,255,255,0.25)" strokeWidth={7} />
           <circle r={R} fill="none" stroke="#ffffff" strokeWidth={7} strokeDasharray={`${L * fill} ${L}`} transform="rotate(-90)" strokeLinecap="round" />
           <circle r={11} fill="#ffffff" />
         </svg>
-        <span style={{fontFamily: F.brand, fontSize: 46, color: '#fff', letterSpacing: 1}}>{text}</span>
+        <span style={{fontFamily: F.brand, fontSize: 56, color: '#fff', letterSpacing: 1}}>{text}</span>
       </div>
     </div>
   );

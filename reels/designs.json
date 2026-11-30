@@ -2,6 +2,42 @@
  "about": "One entry per scene that uses a variant or a new design. Studios read it to avoid repeating a variant used by either of the last two episodes with that scene (PLAYBOOK step 6¾).",
  "entries": [
   {
+   "date": "2026-11-30",
+   "episode": "040-safe-codes",
+   "scene": "safe",
+   "variant": "list: a search card of codes that 'work' under a store safe; one is typed in, the LCD flashes ERROR with a shake, the row is struck through, WON'T WORK stamp",
+   "new": true,
+   "note": "new scene type 'safe' (modes list / random / blast / threat / code)"
+  },
+  {
+   "date": "2026-11-30",
+   "episode": "040-safe-codes",
+   "scene": "safe",
+   "variant": "random: SAME STORE · ROB #1 tag, CODES ARE RANDOM chip, the LCD digits roll like a slot machine and land on a new code for ROB #2, NEW CODE chip",
+   "new": true
+  },
+  {
+   "date": "2026-11-30",
+   "episode": "040-safe-codes",
+   "scene": "safe",
+   "variant": "blast: a blinking sticky bomb on the door, fireball, shake, smoke, door torn ajar, burnt bills flying, LOOT DAMAGED chip",
+   "new": true
+  },
+  {
+   "date": "2026-11-30",
+   "episode": "040-safe-codes",
+   "scene": "safe",
+   "variant": "threat: a store worker behind the counter with candy-colour shelves, a reticle slides in and locks, hands go up, push-in, THREATEN AGAIN chip",
+   "new": true
+  },
+  {
+   "date": "2026-11-30",
+   "episode": "040-safe-codes",
+   "scene": "safe",
+   "variant": "code: the worker (hands up) beside the safe, a 'Safe Code?' hold prompt fills, a speech bubble spells the code while the keypad types it, OPEN and the door swings onto stacked cash, a TRY ANOTHER chip",
+   "new": true
+  },
+  {
    "date": "2026-11-29",
    "episode": "039-capri-cops",
    "scene": "cage",
