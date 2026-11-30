@@ -182,12 +182,14 @@ const Perks: React.FC<{s: BankappScene; frame: number; intro: number}> = ({s, fr
   const n = perks.length + 1;
   // the fill climbs to each milestone as it unlocks; the last slot stays locked
   const stops = perks.map((p) => sec(p.at));
+  // climbs steadily from the start of the scene to each milestone as it unlocks
   let fill = 0;
   stops.forEach((at, i) => {
-    fill = Math.max(fill, interpolate(frame, [at - 14, at], [i / n, (i + 1) / n], clamp));
+    const from = i === 0 ? 10 : stops[i - 1] + 10;
+    fill = Math.max(fill, interpolate(frame, [from, Math.max(from + 1, at)], [i / n, (i + 1) / n], clamp));
   });
-  const trackTop = 150;
-  const trackH = 640;
+  const trackTop = 210;
+  const trackH = 600;
   return (
     <Phone tab="GOALS" s={intro}>
       <div style={{padding: '6px 30px 0', fontFamily: F.mono, fontSize: 24, letterSpacing: 3, color: 'rgba(255,255,255,0.6)'}}>FAMILY SAVINGS GOALS</div>
@@ -209,7 +211,7 @@ const Perks: React.FC<{s: BankappScene; frame: number; intro: number}> = ({s, fr
             <div style={{flex: 1, padding: '14px 18px', borderRadius: 18, background: on ? 'rgba(124,249,255,0.12)' : 'rgba(255,255,255,0.05)', border: `3px solid ${on ? C.green : 'rgba(255,255,255,0.12)'}`,
               transform: `scale(${b})`, transformOrigin: '0% 50%'}}>
               <div style={{fontFamily: F.mono, fontSize: 24, letterSpacing: 2, color: on ? C.gold : 'rgba(255,255,255,0.45)'}}>SAVE {p.goal}</div>
-              <div style={{fontFamily: F.display, fontSize: 50, lineHeight: 1.02, color: on ? '#fff' : 'rgba(255,255,255,0.4)'}}>{p.perk}</div>
+              <div style={{fontFamily: F.display, fontSize: 44, lineHeight: 1.02, color: on ? '#fff' : 'rgba(255,255,255,0.4)'}}>{p.perk}</div>
             </div>
           </div>
         );

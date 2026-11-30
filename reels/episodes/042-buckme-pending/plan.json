@@ -1,0 +1,343 @@
+{
+ "episode": 42,
+ "kind": "money",
+ "topic": "BuckMe checking full: new money waits as pending (not lost) until the story upgrades the account; Family Savings money can never be withdrawn; savings perks: $10,000 saved gives 20% off RydeMe rides, $100,000 saved gives 20% off garages",
+ "title": {
+  "en": "Your GTA 6 money isn't missing… it's PENDING 💸",
+  "ar": "فلوسك في GTA 6 ما ضاعت 💸"
+ },
+ "summary": "Your GTA 6 money isn't missing, it's pending. When your BuckMe checking account is full, new cash doesn't vanish: it waits as pending until the story upgrades your account. Family Savings is different: money you put in never comes back out. So why use it? Perks. Save $10,000 and RydeMe rides are 20% off. Hit $100,000 and garages cost 20% less.",
+ "summary_ar": "فلوسك في GTA 6 ما ضاعت، هي معلّقة. لما يمتلئ حساب BuckMe الجاري، الفلوس الجديدة ما تختفي: تنتظر لين القصة ترقّي حسابك. التوفير العائلي غير: الفلوس اللي تحطها فيه ما تطلع أبدًا. طيب ليش تستخدمه؟ المزايا. وفّر 10 آلاف دولار وتصير رحلات RydeMe بخصم 20%. وصّل 100 ألف والكراجات تنزل 20%.",
+ "keywords": [
+  "GTA6",
+  "GTA6Money",
+  "GTA6BuckMe",
+  "GTA6Tips",
+  "GTA6MoneyGuide",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 8,
+  "payoff": 8,
+  "retention": 7,
+  "fresh": 8,
+  "visual": 6,
+  "confidence": 7,
+  "score": 7.5
+ },
+ "sources": [
+  "https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi",
+  "https://www.theclick.gg/?p=118439",
+  "https://www.powerpyx.com/?p=369740",
+  "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/",
+  "https://gameriv.com/gta-6-how-to-store-money-safely-before-unlocking-a-bank-account/"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7b/clip_01M7VRW5RA71X4HP9C6P4KQ7KT/playlist.m3u8",
+     "channel": "paymoneywubby",
+     "start": 27.0,
+     "dur": 3.84,
+     "x": 900
+    }
+   ]
+  },
+  "pending": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 90.5,
+     "dur": 7.68,
+     "x": 1050
+    }
+   ]
+  },
+  "locked": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 34.0,
+     "dur": 4.59,
+     "x": 1100
+    }
+   ]
+  },
+  "perks": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 23.0,
+     "dur": 9.73,
+     "x": 1000
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7b/clip_01M7VRW5RA71X4HP9C6P4KQ7KT/playlist.m3u8",
+     "channel": "paymoneywubby",
+     "start": 5.0,
+     "dur": 3.76,
+     "x": 700
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "money",
+  "bpm": 108,
+  "seed": 419,
+  "drop": 3.84,
+  "break": 16.11,
+  "back": 17.44,
+  "outro": 25.84
+ },
+ "reel": {
+  "series": "MONEY FILE",
+  "episode": 42,
+  "duration": 29.6,
+  "musicVolume": 0.42,
+  "style": "leonida-y2k",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 3.84,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "warm",
+     "dim": 0.4,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "MONEY FILE",
+    "kicker": "YOUR GTA 6 MONEY ISN'T MISSING",
+    "title": [
+     "IT'S",
+     "PENDING"
+    ],
+    "color": "gold",
+    "ar": "فلوسك ما ضاعت… معلّقة"
+   },
+   {
+    "type": "bankapp",
+    "from": 3.84,
+    "to": 11.52,
+    "broll": {
+     "src": "pending",
+     "grade": "night",
+     "dim": 0.4
+    },
+    "step": "01",
+    "label": "CHECKING FULL",
+    "mode": "pending",
+    "rows": [
+     {
+      "amount": "+$12,500",
+      "label": "CAR SALE",
+      "at": 2.32
+     },
+     {
+      "amount": "+$4,200",
+      "label": "STORE JOB",
+      "at": 3.0
+     }
+    ],
+    "upgradeAt": 5.88,
+    "ar": "الحساب ممتلئ؟ الفلوس تنتظر ترقية القصة"
+   },
+   {
+    "type": "bankapp",
+    "from": 11.52,
+    "to": 16.11,
+    "broll": {
+     "src": "locked",
+     "grade": "night",
+     "dim": 0.4
+    },
+    "step": "02",
+    "label": "FAMILY SAVINGS",
+    "mode": "locked",
+    "moveAt": 0.2,
+    "lockAt": 3.12,
+    "stampAt": 3.92,
+    "ar": "التوفير العائلي… ما تقدر تسحب منه أبدًا"
+   },
+   {
+    "type": "bankapp",
+    "from": 16.11,
+    "to": 25.84,
+    "broll": {
+     "src": "perks",
+     "grade": "night",
+     "dim": 0.4
+    },
+    "step": "03",
+    "label": "THE PERKS",
+    "mode": "perks",
+    "perks": [
+     {
+      "goal": "$10,000",
+      "perk": "RYDEME RIDES 20% OFF",
+      "at": 4.45,
+      "icon": "car"
+     },
+     {
+      "goal": "$100,000",
+      "perk": "GARAGES 20% OFF",
+      "at": 8.13,
+      "icon": "garage"
+     }
+    ],
+    "ar": "خصم 20% على RydeMe والكراجات"
+   },
+   {
+    "type": "cta",
+    "from": 25.84,
+    "to": 29.6,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "warm",
+     "dim": 0.25
+    },
+    "line1": "A new GTA 6 secret",
+    "line2": "every day",
+    "button": "FOLLOW @GTA6FIED",
+    "ar": "تابعنا… كل يوم سر جديد في GTA 6",
+    "next": "NEXT GAME · TOMORROW"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.55
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 2.64,
+    "volume": 0.55
+   },
+   {
+    "src": "coins.wav",
+    "at": 3.04,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 3.78,
+    "volume": 0.5
+   },
+   {
+    "src": "error.wav",
+    "at": 5.44,
+    "volume": 0.35
+   },
+   {
+    "src": "ping.wav",
+    "at": 6.16,
+    "volume": 0.4
+   },
+   {
+    "src": "ping.wav",
+    "at": 6.84,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 9.72,
+    "volume": 0.55
+   },
+   {
+    "src": "cash.wav",
+    "at": 10.45,
+    "volume": 0.45
+   },
+   {
+    "src": "cash.wav",
+    "at": 10.72,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 11.46,
+    "volume": 0.5
+   },
+   {
+    "src": "coins.wav",
+    "at": 11.75,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 14.64,
+    "volume": 0.45
+   },
+   {
+    "src": "error.wav",
+    "at": 14.7,
+    "volume": 0.4
+   },
+   {
+    "src": "impact.wav",
+    "at": 15.44,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 16.05,
+    "volume": 0.5
+   },
+   {
+    "src": "ping.wav",
+    "at": 17.44,
+    "volume": 0.35
+   },
+   {
+    "src": "trophy.wav",
+    "at": 20.56,
+    "volume": 0.45
+   },
+   {
+    "src": "trophy.wav",
+    "at": 24.24,
+    "volume": 0.5
+   },
+   {
+    "src": "cash.wav",
+    "at": 24.3,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 25.78,
+    "volume": 0.55
+   },
+   {
+    "src": "impact.wav",
+    "at": 25.86,
+    "volume": 0.5
+   }
+  ]
+ }
+}
