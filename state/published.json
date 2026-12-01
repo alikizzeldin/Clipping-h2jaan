@@ -2385,12 +2385,14 @@
    "status": "instagram_only",
    "instagram": "6b0f19b0710f7c470f00b246",
    "instagram_at": "2026-12-01T19:02:19+00:00",
-   "instagram_title": "Stephen King's killer car hides in GTA 6 🚗"
+   "instagram_title": "Stephen King's killer car hides in GTA 6 🚗",
+   "instagram_status": "sent",
+   "instagram_link": "https://www.instagram.com/reel/Dgar1P_KZoi/"
   },
   "reel_047": {
    "video_id": "6b0f4fa8a547c92df81cd5a4",
    "via": "buffer",
-   "link": "",
+   "link": "https://www.youtube.com/shorts/aAGsV1Ck07M",
    "title": "Never take Tyrone's cut bag in GTA 6 🚫 | لا تاخذ شنطة تايرون المغشوشة في GTA 6 🚫 #shorts",
    "channel": "gta6fied",
    "source": "reel",
@@ -2406,7 +2408,10 @@
    "hook": "reel",
    "instagram": "6b0f4faa5cc14d2c86a371ac",
    "instagram_at": "2026-12-01T22:52:36+00:00",
-   "instagram_title": "Never take Tyrone's cut bag in GTA 6 🚫"
+   "instagram_title": "Never take Tyrone's cut bag in GTA 6 🚫",
+   "status": "sent",
+   "instagram_status": "sent",
+   "instagram_link": "https://www.instagram.com/reel/DgbGKXGxSZY/"
   }
  },
  "skipped": {
