@@ -55,6 +55,7 @@ import {Cage} from './scenes/Cage';
 import {Safe} from './scenes/Safe';
 import {Bugboard} from './scenes/Bugboard';
 import {Bankapp} from './scenes/Bankapp';
+import {Caseboard} from './scenes/Caseboard';
 import {Reel as ReelProps, Scene} from './types';
 import {FPS} from './theme';
 import {applyLook, look} from './looks/state';
@@ -133,6 +134,7 @@ const render = (s: Scene, words: ReelProps['words']) => {
     case 'safe': return <Safe s={s} />;
     case 'bugboard': return <Bugboard s={s} />;
     case 'bankapp': return <Bankapp s={s} />;
+    case 'caseboard': return <Caseboard s={s} />;
   }
 };
 

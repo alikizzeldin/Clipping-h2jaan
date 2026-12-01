@@ -955,7 +955,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1049,6 +1049,33 @@ export type BankappScene = Base & {
   stampAt?: number;
   stampText?: string; // default "NO WITHDRAWALS"
   perks?: {goal: string; perk: string; at: number; icon?: 'car' | 'garage' | 'lock'}[];
+  ar?: string;
+};
+
+// A detective's cork case board (times in seconds into the scene). clues: polaroids snapped in with a
+// flash (`clues[].at`) and tied by red string, a requirement tag (`reqAt`). map: a pinned map, the
+// target circled (`circleAt`), NIGHT ONLY (`nightAt`), torch beams (`guardAt`). keypad: digits type in
+// (`digits[].at`), the door swings open (`openAt`) on pinned loot polaroids (`loot[].at`).
+export type CaseboardScene = Base & {
+  type: 'caseboard';
+  step: string;
+  label: string;
+  mode: 'clues' | 'map' | 'keypad';
+  title?: string; // case card, default "EVERGREEN CABIN"
+  clues?: {caption: string; label?: string; icon?: 'lab' | 'shop' | 'email'; at: number}[];
+  reqAt?: number;
+  reqText?: string; // default "AFTER CHAPTER 2"
+  circleAt?: number;
+  nightAt?: number;
+  nightText?: string;
+  guardAt?: number;
+  lakeText?: string;
+  placeText?: string;
+  digits?: {d: string; at: number}[];
+  openAt?: number;
+  loot?: {caption: string; icon: 'knife' | 'jewels'; at: number}[];
+  chipText?: string;
+  chipAt?: number;
   ar?: string;
 };
 
