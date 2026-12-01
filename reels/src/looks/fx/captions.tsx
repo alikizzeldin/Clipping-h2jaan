@@ -339,3 +339,39 @@ export const BubbleCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) => 
     </Row>
   );
 };
+
+// A typewriter on a strip of paper: words appear only once they are said, the one being said is
+// typed letter by letter in red ink with a blinking caret, the ones already said sit in black ink.
+const TYPE_FONT = "'Special Elite', 'Courier New', monospace";
+export const TypewriterCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) => {
+  const size = sizeOf(74);
+  const ink = '#16130f';
+  const red = '#b3121f';
+  return (
+    <div style={{position: 'absolute', top: y - 14, left: 40, right: 40, display: 'flex', justifyContent: 'center',
+      transform: `translateY(${(1 - enter) * 20}px) rotate(-0.8deg)`, opacity: Math.min(1, enter * 1.5)}}>
+      <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'baseline', gap: '6px 26px', padding: '20px 34px 22px',
+        background: 'linear-gradient(180deg, #f3ead4 0%, #e8dcbc 100%)', borderRadius: 4,
+        boxShadow: '0 14px 30px rgba(0,0,0,0.55), inset 0 0 40px rgba(120,90,40,0.25)', maxWidth: 980}}>
+        {words.map((w, i) => {
+          const text = clean(w).toUpperCase();
+          const said = t >= w.end + 0.08;
+          const on = isActive(w, t);
+          const dur = Math.max(0.12, (w.end - w.start) * 0.85);
+          const n = said ? text.length : on ? Math.max(1, Math.ceil(text.length * Math.min(1, (t - w.start + 0.03) / dur))) : 0;
+          if (n === 0) return null;
+          const caret = on && Math.floor(t * 4) % 2 === 0;
+          return (
+            <span key={i} style={{position: 'relative', fontFamily: TYPE_FONT, fontSize: size, lineHeight: 1.05, letterSpacing: '0.02em',
+              color: on ? red : ink, textShadow: '0.6px 0.6px 0 rgba(0,0,0,0.25)'}}>
+              <span>{text.slice(0, n)}</span>
+              <span style={{opacity: 0}}>{text.slice(n)}</span>
+              {on ? <span style={{position: 'absolute', left: 0, right: 0, bottom: -6, height: 5, background: red, opacity: 0.85, transform: `scaleX(${n / text.length})`, transformOrigin: '0% 50%'}} /> : null}
+              {caret ? <span style={{position: 'absolute', top: 4, left: `${(n / text.length) * 100}%`, width: Math.round(size * 0.08), height: size * 0.9, background: red}} /> : null}
+            </span>
+          );
+        })}
+      </div>
+    </div>
+  );
+};

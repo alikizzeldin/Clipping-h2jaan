@@ -79,6 +79,17 @@
     "hud: mp3 (a chrome player capsule with a play glyph, NOW PLAYING, the episode as the track, a bouncing equalizer, elapsed/total time and a slider)",
     "cuts: sparkle (a white four-point star flares across the cut with a flash and a spray of pink and cyan sparkles)"
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "id": "leonida-noir",
+   "name": "Leonida Noir",
+   "mood": "A 1940s detective picture shot in Leonida: silver black-and-white gameplay, typewriter captions in red ink, a running film strip and a film burn on every cut.",
+   "new_code": [
+    "captions: typewriter (a paper strip in Special Elite; words appear only once said, the spoken word types letter by letter in red ink with a blinking caret and an ink underline)",
+    "hud: filmstrip (a strip of film across the top with sliding sprocket holes, REEL number, brand and series, a running frame counter and a red progress hairline, with a light projector flicker)",
+    "cuts: burn (a white-orange film burn blooms from a different edge each cut with a charred rim and flicker, then cools and fades)"
+   ]
   }
  ],
  "ready": []

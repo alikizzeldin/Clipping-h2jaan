@@ -214,5 +214,43 @@ export const Mp3Hud: React.FC<HudProps> = ({series, episode}) => {
   );
 };
 
-export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud};
+// A strip of film running across the top: sprocket holes slide past, the reel number on the left,
+// the brand and series in the middle, a frame counter on the right, a hairline for progress.
+export const FilmstripHud: React.FC<HudProps> = ({series, episode}) => {
+  const {frame, enter, progress} = useEnter();
+  const pitch = 54;
+  const shift = (frame * 9) % pitch;
+  const holes = Array.from({length: Math.ceil(1080 / pitch) + 2});
+  const row = (top: number) => (
+    <div style={{position: 'absolute', left: 0, right: 0, top, height: 16, overflow: 'hidden'}}>
+      {holes.map((_, i) => (
+        <div key={i} style={{position: 'absolute', left: i * pitch - shift, top: 0, width: 30, height: 16, borderRadius: 4, background: 'rgba(240,232,214,0.85)'}} />
+      ))}
+    </div>
+  );
+  const flick = 0.92 + 0.08 * random(`fs${Math.floor(frame / 2)}`);
+  const cream = '#efe7d6';
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none', opacity: enter * flick}}>
+      <div style={{position: 'absolute', top: 104, left: 0, right: 0, height: 122, background: 'linear-gradient(180deg, #0d0c0b, #1a1816 50%, #0d0c0b)',
+        boxShadow: '0 8px 24px rgba(0,0,0,0.55)'}}>
+        {row(8)}
+        {row(98)}
+        <div style={{position: 'absolute', top: 30, left: 44, right: 44, height: 62, display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+          fontFamily: "'Special Elite', monospace", color: cream}}>
+          <div style={{fontSize: 26, letterSpacing: 4}}>REEL {num(episode)}</div>
+          <div style={{fontFamily: F.brand, fontSize: 30, letterSpacing: 3, whiteSpace: 'nowrap'}}>
+            GTA6FIED <span style={{color: C.red}}>•</span> {series}
+          </div>
+          <div style={{fontSize: 26, letterSpacing: 3}}>FR {String(frame).padStart(4, '0')}</div>
+        </div>
+      </div>
+      <div style={{position: 'absolute', top: 232, left: 44, right: 44, height: 3, background: 'rgba(239,231,214,0.25)'}}>
+        <div style={{width: `${progress * 100}%`, height: '100%', background: C.red}} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud, filmstrip: FilmstripHud};
 export const lookHud = () => HUDS[look().hud.style];

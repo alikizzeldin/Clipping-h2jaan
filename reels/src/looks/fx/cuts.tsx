@@ -236,7 +236,25 @@ const Sparkle: React.FC<{f: number}> = ({f}) => {
   );
 };
 
-const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle};
+// A film burn: a hot white-orange hole blooms from an edge of the frame with a charred brown rim,
+// swallows the cut with a flicker, then cools and fades.
+const Burn: React.FC<{f: number; n?: number}> = ({f, n = 0}) => {
+  if (f < -LEAD || f > 10) return null;
+  const cx = [160, 920, 300, 820, 540][n % 5];
+  const cy = [420, 1500, 1600, 380, 1750][n % 5];
+  const r = interpolate(f, [-LEAD, 0, 4, 10], [60, 1500, 2300, 2600], clamp);
+  const o = interpolate(f, [-LEAD, -3, 3, 10], [0, 1, 1, 0], clamp);
+  const flick = 0.85 + 0.15 * random(`bf${n}-${f}`);
+  return (
+    <AbsoluteFill style={{opacity: o * flick}}>
+      <AbsoluteFill style={{background: `radial-gradient(circle ${r}px at ${cx}px ${cy}px, #fffef6 0%, #ffe9a6 22%, #ff9a2e 48%, #a8360c 66%, rgba(40,14,4,0.9) 74%, rgba(20,8,2,0) 82%)`,
+        mixBlendMode: 'screen'}} />
+      <AbsoluteFill style={{background: `radial-gradient(circle ${r * 1.04}px at ${cx}px ${cy}px, rgba(0,0,0,0) 68%, rgba(30,10,2,0.85) 74%, rgba(0,0,0,0) 84%)`}} />
+    </AbsoluteFill>
+  );
+};
+
+const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle, burn: Burn};
 
 export const CutFx: React.FC<{kind: CutStyle; n?: number}> = ({kind, n}) => {
   const frame = useCurrentFrame();
