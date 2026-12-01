@@ -21,7 +21,7 @@ const WATER_Y = 1060;
 const CRACK_X = 640;
 
 const Turtle: React.FC<{x: number; s: number; bob: number}> = ({x, s, bob}) => (
-  <svg width={110} height={70} viewBox="0 0 110 70" style={{position: 'absolute', left: x - 55, top: LEDGE_Y - 62 + bob, transform: `scale(${s})`, transformOrigin: '50% 100%'}}>
+  <svg width={110} height={70} viewBox="0 0 110 70" style={{position: 'absolute', left: x - 55, top: LEDGE_Y - 62 + bob, transform: `scale(${s * 1.6})`, transformOrigin: '50% 90%'}}>
     <ellipse cx={20} cy={52} rx={9} ry={6} fill="#6e9a4a" /><ellipse cx={86} cy={52} rx={9} ry={6} fill="#6e9a4a" />
     <circle cx={98} cy={40} r={11} fill="#7fae55" stroke="#2c3d1c" strokeWidth={3} />
     <circle cx={102} cy={37} r={2.4} fill="#111" />
@@ -34,7 +34,7 @@ const Turtle: React.FC<{x: number; s: number; bob: number}> = ({x, s, bob}) => (
 const Rat: React.FC<{x: number; t: number; running: boolean}> = ({x, t, running}) => {
   const leg = running ? Math.sin(t * 1.4) * 6 : 0;
   return (
-    <svg width={160} height={70} viewBox="0 0 160 70" style={{position: 'absolute', left: x - 80, top: LEDGE_Y - 60, overflow: 'visible'}}>
+    <svg width={160} height={70} viewBox="0 0 160 70" style={{position: 'absolute', left: x - 80, top: LEDGE_Y - 60, overflow: 'visible', transform: 'scale(1.4)', transformOrigin: '50% 95%'}}>
       <path d={`M10 46 C -20 ${40 + leg} -30 ${60 - leg} -50 50`} stroke="#c9a1a1" strokeWidth={4} fill="none" />
       <ellipse cx={60} cy={44} rx={50} ry={20} fill="#6b6a6f" stroke="#2b2a2e" strokeWidth={3} />
       <ellipse cx={112} cy={38} rx={22} ry={14} fill="#77767c" stroke="#2b2a2e" strokeWidth={3} />
@@ -48,7 +48,7 @@ const Rat: React.FC<{x: number; t: number; running: boolean}> = ({x, t, running}
 };
 
 const Pizza: React.FC<{x: number; s: number; rot: number}> = ({x, s, rot}) => (
-  <svg width={170} height={110} viewBox="0 0 170 110" style={{position: 'absolute', left: x - 85, top: LEDGE_Y - 96, transform: `rotate(${rot}deg) scale(${s})`, transformOrigin: '50% 100%'}}>
+  <svg width={170} height={110} viewBox="0 0 170 110" style={{position: 'absolute', left: x - 85, top: LEDGE_Y - 96, transform: `rotate(${rot}deg) scale(${s * 1.3})`, transformOrigin: '50% 95%'}}>
     <path d="M20 60 L40 8 L150 8 L130 60 Z" fill="#d9c6a1" stroke="#6b5a3c" strokeWidth={4} />
     <rect x={10} y={60} width={150} height={40} fill="#e3d2ae" stroke="#6b5a3c" strokeWidth={4} />
     <ellipse cx={85} cy={66} rx={60} ry={10} fill="#e8a13a" />
@@ -72,7 +72,7 @@ export const Drain: React.FC<{s: DrainScene}> = ({s}) => {
   const closeAt = sec(s.closeAt ?? 0.4);
   const runAt = sec(s.runAt ?? 1.6);
   const ratGone = mode === 'scan';
-  const ratX = mode === 'scare' ? interpolate(frame, [runAt, runAt + 22], [430, 1300], {...clamp, easing: (t) => t * t}) : 430;
+  const ratX = mode === 'scare' ? interpolate(frame, [runAt, runAt + 22], [340, 1400], {...clamp, easing: (t) => t * t}) : 340;
   const drips = Array.from({length: 6});
   return (
     <AbsoluteFill>
@@ -112,7 +112,7 @@ export const Drain: React.FC<{s: DrainScene}> = ({s}) => {
       <div style={{position: 'absolute', left: 0, right: 0, top: LEDGE_Y, height: WATER_Y - LEDGE_Y, background: '#4a4c50', borderTop: '6px solid #2a2b2e'}} />
       {/* the water */}
       <div style={{position: 'absolute', left: 0, right: 0, top: WATER_Y, height: 1330 - WATER_Y, overflow: 'hidden',
-        background: `linear-gradient(180deg, rgba(${Math.round(30 + 60 * green)},${Math.round(50 + 205 * green)},${Math.round(70 - 20 * green)},0.95), rgba(10,${Math.round(30 + 80 * green)},20,0.98))`,
+        background: `linear-gradient(180deg, rgba(${Math.round(30 + 40 * green)},${Math.round(50 + 160 * green)},${Math.round(70 - 25 * green)},0.95), rgba(8,${Math.round(30 + 50 * green)},18,0.98))`,
         boxShadow: green > 0 ? `0 0 ${60 * green}px rgba(125,255,58,${0.5 * green})` : 'none'}}>
         {[0, 1, 2].map((k) => <div key={k} style={{position: 'absolute', left: -200 + ((frame * (2 + k)) % 400), top: 30 + k * 70, width: 1500, height: 4, borderRadius: 2,
           background: 'rgba(255,255,255,0.18)'}} />)}
@@ -124,12 +124,12 @@ export const Drain: React.FC<{s: DrainScene}> = ({s}) => {
             const at = turtleAt + k * 6;
             if (mode === 'reveal' && frame < at) return null;
             const sIn = mode === 'reveal' ? pop(frame, at, 10, 0.4, 260) : 1;
-            return <Turtle key={k} x={700 + k * 95} s={sIn} bob={Math.sin((frame + k * 7) / 6) * 2} />;
+            return <Turtle key={k} x={630 + k * 125} s={sIn} bob={Math.sin((frame + k * 7) / 6) * 2} />;
           })}
-          {(mode !== 'reveal' || frame >= pizzaAt) ? <Pizza x={560} s={mode === 'reveal' ? pop(frame, pizzaAt, 10, 0.4, 260) : 1} rot={-4} /> : null}
-          {(mode !== 'reveal' || frame >= pizzaAt + 4) ? <div style={{position: 'absolute', left: 0, top: 0}}><Pizza x={900} s={mode === 'reveal' ? pop(frame, pizzaAt + 4, 10, 0.4, 260) : 1} rot={5} /></div> : null}
+          {(mode !== 'reveal' || frame >= pizzaAt) ? <Pizza x={500} s={mode === 'reveal' ? pop(frame, pizzaAt, 10, 0.4, 260) : 1} rot={-4} /> : null}
+          {(mode !== 'reveal' || frame >= pizzaAt + 4) ? <div style={{position: 'absolute', left: 0, top: 0}}><Pizza x={190} s={mode === 'reveal' ? pop(frame, pizzaAt + 4, 10, 0.4, 260) : 1} rot={5} /></div> : null}
           {!ratGone && (mode !== 'reveal' || frame >= ratAt) ? (
-            <div style={{transform: `scale(${mode === 'reveal' ? pop(frame, ratAt, 10, 0.4, 260) : 1})`, transformOrigin: '430px 1000px'}}>
+            <div style={{transform: `scale(${mode === 'reveal' ? pop(frame, ratAt, 10, 0.4, 260) : 1})`, transformOrigin: '340px 1000px'}}>
               <Rat x={ratX} t={frame} running={mode === 'scare' && frame >= runAt} />
             </div>
           ) : null}
@@ -140,9 +140,9 @@ export const Drain: React.FC<{s: DrainScene}> = ({s}) => {
       {mode === 'night' && frame >= darkAt + 10 ? <Tag text={s.darkText ?? 'AFTER DARK'} at={darkAt + 10} frame={frame} top={430} right /> : null}
       {mode === 'reveal' ? (
         <>
-          {frame >= turtleAt + 24 ? <Tag text="4 TURTLES" at={turtleAt + 24} frame={frame} top={850} x={760} /> : null}
-          {frame >= ratAt + 6 ? <Tag text="1 RAT" at={ratAt + 6} frame={frame} top={850} x={330} /> : null}
-          {frame >= pizzaAt + 10 ? <Tag text="PIZZA" at={pizzaAt + 10} frame={frame} top={760} x={520} /> : null}
+          {frame >= turtleAt + 24 ? <Tag text="4 TURTLES" at={turtleAt + 24} frame={frame} top={840} x={820} /> : null}
+          {frame >= ratAt + 6 ? <Tag text="1 RAT" at={ratAt + 6} frame={frame} top={840} x={330} /> : null}
+          {frame >= pizzaAt + 10 ? <Tag text="PIZZA" at={pizzaAt + 10} frame={frame} top={770} x={500} /> : null}
         </>
       ) : null}
       {mode === 'scare' ? <Proximity frame={frame} closeAt={closeAt} runAt={runAt} /> : null}

@@ -3,6 +3,42 @@
  "entries": [
   {
    "date": "2026-12-01",
+   "episode": "045-ninja-turtles",
+   "scene": "drain",
+   "variant": "night: storm drain side view, stairs, cracked concrete wall, the sky darkens and a moon rises, NORTH OF MILLPORT pin, AFTER DARK tag",
+   "new": true,
+   "note": "new scene type 'drain' (modes night / ooze / reveal / scare / scan)"
+  },
+  {
+   "date": "2026-12-01",
+   "episode": "045-ninja-turtles",
+   "scene": "drain",
+   "variant": "ooze: the crack glows neon green and drips, the channel water turns green",
+   "new": true
+  },
+  {
+   "date": "2026-12-01",
+   "episode": "045-ninja-turtles",
+   "scene": "drain",
+   "variant": "reveal: four tiny turtles pop onto the ledge, a rat, open pizza boxes, glowing count tags",
+   "new": true
+  },
+  {
+   "date": "2026-12-01",
+   "episode": "045-ninja-turtles",
+   "scene": "drain",
+   "variant": "scare: a DISTANCE meter fills to TOO CLOSE, the rat dashes off, KEEP YOUR DISTANCE chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-01",
+   "episode": "045-ninja-turtles",
+   "scene": "drain",
+   "variant": "scan: phone viewfinder over the crack with a scan line, CURIOSITY LOGGED: INTRIGUING SUBSTANCE card",
+   "new": true
+  },
+  {
+   "date": "2026-12-01",
    "episode": "044-evergreen-cabin",
    "scene": "caseboard",
    "variant": "clues: cork board, CASE FILE card, polaroids of the two email screens snapped in with a camera flash and tied by red string, AFTER CHAPTER 2 tag, PHOTOGRAPH BOTH chip",

@@ -4552,5 +4552,114 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "wake_up": "12:41 UTC",
+  "ideas": [
+   {
+    "format": "EASTER EGG",
+    "idea": "Ninja Turtles hideout north of Millport, at night: green ooze leaking from a crack into the water, four tiny turtles, a rat, pizza boxes; the rat runs if you get close; scan the ooze (WAiNK) to log 'Intriguing Substance'",
+    "demand": 8,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 7,
+    "visual": 9,
+    "confidence": 8,
+    "score": 7.8,
+    "chosen": "045-ninja-turtles",
+    "why_not": null,
+    "sources": [
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/teenage-mutant-ninja-turtles/",
+     "https://vgtimes.com/gaming-news/175706-gta-6-players-discover-teenage-mutant-ninja-turtles-easter-egg-featuring-green-mutagen-pizza-and-splinter.html",
+     "https://gamerant.com/gta-6-where-find-teenage-mutant-ninja-turtles-tmnt-easter-egg-location/"
+    ],
+    "note": "Dexerto and VGTimes read directly (GameRant unreachable here). Not said: the exact spot (water treatment facility vs storm drain near Tallaloko Dam), turtles hiding in shells (one source), the Ratster card (one source). Voice: Kokoro (both ElevenLabs allowances used up)."
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Stephen King's Christine: the Albany DriveShaft Devanity in a farm garage in North Leonard County (re-checked)",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 9,
+    "confidence": 7,
+    "score": 7.5,
+    "chosen": null,
+    "why_not": "7.6 passes; kept for a later wake-up",
+    "sources": [
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/christine-stephen-king/",
+     "https://www.gtabase.com/gta-6/vehicles/driveshaft-devanity"
+    ]
+   },
+   {
+    "format": "DON'T MISS",
+    "idea": "Dealer's Choice: pure batch vs cut batch (re-checked)",
+    "demand": 7,
+    "payoff": 8,
+    "retention": 7,
+    "fresh": 8,
+    "visual": 6,
+    "confidence": 8,
+    "score": 7.4,
+    "chosen": null,
+    "why_not": "7.4 passes; kept",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-take-cut-or-pure-drugs-in-dealers-choice",
+     "https://www.sportskeeda.com/gta/which-bag-choose-tyrone-s-gta-6-pure-product-vs-cut-batch-dealer-s-choice-mission"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Breaking Bad roof pizza and fumigation house (re-checked)",
+    "demand": 8,
+    "payoff": 6,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 8,
+    "confidence": 8,
+    "score": 7.2,
+    "chosen": null,
+    "why_not": "7.2 passes; kept",
+    "sources": [
+     "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/",
+     "https://game8.co/games/GTA-6/archives/640922"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "idea": "Tenebrae Lux horror game on Jason's console (re-checked)",
+    "demand": 6,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 6,
+    "visual": 8,
+    "confidence": 7,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "7.0 borderline; second-ending steps differ",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-tenebrae-lux-walkthrough-and-puzzle-solutions"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Rockstar animated every item interaction three times (either hand)",
+    "demand": 6,
+    "payoff": 6,
+    "retention": 7,
+    "fresh": 7,
+    "visual": 7,
+    "confidence": 9,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "6.9 < 7.0",
+    "sources": [
+     "https://www.dexerto.com/gta/rockstar-made-every-gta-6-interaction-three-times-so-characters-can-use-either-hand-3432050/",
+     "https://gamingbolt.com/gta-6s-interactions-have-three-different-animations-depending-on-number-of-items-being-carried"
+    ]
+   }
+  ]
  }
 ]
