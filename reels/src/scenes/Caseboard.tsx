@@ -230,8 +230,8 @@ const Keypad: React.FC<{s: CaseboardScene; frame: number}> = ({s, frame}) => {
         const at = sec(l.at);
         if (frame < at) return null;
         return (
-          <div key={i} style={{position: 'absolute', left: dx + 40, top: dy + 60 + i * 360, zIndex: 2}}>
-            <Polaroid x={0} y={0} w={440} rot={i ? 3 : -3} at={at} frame={frame} caption={l.caption}>
+          <div key={i} style={{position: 'absolute', left: dx + 78, top: dy + 50 + i * 350, zIndex: 2}}>
+            <Polaroid x={0} y={0} w={420} rot={i ? 3 : -3} at={at} frame={frame} caption={l.caption}>
               <div style={{height: 200, background: '#14110e', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
                 {l.icon === 'knife' ? (
                   <svg width={340} height={90} viewBox="0 0 340 90">
@@ -255,7 +255,7 @@ const Keypad: React.FC<{s: CaseboardScene; frame: number}> = ({s, frame}) => {
         );
       })}
       {/* the door */}
-      <div style={{position: 'absolute', left: dx, top: dy, width: dw, height: dh, transformOrigin: '0% 50%', transform: `perspective(1600px) rotateY(${-82 * open}deg)`, zIndex: 3}}>
+      <div style={{position: 'absolute', left: dx, top: dy, width: dw, height: dh, transformOrigin: '0% 50%', transform: `perspective(2400px) rotateY(${-72 * open}deg)`, zIndex: 3}}>
         <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(90deg, #5a3416, #7a4a22 40%, #5a3416)', border: '10px solid #2e1a0b', boxShadow: '0 20px 40px rgba(0,0,0,0.6)'}}>
           {[0, 1].map((k) => <div key={k} style={{position: 'absolute', left: 50, right: 50, top: 60 + k * 360, height: 300, border: '6px solid rgba(30,15,5,0.55)', borderRadius: 6}} />)}
           <div style={{position: 'absolute', right: 40, top: dh / 2 - 20, width: 26, height: 26, borderRadius: 13, background: '#c9a227', boxShadow: '0 3px 0 #5a3416'}} />
@@ -274,7 +274,7 @@ const Keypad: React.FC<{s: CaseboardScene; frame: number}> = ({s, frame}) => {
           ))}
         </div>
       </div>
-      {s.chipText ? <Chip text={s.chipText} at={sec(s.chipAt ?? 3)} frame={frame} top={1200} color="#f3ead4" ink="#16130f" /> : null}
+      {s.chipText ? <Chip text={s.chipText} at={sec(s.chipAt ?? 3)} frame={frame} top={1232} color="#f3ead4" ink="#16130f" /> : null}
       <Flash at={openAt} length={6} color="#ffe9a6" strength={0.3} />
     </>
   );

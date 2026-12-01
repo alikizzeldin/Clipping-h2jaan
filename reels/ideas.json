@@ -4392,5 +4392,165 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "wake_up": "08:41 UTC",
+  "ideas": [
+   {
+    "format": "SECRET FILE",
+    "idea": "Evergreen Cabin: after Chapter 2 photograph two emails (underwater BURG lab west of Mile Zero; Poppers Convenience, Watson Bay); cabin on the west side of Lake Tallaloko, go at night (guards call the police); upstairs keypad 7304; Tallaloko Knife and jewelry",
+    "demand": 9,
+    "payoff": 9,
+    "retention": 8,
+    "fresh": 9,
+    "visual": 8,
+    "confidence": 9,
+    "score": 8.7,
+    "chosen": "044-evergreen-cabin",
+    "why_not": null,
+    "sources": [
+     "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/",
+     "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/Evergreen-Cabin-Guide-Money-Tallaloko-Knife-Door-Code-1561496/",
+     "https://www.gtabase.com/gta-6/weapons/tallaloko-knife"
+    ],
+    "note": "VGC and PC Games read directly. Not said: the jewelry value (VGC $62,000 / $67,200, PC Games over $60,000, GTABase over $7,000), the four monuments, the 880585 safe code (one source)."
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Ninja Turtles hideout north of Millport at night: four turtles, a rat, pizza boxes, green ooze",
+    "demand": 8,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 7,
+    "visual": 9,
+    "confidence": 8,
+    "score": 7.8,
+    "chosen": null,
+    "why_not": "7.8 passes; kept for a later wake-up",
+    "sources": [
+     "https://gamerant.com/gta-6-where-find-teenage-mutant-ninja-turtles-tmnt-easter-egg-location/",
+     "https://vgtimes.com/gaming-news/175706-gta-6-players-discover-teenage-mutant-ninja-turtles-easter-egg-featuring-green-mutagen-pizza-and-splinter.html",
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/teenage-mutant-ninja-turtles/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Stephen King's Christine: the Albany DriveShaft Devanity in a farm garage in North Leonard County (red headlights, plate P05 ESD)",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 9,
+    "confidence": 7,
+    "score": 7.5,
+    "chosen": null,
+    "why_not": "7.6 passes; kept for a later wake-up",
+    "sources": [
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/christine-stephen-king/",
+     "https://www.gtabase.com/gta-6/vehicles/driveshaft-devanity",
+     "https://gta6bugs.com/easter-eggs/christine-driveshaft-devanity-north-leonard-county-farmhouse"
+    ]
+   },
+   {
+    "format": "DON'T MISS",
+    "idea": "Dealer's Choice (Chapter 3): pure batch pays $1,500 cleanly; the cut batch gets noticed (half price or a shootout)",
+    "demand": 7,
+    "payoff": 8,
+    "retention": 7,
+    "fresh": 8,
+    "visual": 6,
+    "confidence": 8,
+    "score": 7.4,
+    "chosen": null,
+    "why_not": "7.4 passes; kept for a later wake-up",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-take-cut-or-pure-drugs-in-dealers-choice",
+     "https://www.sportskeeda.com/gta/which-bag-choose-tyrone-s-gta-6-pure-product-vs-cut-batch-dealer-s-choice-mission"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Breaking Bad: pizza on a roof in Ambrosia and a fumigation tent house in Capri",
+    "demand": 8,
+    "payoff": 6,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 8,
+    "confidence": 8,
+    "score": 7.2,
+    "chosen": null,
+    "why_not": "7.2 passes; kept",
+    "sources": [
+     "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/",
+     "https://game8.co/games/GTA-6/archives/640922"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "idea": "Tenebrae Lux: a horror puzzle game on Jason's JoySystem with a second ending",
+    "demand": 6,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 6,
+    "visual": 8,
+    "confidence": 7,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "7.0 borderline; second-ending steps differ",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-tenebrae-lux-walkthrough-and-puzzle-solutions",
+     "https://gta6bugs.com/easter-eggs/tenebrae-lux-secret-ending"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Asmongold lookalike on a 'Freeway Flasher' billboard",
+    "demand": 8,
+    "payoff": 5,
+    "retention": 7,
+    "fresh": 9,
+    "visual": 7,
+    "confidence": 6,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "6.9 < 7.0; unconfirmed, no location",
+    "sources": [
+     "https://www.dexerto.com/gta/asmongold-responds-after-gta-6-players-find-him-on-wanted-poster-3432197/"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "GTA 6 drains the DualSense about twice as fast; how to save battery",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 6,
+    "fresh": 7,
+    "visual": 5,
+    "confidence": 8,
+    "score": 6.8,
+    "chosen": null,
+    "why_not": "6.8 < 7.0",
+    "sources": [
+     "https://mp1st.com/news/gta-6-uses-up-ps5-controller-battery-faster-than-other-games"
+    ]
+   },
+   {
+    "format": "GTA 6 NEWS",
+    "idea": "GTA VI: The Album is No. 1 on the Billboard 200",
+    "demand": 6,
+    "payoff": 5,
+    "retention": 5,
+    "fresh": 8,
+    "visual": 5,
+    "confidence": 10,
+    "score": 6.3,
+    "chosen": null,
+    "why_not": "6.3 < 7.0; dated Nov 29",
+    "sources": [
+     "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/"
+    ]
+   }
+  ]
  }
 ]
