@@ -1,6 +1,6 @@
 {
  "version": 1,
- "metrics_checked_at": "2026-11-30T07:09:44+00:00",
+ "metrics_checked_at": "2026-12-01T05:09:37+00:00",
  "published": {
   "auto_138529992_1794999955": {
    "video_id": "6afd8ac727a97c2bc6371f9c",
@@ -1360,7 +1360,7 @@
    "error": "",
    "youtube_at": "2026-11-22T08:44:42+00:00",
    "youtube_retried": "2026-11-22T08:44:42+00:00",
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "comments": 0
   },
@@ -1535,7 +1535,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgFAHfRiZBO/",
-   "views": 29,
+   "views": 35,
    "likes": 0,
    "comments": 0
   },
@@ -1562,8 +1562,8 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgFb0imDzIG/",
-   "views": 37,
-   "likes": 0,
+   "views": 40,
+   "likes": 1,
    "comments": 0
   },
   "reel_015": {
@@ -1665,7 +1665,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgIotjHkyoE/",
-   "views": 69,
+   "views": 75,
    "likes": 0,
    "comments": 0
   },
@@ -1769,7 +1769,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgLPxZ2zVp1/",
-   "views": 74,
+   "views": 76,
    "likes": 1,
    "comments": 0
   },
@@ -1821,7 +1821,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgMveqlhHwK/",
-   "views": 1232,
+   "views": 1236,
    "likes": 41,
    "comments": 0
   },
@@ -1949,7 +1949,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgPu4R8zSO5/",
-   "views": 1098,
+   "views": 1099,
    "likes": 33,
    "comments": 1
   },
@@ -2053,7 +2053,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgSUSOeB1a5/",
-   "views": 1014,
+   "views": 1016,
    "likes": 4,
    "comments": 0
   },
@@ -2105,8 +2105,8 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgTY-6Thda6/",
-   "views": 892,
-   "likes": 12,
+   "views": 1003,
+   "likes": 15,
    "comments": 0
   },
   "reel_036": {
@@ -2157,8 +2157,8 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgU5YEdOQdS/",
-   "views": 1028,
-   "likes": 15,
+   "views": 1092,
+   "likes": 17,
    "comments": 0
   },
   "reel_038": {
@@ -2208,8 +2208,8 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgV95KhNyIQ/",
-   "views": 0,
-   "likes": 0,
+   "views": 789,
+   "likes": 23,
    "comments": 0
   },
   "reel_040": {
@@ -2284,7 +2284,10 @@
    "instagram_title": "Your GTA 6 money isn't missing… it's PENDING 💸",
    "status": "sent",
    "instagram_status": "sent",
-   "instagram_link": "https://www.instagram.com/reel/DgYGepIzoLM/"
+   "instagram_link": "https://www.instagram.com/reel/DgYGepIzoLM/",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
   },
   "reel_043": {
    "video_id": "6b0e013d72c127ea56fa63b2",
@@ -2308,7 +2311,10 @@
    "instagram_title": "Your free GTA+ month hides a car in GTA 6 🚗",
    "status": "sent",
    "instagram_status": "sent",
-   "instagram_link": "https://www.instagram.com/reel/DgYi7UyBGGa/"
+   "instagram_link": "https://www.instagram.com/reel/DgYi7UyBGGa/",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
   }
  },
  "skipped": {
