@@ -1,0 +1,342 @@
+{
+ "episode": 46,
+ "kind": "easter-egg",
+ "topic": "Stephen King's Christine: the Albany DriveShaft Devanity in a small garage opposite a farmhouse in North Leonard County; red headlights, plate P05 ESD ('possessed'); its description says a widow keeps it",
+ "title": {
+  "en": "Stephen King's killer car hides in GTA 6 🚗",
+  "ar": "سيارة ستيفن كينغ القاتلة في GTA 6 🚗"
+ },
+ "summary": "Stephen King's killer car hides in GTA 6. Drive to North Leonard County and find the old farmhouse: across from it sits a small garage with the Albany DriveShaft Devanity inside. It's Christine, with red headlights and a plate that reads P05 ESD: possessed. Its description says a widow keeps it in perfect shape.",
+ "summary_ar": "سيارة ستيفن كينغ القاتلة مخبّاة في GTA 6. روح نورث ليونارد كاونتي ودوّر البيت الريفي القديم: قدّامه كراج صغير وفيه Albany DriveShaft Devanity. هذي كريستين، أضواءها حمراء ولوحتها P05 ESD يعني مسكونة. وصفها يقول إن أرملة تعتني فيها.",
+ "keywords": [
+  "GTA6",
+  "GTA6EasterEggs",
+  "GTA6Cars",
+  "StephenKing",
+  "Christine",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 8,
+  "payoff": 8,
+  "retention": 7,
+  "fresh": 6,
+  "visual": 9,
+  "confidence": 7,
+  "score": 7.6
+ },
+ "sources": [
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/christine-stephen-king/",
+  "https://www.gtabase.com/gta-6/vehicles/driveshaft-devanity",
+  "https://gta6bugs.com/easter-eggs/christine-driveshaft-devanity-north-leonard-county-farmhouse"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 98.5,
+     "dur": 3.44,
+     "x": 1000
+    }
+   ]
+  },
+  "map": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 26.0,
+     "dur": 3.98,
+     "x": 760
+    }
+   ]
+  },
+  "garage": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 34.0,
+     "dur": 5.18,
+     "x": 1100
+    }
+   ]
+  },
+  "file": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 8.0,
+     "dur": 11.84,
+     "x": 900
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7b/clip_01M7VRW5RA71X4HP9C6P4KQ7KT/playlist.m3u8",
+     "channel": "paymoneywubby",
+     "start": 5.0,
+     "dur": 4.16,
+     "x": 700
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "mystery",
+  "bpm": 96,
+  "seed": 463,
+  "drop": 3.44,
+  "break": 12.6,
+  "back": 13.7,
+  "outro": 24.44
+ },
+ "reel": {
+  "series": "EASTER EGG",
+  "episode": 46,
+  "duration": 28.6,
+  "musicVolume": 0.42,
+  "style": "leonida-noir",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 3.44,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "night",
+     "dim": 0.4,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "EASTER EGG",
+    "kicker": "STEPHEN KING'S",
+    "title": [
+     "KILLER",
+     "CAR"
+    ],
+    "color": "red",
+    "ar": "سيارة ستيفن كينغ القاتلة"
+   },
+   {
+    "type": "location",
+    "from": 3.44,
+    "to": 7.42,
+    "style": "gps",
+    "broll": {
+     "src": "map",
+     "grade": "warm",
+     "dim": 0.3,
+     "zoom": [
+      1.02,
+      1.1
+     ]
+    },
+    "step": "01",
+    "label": "THE FARM",
+    "place": "LEONIDA",
+    "target": "NORTH LEONARD",
+    "direction": "OLD FARMHOUSE",
+    "region": "NORTH LEONARD COUNTY",
+    "ar": "نورث ليونارد كاونتي… البيت الريفي"
+   },
+   {
+    "type": "garage",
+    "from": 7.42,
+    "to": 12.6,
+    "broll": {
+     "src": "garage",
+     "grade": "night",
+     "dim": 0.45,
+     "blur": 3
+    },
+    "step": "02",
+    "label": "ACROSS THE ROAD",
+    "code": "",
+    "typeAt": 0,
+    "typeEnd": 0,
+    "openAt": 1.3,
+    "keypad": false,
+    "sign": "FARM GARAGE",
+    "plate": "P05 ESD",
+    "lights": "#ff2a2a",
+    "car": "ALBANY DRIVESHAFT DEVANITY",
+    "carSub": "STEPHEN KING'S CHRISTINE",
+    "carAt": 3.22,
+    "ar": "كراج صغير… وفيه كريستين"
+   },
+   {
+    "type": "redacted",
+    "from": 12.6,
+    "to": 24.44,
+    "broll": {
+     "src": "file",
+     "grade": "warm",
+     "dim": 0.45,
+     "zoom": [
+      1.02,
+      1.08
+     ]
+    },
+    "step": "03",
+    "label": "THE FILE",
+    "docTitle": "CASE FILE · CHRISTINE",
+    "lines": [
+     {
+      "label": "HEADLIGHTS",
+      "value": "RED",
+      "at": 1.1,
+      "hi": true
+     },
+     {
+      "label": "PLATE",
+      "value": "P05 ESD",
+      "at": 2.9
+     },
+     {
+      "label": "READS",
+      "value": "POSSESSED",
+      "at": 5.32,
+      "hi": true
+     },
+     {
+      "label": "KEPT BY",
+      "value": "A WIDOW",
+      "at": 7.52
+     }
+    ],
+    "stamp": {
+     "text": "IF IT LETS YOU",
+     "at": 10.54
+    },
+    "ar": "أضواء حمراء… ولوحة P05 ESD"
+   },
+   {
+    "type": "cta",
+    "from": 24.44,
+    "to": 28.6,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "warm",
+     "dim": 0.25
+    },
+    "line1": "A new GTA 6 secret",
+    "line2": "every day",
+    "button": "FOLLOW @GTA6FIED",
+    "ar": "تابعنا… كل يوم سر جديد في GTA 6",
+    "next": "NEXT GAME · TOMORROW"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.55
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.3
+   },
+   {
+    "src": "impact.wav",
+    "at": 0.82,
+    "volume": 0.55
+   },
+   {
+    "src": "impact.wav",
+    "at": 0.96,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 3.38,
+    "volume": 0.5
+   },
+   {
+    "src": "ping.wav",
+    "at": 4.0,
+    "volume": 0.4
+   },
+   {
+    "src": "ping.wav",
+    "at": 6.26,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 7.36,
+    "volume": 0.5
+   },
+   {
+    "src": "riser.wav",
+    "at": 8.0,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 8.72,
+    "volume": 0.55
+   },
+   {
+    "src": "trophy.wav",
+    "at": 10.64,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 12.54,
+    "volume": 0.5
+   },
+   {
+    "src": "tick.wav",
+    "at": 13.7,
+    "volume": 0.4
+   },
+   {
+    "src": "tick.wav",
+    "at": 15.5,
+    "volume": 0.4
+   },
+   {
+    "src": "glitch.wav",
+    "at": 17.92,
+    "volume": 0.4
+   },
+   {
+    "src": "tick.wav",
+    "at": 20.12,
+    "volume": 0.4
+   },
+   {
+    "src": "impact.wav",
+    "at": 23.14,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 24.38,
+    "volume": 0.55
+   },
+   {
+    "src": "impact.wav",
+    "at": 24.46,
+    "volume": 0.5
+   }
+  ]
+ }
+}

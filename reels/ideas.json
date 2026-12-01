@@ -4661,5 +4661,112 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "wake_up": "18:41 UTC",
+  "ideas": [
+   {
+    "format": "EASTER EGG",
+    "idea": "Stephen King's Christine: the Albany DriveShaft Devanity in a small garage opposite a farmhouse in North Leonard County; red headlights, plate P05 ESD; its description says a widow keeps it",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 9,
+    "confidence": 7,
+    "score": 7.5,
+    "chosen": "046-christine-car",
+    "why_not": null,
+    "sources": [
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/christine-stephen-king/",
+     "https://www.gtabase.com/gta-6/vehicles/driveshaft-devanity",
+     "https://gta6bugs.com/easter-eggs/christine-driveshaft-devanity-north-leonard-county-farmhouse"
+    ],
+    "note": "All three read directly. Not said: whether the garage is locked (Dexerto: open it; gta6map: locked, no alarm), the real car it's based on ('58 Fury vs '59), the widow's name. Voice: Kokoro."
+   },
+   {
+    "format": "DON'T MISS",
+    "idea": "Dealer's Choice: pure batch vs cut batch (re-checked)",
+    "demand": 7,
+    "payoff": 8,
+    "retention": 7,
+    "fresh": 8,
+    "visual": 6,
+    "confidence": 8,
+    "score": 7.4,
+    "chosen": null,
+    "why_not": "7.4 passes; kept for a later wake-up",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-take-cut-or-pure-drugs-in-dealers-choice",
+     "https://www.sportskeeda.com/gta/which-bag-choose-tyrone-s-gta-6-pure-product-vs-cut-batch-dealer-s-choice-mission"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Breaking Bad roof pizza and fumigation house (re-checked)",
+    "demand": 8,
+    "payoff": 6,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 8,
+    "confidence": 8,
+    "score": 7.2,
+    "chosen": null,
+    "why_not": "7.2 passes; kept",
+    "sources": [
+     "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/",
+     "https://game8.co/games/GTA-6/archives/640922"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "idea": "Tenebrae Lux horror game on Jason's console (re-checked)",
+    "demand": 6,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 6,
+    "visual": 8,
+    "confidence": 7,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "7.0 borderline; steps differ",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-tenebrae-lux-walkthrough-and-puzzle-solutions"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Asmongold lookalike on a 'Freeway Flasher' billboard (re-checked)",
+    "demand": 8,
+    "payoff": 5,
+    "retention": 7,
+    "fresh": 9,
+    "visual": 7,
+    "confidence": 6,
+    "score": 6.9,
+    "chosen": null,
+    "why_not": "6.9 < 7.0",
+    "sources": [
+     "https://www.dexerto.com/gta/asmongold-responds-after-gta-6-players-find-him-on-wanted-poster-3432197/"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "DualSense drains about twice as fast in GTA 6 (re-checked)",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 6,
+    "fresh": 7,
+    "visual": 5,
+    "confidence": 8,
+    "score": 6.8,
+    "chosen": null,
+    "why_not": "6.8 < 7.0",
+    "sources": [
+     "https://mp1st.com/news/gta-6-uses-up-ps5-controller-battery-faster-than-other-games"
+    ]
+   }
+  ]
  }
 ]

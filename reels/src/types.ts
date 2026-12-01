@@ -701,6 +701,9 @@ export type GarageScene = Base & {
   carSub?: string;
   carAt: number;
   sign?: string; // the lit sign over the door (default "STORAGE")
+  keypad?: boolean; // false: no keypad, the door just rolls up at openAt
+  plate?: string; // on the car (default "1010")
+  lights?: string; // headlight colour
   ar?: string;
 };
 

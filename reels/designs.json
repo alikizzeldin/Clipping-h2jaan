@@ -3,6 +3,28 @@
  "entries": [
   {
    "date": "2026-12-01",
+   "episode": "046-christine-car",
+   "scene": "location",
+   "variant": "gps",
+   "new": false
+  },
+  {
+   "date": "2026-12-01",
+   "episode": "046-christine-car",
+   "scene": "garage",
+   "variant": "no keypad: FARM GARAGE sign, roll-up door opens on the car with red headlights and plate P05 ESD",
+   "new": true,
+   "note": "garage scene gains keypad:false, plate and lights options"
+  },
+  {
+   "date": "2026-12-01",
+   "episode": "046-christine-car",
+   "scene": "redacted",
+   "variant": "dossier CASE FILE · CHRISTINE, four bars peel (red, plate, possessed, a widow), IF IT LETS YOU stamp",
+   "new": false
+  },
+  {
+   "date": "2026-12-01",
    "episode": "045-ninja-turtles",
    "scene": "drain",
    "variant": "night: storm drain side view, stairs, cracked concrete wall, the sky darkens and a moon rises, NORTH OF MILLPORT pin, AFTER DARK tag",

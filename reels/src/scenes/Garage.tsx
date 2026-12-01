@@ -13,7 +13,7 @@ import {GarageScene} from '../types';
 const DOOR = {x: 120, y: 560, w: 640, h: 620};
 const KEYS = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '*', '0', '#'];
 
-const Car: React.FC<{glow: number}> = ({glow}) => (
+const Car: React.FC<{glow: number; plate?: string; lights?: string}> = ({glow, plate = '1010', lights}) => (
   <svg width={560} height={220} viewBox="0 0 560 220">
     <defs>
       <linearGradient id="carBody" x1="0" y1="0" x2="1" y2="0">
@@ -26,14 +26,14 @@ const Car: React.FC<{glow: number}> = ({glow}) => (
     <path d="M14 160 L30 132 L190 112 L280 78 L372 76 L470 110 L540 122 L548 160 Z" fill="url(#carBody)" stroke={C.gold} strokeWidth={3 + 3 * glow} strokeLinejoin="round" />
     <path d="M292 86 L366 84 L430 110 L250 112 Z" fill="#0b2a3a" stroke="#4f6a7a" strokeWidth={2} />
     <path d="M40 146 L520 140" stroke={C.pink} strokeWidth={5} opacity={0.9} />
-    <text x={330} y={140} fontFamily="Anton, Impact, sans-serif" fontSize={26} fill={C.gold} opacity={0.9}>1010</text>
+    <text x={330} y={140} fontFamily="Anton, Impact, sans-serif" fontSize={26} fill={C.gold} opacity={0.9}>{plate}</text>
     {[124, 446].map((cx) => (
       <g key={cx}>
         <circle cx={cx} cy={162} r={34} fill="#07080c" stroke="#3a3d4c" strokeWidth={5} />
         <circle cx={cx} cy={162} r={14} fill="#9aa0ae" />
       </g>
     ))}
-    <rect x={530} y={128} width={14} height={8} rx={3} fill="#fff6c2" opacity={0.6 + 0.4 * glow} />
+    <rect x={530} y={128} width={14} height={8} rx={3} fill={lights ?? '#fff6c2'} opacity={0.6 + 0.4 * glow} style={lights ? {filter: `drop-shadow(0 0 ${10 + 14 * glow}px ${lights})`} : undefined} />
   </svg>
 );
 
@@ -72,7 +72,7 @@ export const Garage: React.FC<{s: GarageScene}> = ({s}) => {
         <div style={{position: 'absolute', left: DOOR.x, top: DOOR.y, width: DOOR.w, height: DOOR.h, overflow: 'hidden',
           background: `radial-gradient(ellipse at 50% 20%, rgba(255,214,140,${0.55 * light}) 0%, #0b0a0d 70%)`}}>
           <div style={{position: 'absolute', left: 40, bottom: 40, opacity: 0.25 + 0.75 * light, transform: `scale(${1.02})`}}>
-            <Car glow={light} />
+            <Car glow={light} plate={s.plate} lights={s.lights} />
           </div>
           {/* the roll-up door */}
           <div style={{position: 'absolute', left: 0, top: -roll * DOOR.h, width: DOOR.w, height: DOOR.h,
@@ -81,7 +81,7 @@ export const Garage: React.FC<{s: GarageScene}> = ({s}) => {
         </div>
         <div style={{position: 'absolute', left: DOOR.x - 12, top: DOOR.y - 8, width: DOOR.w + 24, height: 16, background: '#1a1a20'}} />
         {/* the keypad */}
-        <div style={{position: 'absolute', left: 800, top: 700, width: 200, padding: 14, borderRadius: 16, background: '#16171d', border: '3px solid #4a4b5c'}}>
+        {s.keypad === false ? null : <div style={{position: 'absolute', left: 800, top: 700, width: 200, padding: 14, borderRadius: 16, background: '#16171d', border: '3px solid #4a4b5c'}}>
           <div style={{height: 58, borderRadius: 8, background: '#05150c', border: `3px solid ${tone}`, display: 'flex', alignItems: 'center', justifyContent: 'center',
             fontFamily: F.mono, fontWeight: 800, fontSize: 34, letterSpacing: 6, color: ok ? C.green : '#d6ffe9', textShadow: `0 0 10px ${tone}`}}>
             {ok ? 'OPEN' : chars.slice(0, typed).join('') || '····'}
@@ -96,7 +96,7 @@ export const Garage: React.FC<{s: GarageScene}> = ({s}) => {
             })}
           </div>
           <div style={{marginTop: 10, height: 10, borderRadius: 5, background: ok ? C.green : C.red, boxShadow: `0 0 14px ${ok ? C.green : C.red}`}} />
-        </div>
+        </div>}
       </div>
       {/* the name chip */}
       {frame >= carAt ? (
