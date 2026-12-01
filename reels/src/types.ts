@@ -955,7 +955,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1076,6 +1076,35 @@ export type CaseboardScene = Base & {
   loot?: {caption: string; icon: 'knife' | 'jewels'; at: number}[];
   chipText?: string;
   chipAt?: number;
+  ar?: string;
+};
+
+// A storm drain seen side on (times in seconds into the scene). night: the sky darkens (`darkAt`),
+// a location pin (`pinAt`). ooze: the crack glows and drips (`oozeAt`), the water turns green
+// (`greenAt`). reveal: turtles (`turtleAt`), a rat (`ratAt`), pizza boxes (`pizzaAt`). scare: a
+// proximity meter (`closeAt`), the rat runs (`runAt`). scan: a phone viewfinder (`scanAt`), a logged card (`foundAt`).
+export type DrainScene = Base & {
+  type: 'drain';
+  step: string;
+  label: string;
+  mode: 'night' | 'ooze' | 'reveal' | 'scare' | 'scan';
+  darkAt?: number;
+  darkText?: string; // default "AFTER DARK"
+  pinAt?: number;
+  pinText?: string;
+  oozeAt?: number;
+  greenAt?: number;
+  turtleAt?: number;
+  ratAt?: number;
+  pizzaAt?: number;
+  closeAt?: number;
+  runAt?: number;
+  chipText?: string;
+  chipAt?: number;
+  scanAt?: number;
+  foundAt?: number;
+  appText?: string; // default "WAiNK"
+  foundText?: string; // default "INTRIGUING SUBSTANCE"
   ar?: string;
 };
 
