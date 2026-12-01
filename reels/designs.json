@@ -3,6 +3,27 @@
  "entries": [
   {
    "date": "2026-12-01",
+   "episode": "047-dealers-choice",
+   "scene": "choice",
+   "variant": "two option cards (PURE / CUT) with OR badge, rewards flip in",
+   "new": false
+  },
+  {
+   "date": "2026-12-01",
+   "episode": "047-dealers-choice",
+   "scene": "receipt",
+   "variant": "thermal receipt as a deal sheet (noticed, half price, SHOOTOUT) + BAD DEAL stamp",
+   "new": false
+  },
+  {
+   "date": "2026-12-01",
+   "episode": "047-dealers-choice",
+   "scene": "reveal",
+   "variant": "pre line + slammed big words (NO / HITCH)",
+   "new": false
+  },
+  {
+   "date": "2026-12-01",
    "episode": "046-christine-car",
    "scene": "location",
    "variant": "gps",
