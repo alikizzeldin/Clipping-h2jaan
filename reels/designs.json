@@ -3,6 +3,35 @@
  "entries": [
   {
    "date": "2026-12-02",
+   "episode": "050-mushroom-trip",
+   "scene": "location",
+   "variant": "neon",
+   "new": false
+  },
+  {
+   "date": "2026-12-02",
+   "episode": "050-mushroom-trip",
+   "scene": "trip",
+   "variant": "package: lakeside camp with three containers, the orange one glows and swings open, a package on the workbench with a ??? prompt, eating it warps the picture (hue drift and wobble)",
+   "new": true,
+   "note": "new scene type 'trip' (modes package / maze / reward)"
+  },
+  {
+   "date": "2026-12-02",
+   "episode": "050-mushroom-trip",
+   "scene": "trip",
+   "variant": "maze: top-down grid of colourful containers bobbing, a glowing path drawn through, swinging logs, CONTAINERS / LOGS / FLOATING CRATES chips, trippy hue",
+   "new": true
+  },
+  {
+   "date": "2026-12-02",
+   "episode": "050-mushroom-trip",
+   "scene": "trip",
+   "variant": "reward: an EXIT door opens to light, the MAX STAMINA bar breaks past the OLD MAX marker, PERMANENT and + A TATTOO chips, a note",
+   "new": true
+  },
+  {
+   "date": "2026-12-02",
    "episode": "049-ghost-lady",
    "scene": "haunt",
    "variant": "road: windshield view of a night back road in the headlights, a pale figure crawls toward the car and flickers out, LUMMOX COUNTY and ALONE · LATE AT NIGHT chips",

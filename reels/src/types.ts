@@ -958,7 +958,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1167,6 +1167,32 @@ export type HauntScene = Base & {
   stampText?: string;
   chipText?: string;
   chipAt?: number;
+  ar?: string;
+};
+
+// A strange snack (times in seconds into the scene). package: the middle container opens (`openAt`),
+// a ??? prompt (`promptAt`), eating it warps the picture (`eatAt`). maze: a container maze, a path drawn
+// to `mazeEnd`, labels. reward: an exit (`exitAt`), the stamina bar breaks its old max (`boostAt`), chips.
+export type TripScene = Base & {
+  type: 'trip';
+  step: string;
+  label: string;
+  mode: 'package' | 'maze' | 'reward';
+  openAt?: number;
+  promptAt?: number;
+  eatAt?: number;
+  chipText?: string;
+  chipAt?: number;
+  mazeEnd?: number;
+  labels?: {text: string; at: number}[];
+  exitAt?: number;
+  boostAt?: number;
+  permAt?: number;
+  permText?: string;
+  tattooAt?: number;
+  tattooText?: string;
+  noteAt?: number;
+  noteText?: string;
   ar?: string;
 };
 
