@@ -375,3 +375,34 @@ export const TypewriterCaptions: React.FC<CaptionProps> = ({words, t, enter, y})
     </div>
   );
 };
+
+// Die-cut travel stickers: every word is a vinyl sticker with a thick white border, its own tilt and
+// colour; the word being said slaps on (squash and settle) and catches a glossy shine.
+const STICKER_COLORS = () => [C.red, C.teal, C.gold, C.orange, C.pink];
+export const StickerCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) => {
+  const size = sizeOf(80);
+  const cols = STICKER_COLORS();
+  return (
+    <Row y={y} enter={enter} gap="18px 18px">
+      {words.map((w, i) => {
+        const on = isActive(w, t);
+        const age = Math.max(0, t - (w.start - 0.03));
+        const said = t >= w.start - 0.03;
+        const slap = on ? interpolate(age, [0, 0.07, 0.16, 0.26], [1.35, 0.9, 1.06, 1], clamp) : 1;
+        const tilt = (random(`st${i}-${clean(w)}`) - 0.5) * 9;
+        const bg = cols[(i + clean(w).length) % cols.length];
+        const shine = on ? interpolate(age, [0.05, 0.4], [-60, 160], clamp) : -60;
+        return (
+          <span key={i} style={{position: 'relative', display: 'inline-block', padding: '6px 22px 8px', borderRadius: 18, overflow: 'hidden',
+            fontFamily: fontOf(), fontSize: size, lineHeight: 1.02, textTransform: 'uppercase', color: '#ffffff',
+            background: bg, border: '7px solid #ffffff', boxShadow: '0 8px 0 rgba(0,0,0,0.25), 0 14px 22px rgba(0,0,0,0.35)',
+            textShadow: '0 3px 0 rgba(0,0,0,0.25)', transform: `rotate(${tilt}deg) scale(${slap})`, opacity: said ? 1 : 0.55,
+            filter: said ? 'none' : 'saturate(0.4) brightness(0.9)'}}>
+            {clean(w)}
+            {on ? <span style={{position: 'absolute', top: -20, bottom: -20, left: `${shine}%`, width: '30%', background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.55), transparent)', transform: 'skewX(-20deg)'}} /> : null}
+          </span>
+        );
+      })}
+    </Row>
+  );
+};

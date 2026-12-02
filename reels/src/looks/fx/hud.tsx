@@ -252,5 +252,60 @@ export const FilmstripHud: React.FC<HudProps> = ({series, episode}) => {
   );
 };
 
-export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud, filmstrip: FilmstripHud};
+// A vintage postcard corner: a perforated postage stamp with the brand and the episode as its
+// value, a round postmark with the series and the day, and wavy cancellation lines across the top.
+export const PostageHud: React.FC<HudProps> = ({series, episode}) => {
+  const {frame, enter, progress} = useEnter();
+  const stampIn = Math.min(1, enter * 1.2);
+  const markRot = -14 + 4 * Math.sin(frame / 40);
+  const perf = Array.from({length: 9});
+  const ink = '#0B3954';
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none', opacity: enter}}>
+      {/* cancellation waves */}
+      <svg width={1080} height={160} style={{position: 'absolute', left: 0, top: 110}}>
+        {[0, 1, 2, 3].map((k) => {
+          const y = 34 + k * 22;
+          const ph = frame / 8 + k;
+          let d = `M 270 ${y}`;
+          for (let x = 270; x <= 1050; x += 20) d += ` L ${x} ${y + Math.sin(x / 26 + ph) * 6}`;
+          return <path key={k} d={d} stroke={ink} strokeOpacity={0.55} strokeWidth={4} fill="none" />;
+        })}
+      </svg>
+      {/* the stamp */}
+      <div style={{position: 'absolute', left: 40, top: 100, width: 214, height: 156, transform: `rotate(-4deg) scale(${stampIn})`, transformOrigin: '0% 0%',
+        background: '#fffaf0', boxShadow: '0 8px 18px rgba(0,0,0,0.35)', padding: 10, boxSizing: 'border-box',
+        WebkitMaskImage: 'radial-gradient(circle at 6px 6px, transparent 5px, #000 5.5px)', WebkitMaskSize: '17px 17px', WebkitMaskPosition: '-6px -6px'}}>
+        <div style={{width: '100%', height: '100%', background: `linear-gradient(160deg, ${C.teal}, ${C.orange})`, position: 'relative', overflow: 'hidden'}}>
+          <svg width={170} height={130} viewBox="0 0 170 130" style={{position: 'absolute', left: 0, top: 0}}>
+            <circle cx={120} cy={44} r={20} fill="#fff3c4" />
+            <path d="M0 98 Q40 82 85 96 T170 92 V130 H0 Z" fill={ink} opacity={0.55} />
+            <path d="M28 98 L34 52 M34 52 q-16 -2 -22 8 M34 52 q16 -6 22 4 M34 52 q-6 -12 -18 -12 M34 52 q4 -14 16 -14" stroke={ink} strokeWidth={4} fill="none" strokeLinecap="round" />
+          </svg>
+          <div style={{position: 'absolute', left: 8, bottom: 6, fontFamily: F.brand, fontSize: 24, color: '#fff', textShadow: '0 2px 0 rgba(0,0,0,0.3)'}}>GTA6fied</div>
+          <div style={{position: 'absolute', right: 6, top: 4, fontFamily: F.mono, fontSize: 20, color: '#fff'}}>{num(episode)}¢</div>
+        </div>
+      </div>
+      {/* the postmark */}
+      <div style={{position: 'absolute', left: 196, top: 112, width: 140, height: 140, borderRadius: 70, border: `4px solid ${ink}`, opacity: 0.8,
+        transform: `rotate(${markRot}deg)`, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', fontFamily: F.mono, color: ink}}>
+        <div style={{position: 'absolute', inset: 8, borderRadius: 70, border: `2px solid ${ink}`}} />
+        <div style={{fontSize: 15, letterSpacing: 2}}>LEONIDA</div>
+        <div style={{fontSize: 22, fontWeight: 700}}>{series.length > 12 ? series.slice(0, 12) : series}</div>
+        <div style={{fontSize: 15, letterSpacing: 2}}>AIR MAIL</div>
+      </div>
+      {/* the series line and progress */}
+      <div style={{position: 'absolute', left: 360, right: 50, top: 120, fontFamily: F.mono, fontSize: 28, letterSpacing: 3, color: '#fffaf0',
+        textShadow: '0 3px 8px rgba(0,0,0,0.7)', whiteSpace: 'nowrap'}}>{series} · No.{num(episode)}</div>
+      <div style={{position: 'absolute', left: 360, right: 50, top: 186, display: 'flex', alignItems: 'center', gap: 14}}>
+        <div style={{fontFamily: F.brand, fontSize: 40, color: '#fffaf0', textShadow: '0 3px 8px rgba(0,0,0,0.6)', whiteSpace: 'nowrap'}}>Greetings from Leonida</div>
+        <div style={{flex: 1, height: 5, borderRadius: 3, background: 'rgba(255,250,240,0.35)'}}>
+          <div style={{width: `${progress * 100}%`, height: '100%', borderRadius: 3, background: C.red}} />
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud, filmstrip: FilmstripHud, postage: PostageHud};
 export const lookHud = () => HUDS[look().hud.style];

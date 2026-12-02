@@ -90,6 +90,17 @@
     "hud: filmstrip (a strip of film across the top with sliding sprocket holes, REEL number, brand and series, a running frame counter and a red progress hairline, with a light projector flicker)",
     "cuts: burn (a white-orange film burn blooms from a different edge each cut with a charred rim and flicker, then cools and fades)"
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "id": "leonida-postcard",
+   "name": "Leonida Postcard",
+   "mood": "A sun-faded tourist postcard from Leonida: travel-sticker captions, a postage stamp and postmark up top, and a postcard swinging across every cut.",
+   "new_code": [
+    "captions: sticker (every word is a die-cut vinyl travel sticker with a thick white border, its own tilt and colour; the spoken word slaps on with a squash and a glossy shine, words not yet said wait faded)",
+    "hud: postage (a perforated postage stamp with a palm-and-sun scene, the brand and the episode as its value, a round LEONIDA AIR MAIL postmark, wavy cancellation lines, the series line and 'Greetings from Leonida' with a progress bar)",
+    "cuts: postcard (a cream postcard turns in edge-first, faces the camera at the cut with a stamp, address lines and 'Greetings!' in script, then turns away; alternating direction)"
+   ]
   }
  ],
  "ready": []

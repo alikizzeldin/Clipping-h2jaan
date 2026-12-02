@@ -254,7 +254,28 @@ const Burn: React.FC<{f: number; n?: number}> = ({f, n = 0}) => {
   );
 };
 
-const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle, burn: Burn};
+// A postcard swings across the cut: a cream card turns in edge-first, faces the camera at the cut
+// (stamp, handwriting lines, "Greetings" in script), then turns away.
+const Postcard: React.FC<{f: number; n?: number}> = ({f, n = 0}) => {
+  if (f < -LEAD || f > 9) return null;
+  const ang = interpolate(f, [-LEAD, 0, 9], [88, 0, -88], {...clamp, easing: (t) => t});
+  const dir = n % 2 ? 1 : -1;
+  return (
+    <AbsoluteFill style={{perspective: 1800}}>
+      <div style={{position: 'absolute', left: -40, right: -40, top: -40, bottom: -40, transform: `rotateY(${ang * dir}deg)`, background: '#fbf3e2',
+        boxShadow: '0 0 80px rgba(0,0,0,0.5)', backfaceVisibility: 'hidden'}}>
+        <div style={{position: 'absolute', left: 560, top: 300, bottom: 300, width: 4, background: 'rgba(11,57,84,0.25)'}} />
+        <div style={{position: 'absolute', right: 120, top: 330, width: 170, height: 200, background: `linear-gradient(160deg, ${C.teal}, ${C.orange})`, border: '10px solid #fff',
+          boxShadow: '0 6px 14px rgba(0,0,0,0.25)'}} />
+        {[0, 1, 2, 3].map((k) => <div key={k} style={{position: 'absolute', left: 640, right: 120, top: 760 + k * 120, height: 4, background: 'rgba(11,57,84,0.3)'}} />)}
+        <div style={{position: 'absolute', left: 120, top: 760, width: 400, fontFamily: 'Pacifico, cursive', fontSize: 110, lineHeight: 1.05, color: C.red,
+          transform: 'rotate(-8deg)'}}>Greetings!</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle, burn: Burn, postcard: Postcard};
 
 export const CutFx: React.FC<{kind: CutStyle; n?: number}> = ({kind, n}) => {
   const frame = useCurrentFrame();
