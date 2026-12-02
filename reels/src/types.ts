@@ -958,7 +958,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1108,6 +1108,38 @@ export type DrainScene = Base & {
   foundAt?: number;
   appText?: string; // default "WAiNK"
   foundText?: string; // default "INTRIGUING SUBSTANCE"
+  ar?: string;
+};
+
+// A stash bag with a value tag (times in seconds into the scene). fill: loot drops in (`items[].at`),
+// the tag counts to `valueFrom`. loop: a crouched figure drops (`dropAt`) and picks up (`pickAt`) the bag,
+// the value rises (`upAt`), fast repeats from `repeatAt` until it tops out at `valueTo` (`capAt`, MAX).
+// cap: the final value slams in (`bigAt`), chips (`fenceAt`, `patchAt`).
+export type StashScene = Base & {
+  type: 'stash';
+  step: string;
+  label: string;
+  mode: 'fill' | 'loop' | 'cap';
+  items?: {icon: 'jewel' | 'pack' | 'cash'; at: number}[];
+  valueFrom?: number; // the bag's value before the loop (default 10,000)
+  valueTo?: number; // where it tops out (default 240,000)
+  dropAt?: number;
+  pickAt?: number;
+  upAt?: number;
+  repeatAt?: number;
+  capAt?: number;
+  reps?: number;
+  crouchAt?: number;
+  crouchText?: string;
+  stillAt?: number;
+  stillText?: string;
+  bigAt?: number;
+  bigText?: string;
+  noteText?: string;
+  fenceAt?: number;
+  fenceText?: string;
+  patchAt?: number;
+  patchText?: string;
   ar?: string;
 };
 

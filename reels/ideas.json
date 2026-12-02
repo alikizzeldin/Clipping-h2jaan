@@ -4873,5 +4873,131 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "wake_up": "08:41 UTC",
+  "ideas": [
+   {
+    "format": "MONEY FILE",
+    "idea": "Stash-bag money glitch still works after 1.003: fill a bag, crouch, drop it, don't move, pick it up; the value rises; tops out after about 8–12 cycles; sell to a fence before it's patched",
+    "demand": 10,
+    "payoff": 10,
+    "retention": 8,
+    "fresh": 8,
+    "visual": 7,
+    "confidence": 7,
+    "score": 8.7,
+    "chosen": "048-stash-bag-glitch",
+    "why_not": null,
+    "sources": [
+     "https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969",
+     "https://vgtimes.com/gaming-news/176286-gta-6-money-duplication-glitch-still-works-after-latest-update.html",
+     "https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/"
+    ],
+    "note": "All three read directly. Not said: whether it doubles (VICE) or adds; the exact max ($277,200 VICE, $300K+ Insider via VGTimes); weapon-wheel input. On-screen bag values are illustrative. Time-sensitive: may be patched. Voice: Kokoro."
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Haunted car ghost in Lummox County: a woman crawls toward your car at night, crying on the radio, the car stays haunted",
+    "demand": 9,
+    "payoff": 8,
+    "retention": 9,
+    "fresh": 9,
+    "visual": 10,
+    "confidence": 7,
+    "score": 8.6,
+    "chosen": null,
+    "why_not": "8.6 passes; evergreen, kept for the next wake-up",
+    "sources": [
+     "https://vgtimes.com/gaming-news/176440-gta-6s-haunted-car-easter-egg-brings-la-llorona-to-the-road.html",
+     "https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Steal a passenger jet at VCIA from a boarding bridge (Catch Me If You Can trophy)",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 6,
+    "visual": 10,
+    "confidence": 8,
+    "score": 8.0,
+    "chosen": null,
+    "why_not": "8.0 passes; gate number differs; check overlap with steal tank/jet",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-catch-me-if-you-can-trophy-walkthrough",
+     "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "idea": "Mushroom Trip: eat the ??? package in a container north of Millport for a permanent Stamina boost",
+    "demand": 7,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 7,
+    "visual": 9,
+    "confidence": 9,
+    "score": 7.9,
+    "chosen": null,
+    "why_not": "7.9 passes; kept",
+    "sources": [
+     "https://www.videogameschronicle.com/guide/gta-6-mushroom-trip-secret-mission/",
+     "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "idea": "Dodo, Rise!: hatch a dodo from the Emerald Springs zoo egg",
+    "demand": 7,
+    "payoff": 8,
+    "retention": 9,
+    "fresh": 6,
+    "visual": 9,
+    "confidence": 8,
+    "score": 7.9,
+    "chosen": null,
+    "why_not": "7.9 passes; ending is one source",
+    "sources": [
+     "https://www.gtabase.com/gta-6/strangers/dodo-rise",
+     "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/"
+    ]
+   },
+   {
+    "format": "MONEY FILE",
+    "idea": "125 cocaine flamingos to break and sell",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 8,
+    "confidence": 9,
+    "score": 7.3,
+    "chosen": null,
+    "why_not": "7.3 passes; kept",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations",
+     "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    ]
+   },
+   {
+    "format": "GTA 6 NEWS",
+    "idea": "Digital Foundry: no graphics downgrade, the patch fixed stuck weather",
+    "demand": 6,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 10,
+    "visual": 6,
+    "confidence": 8,
+    "score": 6.7,
+    "chosen": null,
+    "why_not": "6.7 < 7.0",
+    "sources": [
+     "https://vgtimes.com/gaming-news/176478-digital-foundry-finds-no-evidence-of-a-grand-theft-auto-6-graphics-downgrade.html"
+    ]
+   }
+  ]
  }
 ]

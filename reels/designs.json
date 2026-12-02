@@ -2,6 +2,28 @@
  "about": "One entry per scene that uses a variant or a new design. Studios read it to avoid repeating a variant used by either of the last two episodes with that scene (PLAYBOOK step 6¾).",
  "entries": [
   {
+   "date": "2026-12-02",
+   "episode": "048-stash-bag-glitch",
+   "scene": "stash",
+   "variant": "fill: an open duffel on the ground, jewelry, a wrapped pack and MARKED bills drop in, the BAG VALUE tag counts up",
+   "new": true,
+   "note": "new scene type 'stash' (modes fill / loop / cap)"
+  },
+  {
+   "date": "2026-12-02",
+   "episode": "048-stash-bag-glitch",
+   "scene": "stash",
+   "variant": "loop: a crouched figure drops and picks up the bag, CROUCH and DON'T MOVE chips, an xN counter, the value climbs then tops out with MAX and a glow",
+   "new": true
+  },
+  {
+   "date": "2026-12-02",
+   "episode": "048-stash-bag-glitch",
+   "scene": "stash",
+   "variant": "cap: the glowing bag, a big PLAYERS REPORT $200,000+ tag, SELL TO A FENCE and BEFORE THE PATCH chips",
+   "new": true
+  },
+  {
    "date": "2026-12-01",
    "episode": "047-dealers-choice",
    "scene": "choice",

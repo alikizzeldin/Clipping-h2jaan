@@ -1,0 +1,348 @@
+{
+ "episode": 48,
+ "kind": "money",
+ "topic": "Stash-bag money glitch still works after update 1.003: fill a stash bag (jewelry, drugs or marked bills), crouch, drop it, don't move, pick it back up: the value rises; repeat about 8–12 times until it tops out; players report bags over $200,000; sell to a fence before it's patched",
+ "title": {
+  "en": "GTA 6's new patch missed this money glitch 💰",
+  "ar": "تحديث GTA 6 ما صلّح خلل الفلوس 💰"
+ },
+ "summary": "GTA 6's newest patch missed this money glitch. Fill a stash bag with jewelry, drugs or marked bills. Crouch and drop the bag, don't move, and pick it back up: the bag's value goes up. Repeat about eight to twelve times until it stops climbing. Players report bags worth over $200,000. Sell it to a fence, and do it before Rockstar patches it.",
+ "summary_ar": "تحديث GTA 6 الجديد ما صلّح خلل الفلوس هذا. عبّ شنطة بمجوهرات أو بضاعة أو فلوس معلّمة. انخفض وارمِ الشنطة، لا تتحرك، وارجع شيلها: قيمتها ترتفع. كرّرها من ثمان إلى ١٢ مرة لين توقف. لاعبين يقولون إن الشنطة توصل لأكثر من ٢٠٠ ألف دولار. بِعها عند الفنس، وسوّها قبل لا تصلّحها روكستار.",
+ "keywords": [
+  "GTA6",
+  "GTA6Money",
+  "GTA6Glitch",
+  "GTA6MoneyGlitch",
+  "GTA6Tips",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 10,
+  "payoff": 10,
+  "retention": 8,
+  "fresh": 8,
+  "visual": 7,
+  "confidence": 7,
+  "score": 8.7
+ },
+ "sources": [
+  "https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969",
+  "https://vgtimes.com/gaming-news/176286-gta-6-money-duplication-glitch-still-works-after-latest-update.html",
+  "https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 6.0,
+     "dur": 3.38,
+     "x": 500
+    }
+   ]
+  },
+  "fill": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 6.0,
+     "dur": 3.56,
+     "x": 900
+    }
+   ]
+  },
+  "loop": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 99.0,
+     "dur": 9.8,
+     "x": 1000
+    }
+   ]
+  },
+  "cap": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 34.0,
+     "dur": 7.58,
+     "x": 1100
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7b/clip_01M7VRW5RA71X4HP9C6P4KQ7KT/playlist.m3u8",
+     "channel": "paymoneywubby",
+     "start": 5.0,
+     "dur": 4.08,
+     "x": 700
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "money",
+  "bpm": 110,
+  "seed": 479,
+  "drop": 3.38,
+  "break": 16.74,
+  "back": 18.68,
+  "outro": 24.32
+ },
+ "reel": {
+  "series": "MONEY FILE",
+  "episode": 48,
+  "duration": 28.4,
+  "musicVolume": 0.42,
+  "style": "leonida-postcard",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 3.38,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "warm",
+     "dim": 0.4,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "MONEY FILE",
+    "kicker": "GTA 6'S NEWEST PATCH MISSED THIS",
+    "title": [
+     "MONEY",
+     "GLITCH"
+    ],
+    "color": "gold",
+    "tag": "STILL WORKS AFTER 1.003",
+    "tagAt": 2.9,
+    "ar": "خلل فلوس… التحديث ما صلّحه"
+   },
+   {
+    "type": "stash",
+    "to": 6.94,
+    "broll": {
+     "src": "fill",
+     "grade": "warm",
+     "dim": 0.4
+    },
+    "step": "01",
+    "label": "FILL A STASH BAG",
+    "mode": "fill",
+    "items": [
+     {
+      "icon": "jewel",
+      "at": 0.96
+     },
+     {
+      "icon": "pack",
+      "at": 1.86
+     },
+     {
+      "icon": "cash",
+      "at": 2.32
+     }
+    ],
+    "ar": "عبّ شنطة بالغنيمة",
+    "valueFrom": 10000,
+    "from": 3.38
+   },
+   {
+    "type": "stash",
+    "broll": {
+     "src": "loop",
+     "grade": "warm",
+     "dim": 0.4
+    },
+    "step": "02",
+    "label": "DROP · PICK UP · REPEAT",
+    "mode": "loop",
+    "crouchAt": 0,
+    "dropAt": 0.38,
+    "stillAt": 1.64,
+    "pickAt": 2.78,
+    "upAt": 4.92,
+    "repeatAt": 5.98,
+    "capAt": 8.72,
+    "reps": 9,
+    "ar": "انخفض، ارمِها، شيلها… وكرّر",
+    "valueFrom": 10000,
+    "valueTo": 240000,
+    "from": 6.94,
+    "to": 16.74
+   },
+   {
+    "type": "stash",
+    "from": 16.74,
+    "to": 24.32,
+    "broll": {
+     "src": "cap",
+     "grade": "warm",
+     "dim": 0.4
+    },
+    "step": "03",
+    "label": "CASH OUT",
+    "mode": "cap",
+    "bigAt": 1.94,
+    "bigText": "$200,000+",
+    "noteText": "PLAYERS REPORT",
+    "fenceAt": 3.74,
+    "patchAt": 5.66,
+    "ar": "أكثر من ٢٠٠ ألف… قبل التحديث الجاي"
+   },
+   {
+    "type": "cta",
+    "from": 24.32,
+    "to": 28.4,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "warm",
+     "dim": 0.25
+    },
+    "line1": "A new GTA 6 secret",
+    "line2": "every day",
+    "button": "FOLLOW @GTA6FIED",
+    "ar": "تابعنا… كل يوم سر جديد في GTA 6",
+    "next": "NEXT GAME · TOMORROW"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.55
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 2.26,
+    "volume": 0.55
+   },
+   {
+    "src": "impact.wav",
+    "at": 2.5,
+    "volume": 0.6
+   },
+   {
+    "src": "ping.wav",
+    "at": 2.9,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 3.32,
+    "volume": 0.5
+   },
+   {
+    "src": "coins.wav",
+    "at": 4.67,
+    "volume": 0.4
+   },
+   {
+    "src": "coins.wav",
+    "at": 5.57,
+    "volume": 0.4
+   },
+   {
+    "src": "coins.wav",
+    "at": 6.03,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 6.88,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 7.5,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 8.58,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 9.72,
+    "volume": 0.35
+   },
+   {
+    "src": "cash.wav",
+    "at": 11.86,
+    "volume": 0.45
+   },
+   {
+    "src": "riser.wav",
+    "at": 12.92,
+    "volume": 0.35
+   },
+   {
+    "src": "coins.wav",
+    "at": 13.6,
+    "volume": 0.35
+   },
+   {
+    "src": "coins.wav",
+    "at": 14.5,
+    "volume": 0.35
+   },
+   {
+    "src": "trophy.wav",
+    "at": 15.66,
+    "volume": 0.5
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 16.68,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 18.68,
+    "volume": 0.6
+   },
+   {
+    "src": "cash.wav",
+    "at": 20.48,
+    "volume": 0.45
+   },
+   {
+    "src": "error.wav",
+    "at": 22.4,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 24.26,
+    "volume": 0.55
+   },
+   {
+    "src": "impact.wav",
+    "at": 24.34,
+    "volume": 0.5
+   }
+  ]
+ }
+}
