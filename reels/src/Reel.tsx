@@ -58,6 +58,7 @@ import {Bankapp} from './scenes/Bankapp';
 import {Caseboard} from './scenes/Caseboard';
 import {Drain} from './scenes/Drain';
 import {Stash} from './scenes/Stash';
+import {Haunt} from './scenes/Haunt';
 import {Reel as ReelProps, Scene} from './types';
 import {FPS} from './theme';
 import {applyLook, look} from './looks/state';
@@ -139,6 +140,7 @@ const render = (s: Scene, words: ReelProps['words']) => {
     case 'caseboard': return <Caseboard s={s} />;
     case 'drain': return <Drain s={s} />;
     case 'stash': return <Stash s={s} />;
+    case 'haunt': return <Haunt s={s} />;
   }
 };
 

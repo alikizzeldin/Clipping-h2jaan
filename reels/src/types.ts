@@ -958,7 +958,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1140,6 +1140,33 @@ export type StashScene = Base & {
   fenceText?: string;
   patchAt?: number;
   patchText?: string;
+  ar?: string;
+};
+
+// A night drive gone wrong (times in seconds into the scene). road: a figure crawls toward the car in
+// the headlights (`crawlAt`) and vanishes (`vanishAt`). radio: a CALL OUT prompt (`callAt`), crying on
+// the radio (`cryAt`). scare: a face jump scare (`scareAt`), the car stamped HAUNTED (`stampAt`), a chip.
+export type HauntScene = Base & {
+  type: 'haunt';
+  step: string;
+  label: string;
+  mode: 'road' | 'radio' | 'scare';
+  crawlAt?: number;
+  vanishAt?: number;
+  placeText?: string;
+  placeAt?: number;
+  aloneText?: string;
+  aloneAt?: number;
+  callAt?: number;
+  callText?: string;
+  cryAt?: number;
+  cryText?: string;
+  signalText?: string;
+  scareAt?: number;
+  stampAt?: number;
+  stampText?: string;
+  chipText?: string;
+  chipAt?: number;
   ar?: string;
 };
 

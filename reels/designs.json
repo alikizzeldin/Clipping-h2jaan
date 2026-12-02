@@ -3,6 +3,28 @@
  "entries": [
   {
    "date": "2026-12-02",
+   "episode": "049-ghost-lady",
+   "scene": "haunt",
+   "variant": "road: windshield view of a night back road in the headlights, a pale figure crawls toward the car and flickers out, LUMMOX COUNTY and ALONE · LATE AT NIGHT chips",
+   "new": true,
+   "note": "new scene type 'haunt' (modes road / radio / scare)"
+  },
+  {
+   "date": "2026-12-02",
+   "episode": "049-ghost-lady",
+   "scene": "haunt",
+   "variant": "radio: dashboard radio FM 98.6, a CALL OUT prompt, then UNKNOWN SIGNAL with a red jittering waveform and *CRYING*",
+   "new": true
+  },
+  {
+   "date": "2026-12-02",
+   "episode": "049-ghost-lady",
+   "scene": "haunt",
+   "variant": "scare: dim cabin, a stylised pale face slams in with a flash and shake, the car outline glows and is stamped HAUNTED, NO REWARD · JUST THE SCARE chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-02",
    "episode": "048-stash-bag-glitch",
    "scene": "stash",
    "variant": "fill: an open duffel on the ground, jewelry, a wrapped pack and MARKED bills drop in, the BAG VALUE tag counts up",

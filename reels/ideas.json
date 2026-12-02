@@ -4999,5 +4999,113 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "wake_up": "12:41 UTC",
+  "ideas": [
+   {
+    "format": "EASTER EGG",
+    "idea": "Ghost lady on Lummox County back roads: alone, late at night, a woman crawls toward the car on all fours and vanishes; call out and crying plays on the radio; she haunts the car; no reward",
+    "demand": 9,
+    "payoff": 8,
+    "retention": 9,
+    "fresh": 9,
+    "visual": 10,
+    "confidence": 7,
+    "score": 8.6,
+    "chosen": "049-ghost-lady",
+    "why_not": null,
+    "sources": [
+     "https://vgtimes.com/gaming-news/176440-gta-6s-haunted-car-easter-egg-brings-la-llorona-to-the-road.html",
+     "https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f"
+    ],
+    "note": "Both read directly. Not said: the 1–4 AM window and the road north of Killtelligence Provisions (GTA BOOM only), burning/selling the car, the name (fan label). Voice: Kokoro."
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Steal a passenger jet at VCIA from a boarding bridge (re-checked)",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 6,
+    "visual": 10,
+    "confidence": 8,
+    "score": 8.0,
+    "chosen": null,
+    "why_not": "8.0 passes; kept",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-catch-me-if-you-can-trophy-walkthrough",
+     "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "idea": "Mushroom Trip: permanent Stamina boost (re-checked)",
+    "demand": 7,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 7,
+    "visual": 9,
+    "confidence": 9,
+    "score": 7.9,
+    "chosen": null,
+    "why_not": "7.9 passes; kept",
+    "sources": [
+     "https://www.videogameschronicle.com/guide/gta-6-mushroom-trip-secret-mission/",
+     "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "idea": "Dodo, Rise!: hatch a dodo (re-checked)",
+    "demand": 7,
+    "payoff": 8,
+    "retention": 9,
+    "fresh": 6,
+    "visual": 9,
+    "confidence": 8,
+    "score": 7.9,
+    "chosen": null,
+    "why_not": "7.9 passes; kept",
+    "sources": [
+     "https://www.gtabase.com/gta-6/strangers/dodo-rise",
+     "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/"
+    ]
+   },
+   {
+    "format": "MONEY FILE",
+    "idea": "125 cocaine flamingos (re-checked)",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 8,
+    "confidence": 9,
+    "score": 7.3,
+    "chosen": null,
+    "why_not": "7.3 passes; kept",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations",
+     "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    ]
+   },
+   {
+    "format": "GTA 6 NEWS",
+    "idea": "A player beat the story with zero kills (Dec 2)",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 9,
+    "visual": 6,
+    "confidence": 6,
+    "score": 7.2,
+    "chosen": null,
+    "why_not": "7.2 passes but confidence 6 (< 7): not verified",
+    "sources": [
+     "https://vgtimes.com/gaming-news/176458-gta-6-player-completes-a-full-story-run-without-killing-anyone.html"
+    ]
+   }
+  ]
  }
 ]
