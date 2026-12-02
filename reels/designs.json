@@ -3,6 +3,35 @@
  "entries": [
   {
    "date": "2026-12-02",
+   "episode": "051-steal-airliner",
+   "scene": "location",
+   "variant": "radar",
+   "new": false
+  },
+  {
+   "date": "2026-12-02",
+   "episode": "051-steal-airliner",
+   "scene": "airport",
+   "variant": "gate: DEPARTURES terminal, a jet docked to the boarding bridge ticked, two airfield jets crossed out, DOCKED TO THE BRIDGE / NOT THE AIRFIELD ONES chips",
+   "new": true,
+   "note": "new scene type 'airport' (modes gate / cockpit / trophy)"
+  },
+  {
+   "date": "2026-12-02",
+   "episode": "051-steal-airliner",
+   "scene": "airport",
+   "variant": "cockpit: windscreen view with runway dashes rushing, a throttle lever, the nose lifts and the horizon drops; UPSTAIRS / TAXI / TAKE OFF chips",
+   "new": true
+  },
+  {
+   "date": "2026-12-02",
+   "episode": "051-steal-airliner",
+   "scene": "airport",
+   "variant": "trophy: a jet climbing through a sunset sky with clouds, a TROPHY UNLOCKED toast with the trophy name",
+   "new": true
+  },
+  {
+   "date": "2026-12-02",
    "episode": "050-mushroom-trip",
    "scene": "location",
    "variant": "neon",

@@ -958,7 +958,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1193,6 +1193,31 @@ export type TripScene = Base & {
   tattooText?: string;
   noteAt?: number;
   noteText?: string;
+  ar?: string;
+};
+
+// An airliner heist (times in seconds into the scene). gate: the docked jet ticked (`okAt`), airfield jets
+// crossed out (`noAt`). cockpit: upstairs (`upAt`), taxi (`taxiAt`), take-off (`takeoffAt`), climb (`climbAt`).
+// trophy: a climbing jet and a trophy toast (`toastAt`, name at `nameAt`).
+export type AirportScene = Base & {
+  type: 'airport';
+  step: string;
+  label: string;
+  mode: 'gate' | 'cockpit' | 'trophy';
+  okAt?: number;
+  okText?: string;
+  noAt?: number;
+  noText?: string;
+  upAt?: number;
+  upText?: string;
+  taxiAt?: number;
+  taxiText?: string;
+  takeoffAt?: number;
+  takeoffText?: string;
+  climbAt?: number;
+  toastAt?: number;
+  nameAt?: number;
+  trophyText?: string;
   ar?: string;
 };
 

@@ -5217,5 +5217,113 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "wake_up": "22:41 UTC",
+  "ideas": [
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Steal a passenger jet at VCIA: walk in through the terminal; only a jet docked to a boarding bridge works; upstairs to the cockpit, taxi, take off, fly away: 'Catch Me If You Can' trophy",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 6,
+    "visual": 10,
+    "confidence": 8,
+    "score": 8.0,
+    "chosen": "051-steal-airliner",
+    "why_not": null,
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-catch-me-if-you-can-trophy-walkthrough",
+     "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+    ],
+    "note": "Both read directly. Different from m106 (military fighter jet at Mile Zero). Not said: the gate number (E2 vs E3/E4), dropping the sidearm before security (Push Square only), the 1 km distance (PowerPyx only), a wanted level. Voice: Kokoro."
+   },
+   {
+    "format": "SECRET FILE",
+    "idea": "Dodo, Rise!: hatch a dodo (re-checked)",
+    "demand": 7,
+    "payoff": 8,
+    "retention": 9,
+    "fresh": 6,
+    "visual": 9,
+    "confidence": 8,
+    "score": 7.9,
+    "chosen": null,
+    "why_not": "7.9 passes; kept for a later wake-up",
+    "sources": [
+     "https://www.gtabase.com/gta-6/strangers/dodo-rise",
+     "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/"
+    ]
+   },
+   {
+    "format": "MONEY FILE",
+    "idea": "125 cocaine flamingos (re-checked)",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 8,
+    "confidence": 9,
+    "score": 7.3,
+    "chosen": null,
+    "why_not": "7.3 passes; kept",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations",
+     "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Breaking Bad roof pizza and fumigation house (re-checked)",
+    "demand": 8,
+    "payoff": 6,
+    "retention": 7,
+    "fresh": 5,
+    "visual": 7,
+    "confidence": 8,
+    "score": 7.0,
+    "chosen": null,
+    "why_not": "7.0 borderline; kept",
+    "sources": [
+     "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/",
+     "https://vgtimes.com/gaming-news/175605-players-spot-possible-reference-to-breaking-bads-iconic-pizza-scene-in-gta-6.html"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "idea": "Tenebrae Lux second ending (re-checked)",
+    "demand": 6,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 5,
+    "visual": 7,
+    "confidence": 9,
+    "score": 7.0,
+    "chosen": null,
+    "why_not": "7.0 borderline; long steps",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-tenebrae-lux-walkthrough-and-puzzle-solutions",
+     "https://gamerant.com/gta-6-tenebrae-lux-note-locations-secret-ending/"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Iguana-shooting bet: permanent Focus (re-checked)",
+    "demand": 6,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 7,
+    "confidence": 7,
+    "score": 6.7,
+    "chosen": null,
+    "why_not": "6.7 < 7.0",
+    "sources": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/"
+    ]
+   }
+  ]
  }
 ]
