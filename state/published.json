@@ -2576,7 +2576,7 @@
   "reel_054": {
    "video_id": "6b11c4a6430632ecb813fc72",
    "via": "buffer",
-   "link": "",
+   "link": "https://www.youtube.com/shorts/Y-w7OVv5BKQ",
    "title": "This GTA 6 tunnel is a trap 🧱 | هذا النفق في GTA 6 فخ 🧱 #shorts",
    "channel": "gta6fied",
    "source": "reel",
@@ -2592,7 +2592,10 @@
    "hook": "reel",
    "instagram": "6b11c4a9a00cc1d0fe0d14c9",
    "instagram_at": "2026-12-03T19:36:19+00:00",
-   "instagram_title": "This GTA 6 tunnel is a trap 🧱"
+   "instagram_title": "This GTA 6 tunnel is a trap 🧱",
+   "status": "sent",
+   "instagram_status": "sent",
+   "instagram_link": "https://www.instagram.com/reel/Dgf5RYNTb1o/"
   }
  },
  "skipped": {
