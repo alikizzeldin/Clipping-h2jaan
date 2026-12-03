@@ -3,6 +3,41 @@
  "entries": [
   {
    "date": "2026-12-03",
+   "episode": "053-dodo-rise",
+   "scene": "location",
+   "variant": "gps",
+   "new": false
+  },
+  {
+   "date": "2026-12-03",
+   "episode": "053-dodo-rise",
+   "scene": "dodo",
+   "variant": "hatch: an egg on a striped towel nest under a red heat lamp wobbles harder, a crack draws across, the top shell flies off and a baby dodo pops out with hearts; ESCAPE BY BOAT and IT HATCHES! chips",
+   "new": true
+  },
+  {
+   "date": "2026-12-03",
+   "episode": "053-dodo-rise",
+   "scene": "dodo",
+   "variant": "snack: a fruit stand with a striped awning, the dodo turns its beak from a banana, watermelon and orange (each X-ed), a green SPRUNK can slides in and it drinks with hearts; NO FRUIT / ONLY SPRUNK chips",
+   "new": true
+  },
+  {
+   "date": "2026-12-03",
+   "episode": "053-dodo-rise",
+   "scene": "dodo",
+   "variant": "trouble: two warning cards slam in with a shake, a thief on a dirt bike with a red bag (WARNING 1/2) and a syringe (WARNING 2/2)",
+   "new": true
+  },
+  {
+   "date": "2026-12-03",
+   "episode": "053-dodo-rise",
+   "scene": "dodo",
+   "variant": "tower: a wooden watchtower against a dusk sky, a silhouette lifts the dodo and throws it, it flaps and drops out of frame, a feather drifts down, DODOS CAN'T FLY and an EXTINCT. AGAIN. stamp",
+   "new": true
+  },
+  {
+   "date": "2026-12-03",
    "episode": "052-killer-karen",
    "scene": "location",
    "variant": "paper",

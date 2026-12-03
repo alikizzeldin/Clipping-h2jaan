@@ -62,6 +62,7 @@ import {Haunt} from './scenes/Haunt';
 import {Trip} from './scenes/Trip';
 import {Airport} from './scenes/Airport';
 import {Hoa} from './scenes/Hoa';
+import {Dodo} from './scenes/Dodo';
 import {Reel as ReelProps, Scene} from './types';
 import {FPS} from './theme';
 import {applyLook, look} from './looks/state';
@@ -147,6 +148,7 @@ const render = (s: Scene, words: ReelProps['words']) => {
     case 'trip': return <Trip s={s} />;
     case 'airport': return <Airport s={s} />;
     case 'hoa': return <Hoa s={s} />;
+    case 'dodo': return <Dodo s={s} />;
   }
 };
 

@@ -5468,5 +5468,129 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "wake_up": "12:41 UTC",
+  "ideas": [
+   {
+    "format": "secret",
+    "idea": "Dodo, Rise!: steal the egg from a glass building at Emerald Springs, escape by boat, Jeff hatches a dodo in his RV; it refuses fruit and only drinks Sprunk; a thief steals it and the vet attacks; Yvonne tries to make it fly from the watchtower and it falls",
+    "demand": 7,
+    "payoff": 9,
+    "retention": 9,
+    "fresh": 6,
+    "visual": 8,
+    "confidence": 8,
+    "score": 7.95,
+    "chosen": true,
+    "why_not": "",
+    "sources": [
+     "https://www.gtabase.com/gta-6/strangers/dodo-rise",
+     "https://gamerpillar.com/gta-6-dodo-rise-walkthrough-side-mission/"
+    ],
+    "note": "Both guides read in full: egg in a glass building, boat escape, Jeff, fruit refused / Sprunk only, thief, vet attack, watchtower fall. Left out who you play as (StrategyGuides says Jason, GTABase both) and the $5,000."
+   },
+   {
+    "format": "secret",
+    "idea": "Looney Tunes painted fake tunnel in the Decor District that cars crash into",
+    "demand": 8,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 5,
+    "visual": 10,
+    "confidence": 9,
+    "score": 7.85,
+    "chosen": false,
+    "why_not": "Fresh only 5; Dodo has the stronger payoff",
+    "sources": [
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/looney-tunes-easter-egg/",
+     "https://www.analyticsinsight.net/news/gta-6s-funniest-easter-egg-can-be-its-most-unexpected-road-hazard"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Christmas House in Key Lento: decorated all year, WAiNK scan Curiosity, a reindeer-nosed boat",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 9,
+    "visual": 9,
+    "confidence": 8,
+    "score": 7.55,
+    "chosen": false,
+    "why_not": "Save for closer to Christmas",
+    "sources": [
+     "https://www.gfinityesports.com/article/gta-6-christmas-house-location-all-collectibles",
+     "https://pro-gamer.gg/gta-6-christmas-house-location-key-lento-leonida-keys-guide/"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Undead Nightmare painting (Ayauhtéotl with the jade mask) in a Rialto Islands garage",
+    "demand": 7,
+    "payoff": 5,
+    "retention": 6,
+    "fresh": 6,
+    "visual": 7,
+    "confidence": 6,
+    "score": 6.15,
+    "chosen": false,
+    "why_not": "Low payoff; one main source",
+    "sources": [
+     "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Kraken sculpture on a sunken ship southeast of Gloriana Key",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 5,
+    "visual": 9,
+    "confidence": 8,
+    "score": 7.15,
+    "chosen": false,
+    "why_not": "Lower demand",
+    "sources": [
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/kraken-easter-egg/",
+     "https://www.powerpyx.com/?p=380060"
+    ]
+   },
+   {
+    "format": "news",
+    "idea": "Late-November patch: pop-in, wanted-level and NPC fixes; still no 60 fps or first person",
+    "demand": 7,
+    "payoff": 5,
+    "retention": 5,
+    "fresh": 4,
+    "visual": 4,
+    "confidence": 6,
+    "score": 5.45,
+    "chosen": false,
+    "why_not": "Old news (Nov 30) and covered by 041-patch-1003",
+    "sources": [
+     "https://www.noobfeed.com/news/gta-6-update-visual-downgrade-claims-bugs"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Tenebrae Lux secret second ending on the in-game JoySystem",
+    "demand": 6,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 7,
+    "confidence": 8,
+    "score": 6.8,
+    "chosen": false,
+    "why_not": "Below 7.0",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-tenebrae-lux-walkthrough-and-puzzle-solutions",
+     "https://gamerant.com/gta-6-tenebrae-lux-note-locations-secret-ending/"
+    ]
+   }
+  ]
  }
 ]

@@ -1,0 +1,426 @@
+{
+ "episode": 53,
+ "kind": "feature",
+ "topic": "Dodo, Rise!: steal an egg from a glass building at Emerald Springs, escape by boat, Jeff hatches a baby dodo in his RV; it refuses all fruit and only drinks Sprunk; a thief steals it and the vet attacks; at the watchtower Yvonne tries to make it fly and it falls (dodos can't fly)",
+ "title": {
+  "en": "You can hatch a real dodo in GTA 6 🦤",
+  "ar": "تقدر تفقس دودو حقيقي في GTA 6 🦤"
+ },
+ "summary": "You hatch a real dodo in GTA 6. Don't get attached. Steal the egg from a glass building at Emerald Springs, escape by boat, and Jeff hatches it in his RV. It refuses all the fruit and only drinks Sprunk. Then a thief steals it, and the vet attacks you. At the watchtower, Yvonne tries to make it fly. Dodos can't fly.",
+ "summary_ar": "تفقس طائر دودو حقيقي في GTA 6، بس لا تتعلق فيه. اسرق البيضة من مبنى زجاجي في إيمرالد سبرينغز، اهرب بالقارب، وجيف يفقسها في الكرفان حقه. ترفض كل الفواكه وما تشرب إلا سبرانك. بعدها حرامي يسرقها، والبيطري يهاجمك. وفوق برج المراقبة، يفون تحاول تخليها تطير. والدودو ما يطير.",
+ "keywords": [
+  "GTA6",
+  "GTA6Secrets",
+  "GTA6SideMissions",
+  "DodoRise",
+  "GTA6Dodo",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 7,
+  "payoff": 9,
+  "retention": 9,
+  "fresh": 6,
+  "visual": 8,
+  "confidence": 8,
+  "score": 7.95
+ },
+ "sources": [
+  "https://www.gtabase.com/gta-6/strangers/dodo-rise",
+  "https://gamerpillar.com/gta-6-dodo-rise-walkthrough-side-mission/"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7b/clip_01M7VRW5RA71X4HP9C6P4KQ7KT/playlist.m3u8",
+     "channel": "paymoneywubby",
+     "start": 0.0,
+     "dur": 4.3,
+     "x": 700
+    }
+   ]
+  },
+  "park": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 98.5,
+     "dur": 3.5,
+     "x": 1000
+    }
+   ]
+  },
+  "hatch": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/09/clip_01M7Q6529T4FAM3XK3FBXA5MJY/playlist.m3u8",
+     "channel": "eray",
+     "start": 56.0,
+     "dur": 3.4,
+     "x": 420
+    }
+   ]
+  },
+  "snack": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 12.6,
+     "dur": 3.8,
+     "x": 500
+    }
+   ]
+  },
+  "trouble": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/93/clip_01M7RP0WZYS0W8VVWWZ4CR5M7B/playlist.m3u8",
+     "channel": "adinross",
+     "start": 13.5,
+     "dur": 3.0,
+     "x": 600
+    }
+   ]
+  },
+  "tower": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7b/clip_01M7VRW5RA71X4HP9C6P4KQ7KT/playlist.m3u8",
+     "channel": "paymoneywubby",
+     "start": 4.5,
+     "dur": 4.8,
+     "x": 700
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 13.0,
+     "dur": 4.3,
+     "x": 900
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "mystery",
+  "bpm": 92,
+  "seed": 517,
+  "drop": 4.2,
+  "break": 10.94,
+  "back": 17.6,
+  "outro": 22.34
+ },
+ "reel": {
+  "series": "DON'T MISS",
+  "episode": 53,
+  "duration": 26.6,
+  "musicVolume": 0.42,
+  "style": "leonida-blueprint",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 4.2,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "warm",
+     "dim": 0.4,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "SIDE MISSION",
+    "kicker": "YOU HATCH A REAL",
+    "title": [
+     "DODO"
+    ],
+    "color": "gold",
+    "tag": "DON'T GET ATTACHED",
+    "tagAt": 2.76,
+    "ar": "تفقس طائر دودو حقيقي"
+   },
+   {
+    "type": "location",
+    "from": 4.2,
+    "to": 7.64,
+    "style": "gps",
+    "broll": {
+     "src": "park",
+     "grade": "warm",
+     "dim": 0.3,
+     "zoom": [
+      1.02,
+      1.1
+     ]
+    },
+    "step": "01",
+    "label": "STEAL THE EGG",
+    "place": "EMERALD SPRINGS",
+    "target": "GLASS BUILDING",
+    "direction": "THE EGG",
+    "region": "EMERALD SPRINGS",
+    "ar": "إيمرالد سبرينغز… اسرق البيضة"
+   },
+   {
+    "type": "dodo",
+    "from": 7.64,
+    "to": 10.94,
+    "broll": {
+     "src": "hatch",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "02",
+    "label": "JEFF'S RV",
+    "mode": "hatch",
+    "chipText": "ESCAPE BY BOAT",
+    "chipAt": 0.2,
+    "crackAt": 1.5,
+    "popAt": 2.1,
+    "chip2Text": "IT HATCHES!",
+    "ar": "اهرب بالقارب… وجيف يفقسها"
+   },
+   {
+    "type": "dodo",
+    "from": 10.94,
+    "to": 14.68,
+    "broll": {
+     "src": "snack",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "03",
+    "label": "FEED IT",
+    "mode": "snack",
+    "fruitAt": [
+     0.5,
+     0.9,
+     1.25
+    ],
+    "canAt": 2.45,
+    "chipText": "NO FRUIT",
+    "chip2Text": "ONLY SPRUNK",
+    "ar": "ترفض كل الفواكه… تشرب سبرانك بس"
+   },
+   {
+    "type": "dodo",
+    "from": 14.68,
+    "to": 17.6,
+    "broll": {
+     "src": "trouble",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "04",
+    "label": "TROUBLE",
+    "mode": "trouble",
+    "cards": [
+     "A THIEF STEALS IT",
+     "THE VET ATTACKS"
+    ],
+    "cardsAt": [
+     0.3,
+     1.74
+    ],
+    "ar": "حرامي يسرقها… والبيطري يهاجمك"
+   },
+   {
+    "type": "dodo",
+    "from": 17.6,
+    "to": 22.34,
+    "broll": {
+     "src": "tower",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "05",
+    "label": "THE WATCHTOWER",
+    "mode": "tower",
+    "chipText": "YVONNE",
+    "chipAt": 1.3,
+    "liftAt": 1.6,
+    "throwAt": 2.38,
+    "textAt": 3.38,
+    "stampAt": 4.0,
+    "ar": "يفون تحاول تخليها تطير"
+   },
+   {
+    "type": "cta",
+    "from": 22.34,
+    "to": 26.6,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "warm",
+     "dim": 0.25
+    },
+    "line1": "A new GTA 6 secret",
+    "line2": "every day",
+    "button": "FOLLOW @GTA6FIED",
+    "ar": "تابعنا… كل يوم سر جديد في GTA 6",
+    "next": "NEXT GAME · TOMORROW"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.5
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 0.92,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 1.12,
+    "volume": 0.55
+   },
+   {
+    "src": "ping.wav",
+    "at": 2.76,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 4.14,
+    "volume": 0.45
+   },
+   {
+    "src": "ping.wav",
+    "at": 4.5,
+    "volume": 0.3
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 7.58,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 8.4,
+    "volume": 0.3
+   },
+   {
+    "src": "tick.wav",
+    "at": 8.8,
+    "volume": 0.3
+   },
+   {
+    "src": "impact.wav",
+    "at": 9.14,
+    "volume": 0.4
+   },
+   {
+    "src": "ping.wav",
+    "at": 9.74,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 10.88,
+    "volume": 0.45
+   },
+   {
+    "src": "error.wav",
+    "at": 11.44,
+    "volume": 0.3
+   },
+   {
+    "src": "error.wav",
+    "at": 11.84,
+    "volume": 0.3
+   },
+   {
+    "src": "error.wav",
+    "at": 12.19,
+    "volume": 0.3
+   },
+   {
+    "src": "ping.wav",
+    "at": 13.39,
+    "volume": 0.4
+   },
+   {
+    "src": "coins.wav",
+    "at": 13.8,
+    "volume": 0.3
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 14.62,
+    "volume": 0.45
+   },
+   {
+    "src": "impact.wav",
+    "at": 14.98,
+    "volume": 0.6
+   },
+   {
+    "src": "glitch.wav",
+    "at": 15.0,
+    "volume": 0.4
+   },
+   {
+    "src": "impact.wav",
+    "at": 16.42,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 17.54,
+    "volume": 0.45
+   },
+   {
+    "src": "riser.wav",
+    "at": 18.4,
+    "volume": 0.3
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 19.98,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 20.98,
+    "volume": 0.7
+   },
+   {
+    "src": "impact.wav",
+    "at": 21.6,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 22.28,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 22.36,
+    "volume": 0.5
+   }
+  ]
+ }
+}
