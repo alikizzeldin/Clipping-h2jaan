@@ -1,6 +1,6 @@
 {
  "version": 1,
- "metrics_checked_at": "2026-12-02T23:09:15+00:00",
+ "metrics_checked_at": "2026-12-03T19:10:47+00:00",
  "published": {
   "auto_138529992_1794999955": {
    "video_id": "6afd8ac727a97c2bc6371f9c",
@@ -2544,7 +2544,10 @@
    "instagram_title": "GTA 6's secret serial killer is a Karen 🔪",
    "status": "sent",
    "instagram_status": "sent",
-   "instagram_link": "https://www.instagram.com/reel/DgexThiJFD6/"
+   "instagram_link": "https://www.instagram.com/reel/DgexThiJFD6/",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
   },
   "reel_053": {
    "video_id": "",
