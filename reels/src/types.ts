@@ -958,7 +958,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1218,6 +1218,35 @@ export type AirportScene = Base & {
   toastAt?: number;
   nameAt?: number;
   trophyText?: string;
+  ar?: string;
+};
+
+// A homeowners' association case (times in seconds into the scene). notice: an HOA violation notice,
+// evidence tents drop in (`tentsAt`) and each rule is painted in red (`rulesAt`). container: the
+// cut-off tool (`toolAt`) cuts a container's padlock (`cutAt`) and the doors open on `boxText`.
+// door: four houses get an X (`ticksAt`), the northwest house's side door opens (`openAt`). attack:
+// the rule book (`noteAt`), pepper spray (`sprayAt`), a knife (`knifeAt`), a stamp (`stampAt`).
+export type HoaScene = Base & {
+  type: 'hoa';
+  step: string;
+  label: string;
+  mode: 'notice' | 'container' | 'door' | 'attack';
+  title?: string;
+  rows?: string[];
+  tentsAt?: number;
+  rulesAt?: number[];
+  chipText?: string;
+  chipAt?: number;
+  boxText?: string;
+  toolAt?: number;
+  cutAt?: number;
+  ticksAt?: number;
+  openAt?: number;
+  noteAt?: number;
+  sprayAt?: number;
+  knifeAt?: number;
+  stampAt?: number;
+  stampText?: string;
   ar?: string;
 };
 

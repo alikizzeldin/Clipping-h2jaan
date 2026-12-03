@@ -61,6 +61,7 @@ import {Stash} from './scenes/Stash';
 import {Haunt} from './scenes/Haunt';
 import {Trip} from './scenes/Trip';
 import {Airport} from './scenes/Airport';
+import {Hoa} from './scenes/Hoa';
 import {Reel as ReelProps, Scene} from './types';
 import {FPS} from './theme';
 import {applyLook, look} from './looks/state';
@@ -145,6 +146,7 @@ const render = (s: Scene, words: ReelProps['words']) => {
     case 'haunt': return <Haunt s={s} />;
     case 'trip': return <Trip s={s} />;
     case 'airport': return <Airport s={s} />;
+    case 'hoa': return <Hoa s={s} />;
   }
 };
 

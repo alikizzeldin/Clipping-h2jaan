@@ -2,6 +2,41 @@
  "about": "One entry per scene that uses a variant or a new design. Studios read it to avoid repeating a variant used by either of the last two episodes with that scene (PLAYBOOK step 6¾).",
  "entries": [
   {
+   "date": "2026-12-03",
+   "episode": "052-killer-karen",
+   "scene": "location",
+   "variant": "paper",
+   "new": false
+  },
+  {
+   "date": "2026-12-03",
+   "episode": "052-killer-karen",
+   "scene": "hoa",
+   "variant": "notice: a LAKE BONNER HOA violation notice, yellow evidence tents 1-4 drop in, each rule painted in dripping red marker (WHITE WASH, GARDEN WASTE, CENSORED, NOISE POLLUTION)",
+   "new": true
+  },
+  {
+   "date": "2026-12-03",
+   "episode": "052-killer-karen",
+   "scene": "hoa",
+   "variant": "container: a padlocked rust-orange shipping container, an angle grinder spins in with sparks, the lock drops and the doors swing open on NOISE POLLUTION painted inside, CUT-OFF TOOL chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-03",
+   "episode": "052-killer-karen",
+   "scene": "hoa",
+   "variant": "door: top-down street map, four houses get a red X with an n/4 FOUND counter, the northwest house glows and its side door swings open, SIDE DOOR · OPEN chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-03",
+   "episode": "052-killer-karen",
+   "scene": "hoa",
+   "variant": "attack: the HOA rule book on a table, a bob-haired silhouette in the doorway, pepper spray bursts at the camera with an orange haze and shake, a knife slides in with a glint, FINAL NOTICE stamp",
+   "new": true
+  },
+  {
    "date": "2026-12-02",
    "episode": "051-steal-airliner",
    "scene": "location",

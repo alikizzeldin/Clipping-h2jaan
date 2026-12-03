@@ -5325,5 +5325,148 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "wake_up": "08:41 UTC",
+  "ideas": [
+   {
+    "format": "secret",
+    "idea": "Killer Karen: a hidden serial-killer side mission in Lake Bonner; four bodies after midnight, each marked with the HOA rule they broke; the last in a container (Cut-Off Tool); the northwest house's side door opens; Karen pepper-sprays you and pulls a knife",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 9,
+    "fresh": 8,
+    "visual": 8,
+    "confidence": 8,
+    "score": 8.2,
+    "chosen": true,
+    "why_not": "",
+    "sources": [
+     "https://www.videogameschronicle.com/guide/gta-6-killer-karen-mission-guide/",
+     "https://gamerant.com/gta-6-serial-killer-karen-location/"
+    ],
+    "note": "Both guides read in full: Lake Bonner, after midnight, 4 victims (White Wash, Garden Waste, Noise Pollution + the pool one), Cut-Off Tool for the container, northwest house side door, pepper spray then a knife. Left out the pool rule name, rewards and the motorbike (sources differ)."
+   },
+   {
+    "format": "secret",
+    "idea": "Dodo, Rise!: hatch a dodo from the zoo egg; it only eats Sprunk; Yvonne tries to make it fly and it falls",
+    "demand": 7,
+    "payoff": 9,
+    "retention": 9,
+    "fresh": 6,
+    "visual": 8,
+    "confidence": 8,
+    "score": 7.95,
+    "chosen": false,
+    "why_not": "Backup; Killer Karen scores higher and is fresher today",
+    "sources": [
+     "https://www.gtabase.com/gta-6/strangers/dodo-rise",
+     "https://gamerpillar.com/gta-6-dodo-rise-walkthrough-side-mission/"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Looney Tunes painted fake tunnel in the Decor District that cars crash into",
+    "demand": 8,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 5,
+    "visual": 10,
+    "confidence": 9,
+    "score": 7.85,
+    "chosen": false,
+    "why_not": "Rated before (re-checked); fresh only 5",
+    "sources": [
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/looney-tunes-easter-egg/",
+     "https://www.analyticsinsight.net/news/gta-6s-funniest-easter-egg-can-be-its-most-unexpected-road-hazard"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Break into Freddie Gibbs' doomsday compound (mines, drones, storm choice)",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 6,
+    "visual": 8,
+    "confidence": 7,
+    "score": 7.65,
+    "chosen": false,
+    "why_not": "Overlaps 025-hurricanes; cash amount differs between sources",
+    "sources": [
+     "https://www.videogameschronicle.com/guide/gta-6-find-break-in-freddie-doomsday-compound-grand-theft-auto/",
+     "https://beebom.com/gta-6-freddie-gibbs-cameo-choice/"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Christmas House in Key Lento: decorated all year, WAiNK scan Curiosity, a reindeer-nosed boat",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 9,
+    "visual": 9,
+    "confidence": 8,
+    "score": 7.55,
+    "chosen": false,
+    "why_not": "Good for later in December; lower payoff",
+    "sources": [
+     "https://www.gfinityesports.com/article/gta-6-christmas-house-location-all-collectibles",
+     "https://pro-gamer.gg/gta-6-christmas-house-location-key-lento-leonida-keys-guide/"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Kraken sculpture on a sunken ship southeast of Gloriana Key",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 5,
+    "visual": 9,
+    "confidence": 8,
+    "score": 7.15,
+    "chosen": false,
+    "why_not": "Rated before; lower demand",
+    "sources": [
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/kraken-easter-egg/",
+     "https://www.powerpyx.com/?p=380060"
+    ]
+   },
+   {
+    "format": "news",
+    "idea": "Take-Two DMCA wipes about 7,800 GTA 6 PC-port repos off GitHub",
+    "demand": 8,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 9,
+    "visual": 4,
+    "confidence": 8,
+    "score": 6.9,
+    "chosen": false,
+    "why_not": "Below 7.0; weak visuals and exact count differs between sources",
+    "sources": [
+     "https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/",
+     "https://wccftech.com/rockstar-games-take-two-crack-down-unofficial-grand-theft-auto-vi-pc-ports/"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Robot doll warehouse in Vice City at night",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 6,
+    "visual": 8,
+    "confidence": 6,
+    "score": 7.05,
+    "chosen": false,
+    "why_not": "Confidence 6 (spot differs between sources) and content-rule risk",
+    "sources": [
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/robot-doll-warehouse/",
+     "https://kotaku.com/beware-the-warehouse-filled-with-creepy-sex-bots-in-gta-6-2000758848"
+    ]
+   }
+  ]
  }
 ]
