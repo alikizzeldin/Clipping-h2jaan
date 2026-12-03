@@ -1,0 +1,408 @@
+{
+ "episode": 54,
+ "kind": "feature",
+ "topic": "The fake tunnel: in Vice City's Vice Decor District, about 160 m southeast of the Fufu clothing store, a mural of a road running under a bridge is painted on a solid wall; driving into it wrecks the car and can hurt Jason or Lucia; no reward; a nod to the Looney Tunes Road Runner / Wile E. Coyote painted-tunnel gag",
+ "title": {
+  "en": "This GTA 6 tunnel is a trap 🧱",
+  "ar": "هذا النفق في GTA 6 فخ 🧱"
+ },
+ "summary": "This tunnel in GTA 6 is a trap. In Vice City's Decor District, drive 160 meters southeast of the Fufu clothing store and you'll see a road running under a bridge. It's just a painting. Floor it and you smash into a solid wall: the car's wrecked, and Jason or Lucia can get hurt. It's the old Road Runner gag from Looney Tunes.",
+ "summary_ar": "هذا النفق في GTA 6 فخ. في حي فايس ديكور بفايس سيتي، سوق 160 متر جنوب شرق محل فوفو للملابس وبتشوف طريق يمشي تحت جسر. بس هو رسمة. دوس بنزين وبتصدم بجدار صلب: السيارة تتكسر، وجيسون أو لوسيا ممكن يتعورون. هذي حركة الرود رنر القديمة من لوني تونز.",
+ "keywords": [
+  "GTA6",
+  "GTA6EasterEggs",
+  "GTA6Secrets",
+  "LooneyTunes",
+  "RoadRunner",
+  "ViceCity",
+  "GTAVI",
+  "Rockstar",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 8,
+  "payoff": 7,
+  "retention": 8,
+  "fresh": 5,
+  "visual": 10,
+  "confidence": 9,
+  "score": 7.85
+ },
+ "sources": [
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/looney-tunes-easter-egg/",
+  "https://www.analyticsinsight.net/news/gta-6s-funniest-easter-egg-can-be-its-most-unexpected-road-hazard"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 158.0,
+     "dur": 2.5,
+     "x": 500
+    }
+   ]
+  },
+  "city": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 9.0,
+     "dur": 3.0,
+     "x": 900
+    }
+   ]
+  },
+  "route": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 99.0,
+     "dur": 4.1,
+     "x": 1000
+    }
+   ]
+  },
+  "mural": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 6.0,
+     "dur": 4.4,
+     "x": 500
+    }
+   ]
+  },
+  "crash": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 90.5,
+     "dur": 6.0,
+     "x": 1050
+    }
+   ]
+  },
+  "gag": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/93/clip_01M7RP0WZYS0W8VVWWZ4CR5M7B/playlist.m3u8",
+     "channel": "adinross",
+     "start": 16.0,
+     "dur": 3.2,
+     "x": 600
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/09/clip_01M7Q6529T4FAM3XK3FBXA5MJY/playlist.m3u8",
+     "channel": "eray",
+     "start": 57.0,
+     "dur": 4.4,
+     "x": 420
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "money",
+  "bpm": 108,
+  "seed": 523,
+  "drop": 2.3,
+  "break": 9.08,
+  "back": 14.7,
+  "outro": 22.14
+ },
+ "reel": {
+  "series": "EASTER EGG",
+  "episode": 54,
+  "duration": 26.4,
+  "musicVolume": 0.42,
+  "style": "leonida-blueprint",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 2.3,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "warm",
+     "dim": 0.4,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "EASTER EGG",
+    "kicker": "THIS GTA 6 TUNNEL",
+    "title": [
+     "IS A",
+     "TRAP"
+    ],
+    "color": "red",
+    "ar": "هذا النفق في GTA 6 فخ"
+   },
+   {
+    "type": "location",
+    "from": 2.3,
+    "to": 5.1,
+    "style": "neon",
+    "broll": {
+     "src": "city",
+     "grade": "night",
+     "dim": 0.3,
+     "zoom": [
+      1.02,
+      1.1
+     ]
+    },
+    "step": "01",
+    "label": "VICE CITY",
+    "place": "VICE CITY",
+    "target": "DECOR DISTRICT",
+    "direction": "MURALS",
+    "region": "VICE DECOR DISTRICT",
+    "ar": "فايس سيتي… حي ديكور"
+   },
+   {
+    "type": "tunnel",
+    "from": 5.1,
+    "to": 9.08,
+    "broll": {
+     "src": "route",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "02",
+    "label": "160 M SOUTHEAST",
+    "mode": "route",
+    "fromText": "FUFU",
+    "meters": 160,
+    "countAt": 0.15,
+    "countTo": 1.1,
+    "seAt": 1.64,
+    "ar": "160 متر جنوب شرق محل فوفو"
+   },
+   {
+    "type": "tunnel",
+    "from": 9.08,
+    "to": 13.3,
+    "broll": {
+     "src": "mural",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "03",
+    "label": "THE BRIDGE",
+    "mode": "mural",
+    "revealAt": 2.9,
+    "chipText": "A ROAD UNDER A BRIDGE",
+    "chipAt": 0.5,
+    "chip2Text": "IT'S A PAINTING",
+    "ar": "طريق تحت جسر… بس رسمة"
+   },
+   {
+    "type": "tunnel",
+    "from": 13.3,
+    "to": 19.06,
+    "broll": {
+     "src": "crash",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "04",
+    "label": "FLOOR IT",
+    "mode": "crash",
+    "chipText": "FLOOR IT",
+    "chipAt": 0.1,
+    "crashAt": 1.4,
+    "wreckAt": 3.0,
+    "chip2Text": "CAR WRECKED",
+    "hurtAt": 3.8,
+    "hurtText": "JASON / LUCIA",
+    "ar": "دوس بنزين… وتصدم بجدار"
+   },
+   {
+    "type": "tunnel",
+    "from": 19.06,
+    "to": 22.14,
+    "broll": {
+     "src": "gag",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "05",
+    "label": "THE GAG",
+    "mode": "gag",
+    "chipText": "OLD CARTOON GAG",
+    "chipAt": 0.5,
+    "chip2Text": "NO REWARD",
+    "chip2At": 1.8,
+    "ar": "حركة الرود رنر من لوني تونز"
+   },
+   {
+    "type": "cta",
+    "from": 22.14,
+    "to": 26.4,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "warm",
+     "dim": 0.25
+    },
+    "line1": "A new GTA 6 secret",
+    "line2": "every day",
+    "button": "FOLLOW @GTA6FIED",
+    "ar": "تابعنا… كل يوم سر جديد في GTA 6",
+    "next": "NEXT GAME · TOMORROW"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.5
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 0.7,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 1.1,
+    "volume": 0.55
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 2.24,
+    "volume": 0.45
+   },
+   {
+    "src": "ping.wav",
+    "at": 2.6,
+    "volume": 0.3
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 5.04,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 5.25,
+    "volume": 0.3
+   },
+   {
+    "src": "tick.wav",
+    "at": 5.55,
+    "volume": 0.3
+   },
+   {
+    "src": "tick.wav",
+    "at": 5.85,
+    "volume": 0.3
+   },
+   {
+    "src": "ping.wav",
+    "at": 6.15,
+    "volume": 0.35
+   },
+   {
+    "src": "ping.wav",
+    "at": 6.74,
+    "volume": 0.3
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 9.02,
+    "volume": 0.45
+   },
+   {
+    "src": "ping.wav",
+    "at": 9.6,
+    "volume": 0.3
+   },
+   {
+    "src": "glitch.wav",
+    "at": 11.98,
+    "volume": 0.45
+   },
+   {
+    "src": "error.wav",
+    "at": 12.1,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 13.24,
+    "volume": 0.45
+   },
+   {
+    "src": "riser.wav",
+    "at": 13.4,
+    "volume": 0.4
+   },
+   {
+    "src": "impact.wav",
+    "at": 14.7,
+    "volume": 0.95
+   },
+   {
+    "src": "glitch.wav",
+    "at": 14.72,
+    "volume": 0.5
+   },
+   {
+    "src": "error.wav",
+    "at": 16.3,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 17.1,
+    "volume": 0.5
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 19.0,
+    "volume": 0.45
+   },
+   {
+    "src": "ping.wav",
+    "at": 19.56,
+    "volume": 0.3
+   },
+   {
+    "src": "tick.wav",
+    "at": 20.86,
+    "volume": 0.3
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 22.08,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 22.16,
+    "volume": 0.5
+   }
+  ]
+ }
+}

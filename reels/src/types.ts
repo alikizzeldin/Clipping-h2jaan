@@ -958,7 +958,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene | TunnelScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1274,6 +1274,32 @@ export type DodoScene = Base & {
   chipText?: string;
   chipAt?: number;
   chip2Text?: string;
+  ar?: string;
+};
+
+// A painted fake tunnel on a solid wall (times in seconds into the scene). route: a car drives from a
+// shop (`fromText`) southeast with a distance counter to `meters` (`countAt`→`countTo`), compass SE
+// (`seAt`). mural: a road under a bridge that turns out to be paint (`revealAt`). crash: a car floors it
+// into the wall (`crashAt`), WRECKED (`wreckAt`), a health bar drops (`hurtAt`). gag: cartoon stars.
+export type TunnelScene = Base & {
+  type: 'tunnel';
+  step: string;
+  label: string;
+  mode: 'route' | 'mural' | 'crash' | 'gag';
+  fromText?: string;
+  meters?: number;
+  countAt?: number;
+  countTo?: number;
+  seAt?: number;
+  revealAt?: number;
+  crashAt?: number;
+  wreckAt?: number;
+  hurtAt?: number;
+  hurtText?: string;
+  chipText?: string;
+  chipAt?: number;
+  chip2Text?: string;
+  chip2At?: number;
   ar?: string;
 };
 
