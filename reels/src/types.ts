@@ -958,7 +958,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene | TunnelScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene | TunnelScene | XmasScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1300,6 +1300,37 @@ export type TunnelScene = Base & {
   chipAt?: number;
   chip2Text?: string;
   chip2At?: number;
+  ar?: string;
+};
+
+// A Christmas house under the palms (times in seconds into the scene). house: string lights switch on
+// (`lightsAt`), a snowman (`snowAt`) and a Santa display (`santaAt`) pop up. scan: a phone scans the
+// house, a found card (`doneAt`). boat: a lit-up boat on a trailer, name plate (`nameAt`), the red nose
+// lights (`noseAt`), scan brackets (`scan2At`). poodle: a poodle in a Santa hat, STUDY / PET prompts.
+export type XmasScene = Base & {
+  type: 'xmas';
+  step: string;
+  label: string;
+  mode: 'house' | 'scan' | 'boat' | 'poodle';
+  lightsAt?: number;
+  snowAt?: number;
+  santaAt?: number;
+  doneAt?: number;
+  appText?: string;
+  cardTitle?: string;
+  cardName?: string;
+  cardCount?: string;
+  nameAt?: number;
+  nameText?: string;
+  noseAt?: number;
+  scan2At?: number;
+  studyAt?: number;
+  studyText?: string;
+  petAt?: number;
+  petText?: string;
+  chipText?: string;
+  chipAt?: number;
+  chip2Text?: string;
   ar?: string;
 };
 

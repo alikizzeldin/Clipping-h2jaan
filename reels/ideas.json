@@ -5699,5 +5699,113 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "wake_up": "22:41 UTC",
+  "ideas": [
+   {
+    "format": "secret",
+    "idea": "Christmas House in Key Lento: southwest of the Badger R&D Tower near the Key Lento Fleeca; lights, snowmen, Santa displays; WAiNK scan for one of 35 Curiosities; the Rudolph Tao boat with a red reindeer nose (Leonida Man set); a festive poodle to study and pet",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 9,
+    "visual": 9,
+    "confidence": 8,
+    "score": 7.55,
+    "chosen": true,
+    "why_not": "",
+    "sources": [
+     "https://www.gfinityesports.com/article/gta-6-christmas-house-location-all-collectibles",
+     "https://pro-gamer.gg/gta-6-christmas-house-location-key-lento-leonida-keys-guide/"
+    ],
+    "note": "Both read in full and agree on the location, decorations, WAiNK Curiosity (1 of 35), the Rudolph Tao's red nose and Leonida Man scan, and the poodle. Left out the scan text, stealing the boat and the dyed paws (one source each)."
+   },
+   {
+    "format": "secret",
+    "idea": "Kraken sculpture on a sunken ship southeast of Gloriana Key",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 5,
+    "visual": 9,
+    "confidence": 8,
+    "score": 7.15,
+    "chosen": false,
+    "why_not": "Lower demand",
+    "sources": [
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/kraken-easter-egg/",
+     "https://www.powerpyx.com/?p=380060"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Breaking Bad pizza on a roof in Ambrosia, plus a fumigation-tent house",
+    "demand": 8,
+    "payoff": 6,
+    "retention": 7,
+    "fresh": 5,
+    "visual": 7,
+    "confidence": 8,
+    "score": 7.0,
+    "chosen": false,
+    "why_not": "One outlet calls it a fan theory",
+    "sources": [
+     "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/",
+     "https://vgtimes.com/gaming-news/175605-players-spot-possible-reference-to-breaking-bads-iconic-pizza-scene-in-gta-6.html"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Tenebrae Lux secret second ending on the in-game JoySystem",
+    "demand": 6,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 7,
+    "confidence": 8,
+    "score": 6.8,
+    "chosen": false,
+    "why_not": "Below 7.0",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-tenebrae-lux-walkthrough-and-puzzle-solutions",
+     "https://gamerant.com/gta-6-tenebrae-lux-note-locations-secret-ending/"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "125 cocaine flamingos; 50 unlock an Inflatable Flamingo spawn cheat",
+    "demand": 6,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 4,
+    "visual": 7,
+    "confidence": 7,
+    "score": 6.05,
+    "chosen": false,
+    "why_not": "Low score",
+    "sources": [
+     "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+     "https://rankedboost.com/gta/cheat/spawn-inflatable-flamingo/"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Messi look-alike 'León Correo' gold card in a Capri villa",
+    "demand": 7,
+    "payoff": 5,
+    "retention": 6,
+    "fresh": 7,
+    "visual": 6,
+    "confidence": 5,
+    "score": 6.0,
+    "chosen": false,
+    "why_not": "Confidence 5; sources may not be independent",
+    "sources": [
+     "https://khelnow.com/gaming/gta-6-lionel-messi-leon-corre-card-202612"
+    ]
+   }
+  ]
  }
 ]

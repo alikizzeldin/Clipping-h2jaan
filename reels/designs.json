@@ -3,6 +3,41 @@
  "entries": [
   {
    "date": "2026-12-03",
+   "episode": "055-christmas-house",
+   "scene": "location",
+   "variant": "hud",
+   "new": false
+  },
+  {
+   "date": "2026-12-03",
+   "episode": "055-christmas-house",
+   "scene": "xmas",
+   "variant": "house: a white house at night between palm silhouettes, string lights switch on along the roofs and walls, a snowman and a Santa display pop up on the lawn; ALL OF IT chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-03",
+   "episode": "055-christmas-house",
+   "scene": "xmas",
+   "variant": "scan: a phone with the WAiNK header scans the lit house (yellow brackets, scan line), then a CURIOSITY FOUND · THE CHRISTMAS HOUSE · 1 / 35 card slides up",
+   "new": true
+  },
+  {
+   "date": "2026-12-03",
+   "episode": "055-christmas-house",
+   "scene": "xmas",
+   "variant": "boat: a green boat on a trailer wrapped in lights, RUDOLPH TAO name plate, the red nose on the bow glows, scan brackets; RED REINDEER NOSE and SCANNED · LEONIDA MAN chips",
+   "new": true
+  },
+  {
+   "date": "2026-12-03",
+   "episode": "055-christmas-house",
+   "scene": "xmas",
+   "variant": "poodle: a fence with lights, a fluffy white poodle in a Santa hat bobbing and wagging, STUDY and PET prompts, hearts on pet",
+   "new": true
+  },
+  {
+   "date": "2026-12-03",
    "episode": "054-fake-tunnel",
    "scene": "location",
    "variant": "neon",
