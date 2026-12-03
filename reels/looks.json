@@ -101,6 +101,18 @@
     "hud: postage (a perforated postage stamp with a palm-and-sun scene, the brand and the episode as its value, a round LEONIDA AIR MAIL postmark, wavy cancellation lines, the series line and 'Greetings from Leonida' with a progress bar)",
     "cuts: postcard (a cream postcard turns in edge-first, faces the camera at the cut with a stamp, address lines and 'Greetings!' in script, then turns away; alternating direction)"
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "id": "leonida-blueprint",
+   "name": "Leonida Blueprint",
+   "mood": "Every secret as an engineering drawing: cyanotype gameplay, drafting grid, dimension-line captions, a title block up top and a plotter pen on every cut.",
+   "new_code": [
+    "captions: dimension (white drafting letters on navy plates; the spoken word is boxed in white with yellow corner crop marks, and a yellow dimension line with end ticks draws itself under it with a measurement tag)",
+    "hud: titleblock (an engineering drawing's title block: a swaying north arrow, PROJECT GTA6FIED · LEONIDA, the series as the drawing name, DWG NO. A-<episode>, SCALE 1:1 · SHEET 1/1 and a measuring tape that fills as the reel plays)",
+    "cuts: plotter (a blueprint sheet wipes in behind a glowing pen carriage, a circle, a diagonal and a dimension line trace themselves, then the sheet wipes away; alternating direction)",
+    "finish: grid (a faint blueprint drafting grid over the whole reel with crop marks and registration circles in the four corners)"
+   ]
   }
  ],
  "ready": []

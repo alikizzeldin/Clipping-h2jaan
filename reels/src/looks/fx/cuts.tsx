@@ -275,7 +275,47 @@ const Postcard: React.FC<{f: number; n?: number}> = ({f, n = 0}) => {
   );
 };
 
-const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle, burn: Burn, postcard: Postcard};
+// A plotter draws the next sheet: a blueprint panel wipes in behind a glowing pen carriage,
+// construction lines (a circle, a diagonal, a dimension line) trace themselves, and the
+// sheet wipes away the other side. Alternates direction on each cut.
+const Plotter: React.FC<{f: number; n?: number}> = ({f, n = 0}) => {
+  if (f < -LEAD || f > 9) return null;
+  const right = n % 2 === 0;
+  const inP = interpolate(f, [-LEAD, 0], [0, 1], {...clamp, easing: (t) => 1 - Math.pow(1 - t, 2)});
+  const outP = interpolate(f, [1, 9], [0, 1], {...clamp, easing: (t) => t * t});
+  // The sheet covers [a, b] of the width (0..1), measured from the side it enters.
+  const a = outP;
+  const b = inP;
+  const head = f <= 0 ? b : a;
+  const L = right ? a : 1 - b;
+  const R = right ? 1 - b : a;
+  const clip = `inset(0 ${R * 100}% 0 ${L * 100}%)`;
+  const headX = (right ? head : 1 - head) * 1080;
+  const draw = interpolate(f, [-LEAD + 1, 2], [1, 0], clamp);
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{clipPath: clip, background: '#0A3D7A',
+        backgroundImage: 'linear-gradient(rgba(207,233,255,0.18) 2px, transparent 2px), linear-gradient(90deg, rgba(207,233,255,0.18) 2px, transparent 2px), linear-gradient(rgba(207,233,255,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(207,233,255,0.08) 1px, transparent 1px)',
+        backgroundSize: '180px 180px, 180px 180px, 36px 36px, 36px 36px'}}>
+        <svg width={1080} height={1920} style={{position: 'absolute', inset: 0}}>
+          <circle cx={540} cy={860} r={300} stroke="#F4FAFF" strokeWidth={5} fill="none" pathLength={1} strokeDasharray="1" strokeDashoffset={draw} />
+          <line x1={120} y1={1380} x2={960} y2={420} stroke="#8FD3FF" strokeWidth={4} pathLength={1} strokeDasharray="1" strokeDashoffset={draw} />
+          <line x1={240} y1={1300} x2={840} y2={1300} stroke="#FFD23F" strokeWidth={5} pathLength={1} strokeDasharray="1" strokeDashoffset={draw} />
+          <line x1={240} y1={1280} x2={240} y2={1320} stroke="#FFD23F" strokeWidth={5} />
+          <line x1={840} y1={1280} x2={840} y2={1320} stroke="#FFD23F" strokeWidth={5} />
+        </svg>
+      </AbsoluteFill>
+      {head > 0.001 && head < 0.999 ? (
+        <div style={{position: 'absolute', top: 0, bottom: 0, left: headX - 6, width: 12, background: '#F4FAFF',
+          boxShadow: '0 0 30px 10px rgba(143,211,255,0.9), 0 0 90px 30px rgba(143,211,255,0.45)'}}>
+          <div style={{position: 'absolute', left: -26, top: 860 - 40, width: 64, height: 80, borderRadius: 10, background: '#FFD23F', border: '4px solid #0A3D7A'}} />
+        </div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};
+
+const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle, burn: Burn, postcard: Postcard, plotter: Plotter};
 
 export const CutFx: React.FC<{kind: CutStyle; n?: number}> = ({kind, n}) => {
   const frame = useCurrentFrame();

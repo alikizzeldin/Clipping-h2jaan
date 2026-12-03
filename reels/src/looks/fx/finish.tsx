@@ -156,6 +156,21 @@ export const Bloom: React.FC = () => (
   <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 0%, rgba(255,255,255,0.12), transparent 60%)', mixBlendMode: 'screen'}} />
 );
 
+// A faint blueprint grid over everything, with crop marks in the four corners of the sheet.
+export const Grid: React.FC = () => (
+  <AbsoluteFill>
+    <AbsoluteFill style={{mixBlendMode: 'screen', opacity: 0.55,
+      backgroundImage: 'linear-gradient(rgba(207,233,255,0.16) 2px, transparent 2px), linear-gradient(90deg, rgba(207,233,255,0.16) 2px, transparent 2px), linear-gradient(rgba(207,233,255,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(207,233,255,0.07) 1px, transparent 1px)',
+      backgroundSize: '216px 216px, 216px 216px, 54px 54px, 54px 54px', backgroundPosition: '0 0, 0 0, 0 0, 0 0'}} />
+    {[[26, 26, 1, 1], [1054, 26, -1, 1], [26, 1894, 1, -1], [1054, 1894, -1, -1]].map(([x, y, sx, sy], i) => (
+      <svg key={i} width={1080} height={1920} style={{position: 'absolute', inset: 0}}>
+        <path d={`M ${x} ${y + sy * 46} L ${x} ${y} L ${x + sx * 46} ${y}`} stroke="rgba(244,250,255,0.7)" strokeWidth={3} fill="none" />
+        <circle cx={x + sx * 14} cy={y + sy * 14} r={5} fill="none" stroke="rgba(244,250,255,0.7)" strokeWidth={2} />
+      </svg>
+    ))}
+  </AbsoluteFill>
+);
+
 const PARTS: Record<FinishFx, React.FC> = {
   vignette: () => <Vignette />,
   scanlines: Scanlines,
@@ -167,6 +182,7 @@ const PARTS: Record<FinishFx, React.FC> = {
   dust: Dust,
   crt: Crt,
   bloom: Bloom,
+  grid: Grid,
 };
 
 export const FinishStack: React.FC<{fx: FinishFx[]}> = ({fx}) => (

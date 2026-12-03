@@ -406,3 +406,52 @@ export const StickerCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) =>
     </Row>
   );
 };
+
+// Blueprint lettering: every word is drawn in white drafting letters on the sheet; the word
+// being said is boxed in white with corner crop marks, and a yellow dimension line draws
+// itself under it with end ticks and a measurement tag.
+const DIM_YELLOW = '#FFD23F';
+const Corner: React.FC<{x: 'left' | 'right'; y: 'top' | 'bottom'; c: string}> = ({x, y, c}) => (
+  <span style={{position: 'absolute', [x]: -12, [y]: -12, width: 20, height: 20,
+    [`border${y === 'top' ? 'Top' : 'Bottom'}`]: `4px solid ${c}`, [`border${x === 'left' ? 'Left' : 'Right'}`]: `4px solid ${c}`}} />
+);
+export const DimensionCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) => {
+  const size = sizeOf(82);
+  const paper = C.white;
+  const ink = C.navy;
+  return (
+    <Row y={y} enter={enter} gap="30px 22px">
+      {words.map((w, i) => {
+        const on = isActive(w, t);
+        const said = t >= w.start - 0.03;
+        const age = Math.max(0, t - (w.start - 0.03));
+        const draw = on ? interpolate(age, [0.02, 0.2], [0, 1], clamp) : 0;
+        const pop = on ? interpolate(age, [0, 0.08, 0.16], [1.12, 0.97, 1], clamp) : 1;
+        const tag = `${(clean(w).length * 0.6 + 0.4).toFixed(1)} m`;
+        return (
+          <span key={i} style={{position: 'relative', display: 'inline-block', padding: '2px 14px 4px', fontFamily: fontOf(), fontSize: size, lineHeight: 1.04,
+            textTransform: 'uppercase', letterSpacing: 2, color: on ? ink : paper, background: on ? paper : 'rgba(6,34,74,0.55)',
+            border: on ? `3px solid ${paper}` : '3px solid rgba(207,233,255,0.55)', transform: `scale(${pop})`, opacity: said ? 1 : 0.6,
+            textShadow: on ? 'none' : '0 3px 0 rgba(6,34,74,0.85)', boxShadow: on ? '0 10px 24px rgba(0,0,0,0.45)' : 'none'}}>
+            {clean(w)}
+            {on ? (
+              <>
+                <Corner x="left" y="top" c={DIM_YELLOW} />
+                <Corner x="right" y="top" c={DIM_YELLOW} />
+                <Corner x="left" y="bottom" c={DIM_YELLOW} />
+                <Corner x="right" y="bottom" c={DIM_YELLOW} />
+                <span style={{position: 'absolute', left: 0, right: 0, bottom: -30, height: 20, transform: `scaleX(${draw})`}}>
+                  <span style={{position: 'absolute', left: 0, right: 0, top: 9, height: 3, background: DIM_YELLOW}} />
+                  <span style={{position: 'absolute', left: 0, top: 0, width: 3, height: 20, background: DIM_YELLOW}} />
+                  <span style={{position: 'absolute', right: 0, top: 0, width: 3, height: 20, background: DIM_YELLOW}} />
+                </span>
+                <span style={{position: 'absolute', left: '50%', bottom: -40, transform: 'translateX(-50%)', padding: '0 8px', background: ink, color: DIM_YELLOW,
+                  fontFamily: F.mono, fontSize: 26, lineHeight: '32px', letterSpacing: 1, whiteSpace: 'nowrap', textTransform: 'none', opacity: draw}}>{tag}</span>
+              </>
+            ) : null}
+          </span>
+        );
+      })}
+    </Row>
+  );
+};

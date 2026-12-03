@@ -307,5 +307,56 @@ export const PostageHud: React.FC<HudProps> = ({series, episode}) => {
   );
 };
 
-export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud, filmstrip: FilmstripHud, postage: PostageHud};
+// A drafting title block: the box in the corner of every engineering drawing, with a north
+// arrow, the project, the drawing (series) and its number, scale, and a measuring tape that
+// fills as the reel plays.
+export const TitleblockHud: React.FC<HudProps> = ({series, episode}) => {
+  const {frame, enter, progress} = useEnter();
+  const line = 'rgba(244,250,255,0.9)';
+  const cell = (extra: React.CSSProperties): React.CSSProperties => ({position: 'absolute', borderRight: `2px solid ${line}`, borderBottom: `2px solid ${line}`, boxSizing: 'border-box', ...extra});
+  const label: React.CSSProperties = {fontFamily: F.mono, fontSize: 16, letterSpacing: 2, color: '#8FD3FF', lineHeight: '22px'};
+  const value: React.CSSProperties = {fontFamily: F.display, fontSize: 40, lineHeight: '44px', color: '#F4FAFF', whiteSpace: 'nowrap', textTransform: 'uppercase', letterSpacing: 1};
+  const sway = 6 * Math.sin(frame / 45);
+  const ticks = Array.from({length: 21});
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none'}}>
+      <div style={{position: 'absolute', left: 40, top: 92, width: 1000, height: 150, border: `3px solid ${line}`, background: 'rgba(6,34,74,0.62)',
+        boxShadow: '0 10px 26px rgba(0,0,0,0.35)', transform: `translateY(${(1 - enter) * -30}px)`, opacity: enter, overflow: 'hidden'}}>
+        {/* north arrow */}
+        <div style={cell({left: 0, top: 0, width: 140, height: 150, borderBottom: 'none'})}>
+          <svg width={140} height={150} viewBox="0 0 140 150">
+            <circle cx={70} cy={80} r={44} stroke={line} strokeWidth={2} fill="none" strokeDasharray="4 6" />
+            <g transform={`rotate(${sway} 70 80)`}>
+              <path d="M70 36 L84 92 L70 82 L56 92 Z" fill="#FFD23F" stroke={line} strokeWidth={2} />
+            </g>
+            <text x={70} y={30} textAnchor="middle" fontFamily="IBM Plex Mono Bold, monospace" fontSize={22} fill={line}>N</text>
+          </svg>
+        </div>
+        <div style={cell({left: 140, top: 0, width: 520, height: 75, padding: '4px 14px'})}>
+          <div style={label}>PROJECT</div>
+          <div style={{...value, fontFamily: F.brand, fontSize: 36, lineHeight: '42px'}}>GTA6FIED · LEONIDA</div>
+        </div>
+        <div style={cell({left: 660, top: 0, width: 340, height: 75, padding: '4px 14px', borderRight: 'none'})}>
+          <div style={label}>DWG NO.</div>
+          <div style={{...value, color: '#FFD23F'}}>{`A-${num(episode)}`}</div>
+        </div>
+        <div style={cell({left: 140, top: 75, width: 520, height: 75, padding: '4px 14px', borderBottom: 'none'})}>
+          <div style={label}>DRAWING</div>
+          <div style={value}>{series}</div>
+        </div>
+        <div style={cell({left: 660, top: 75, width: 340, height: 75, padding: '4px 14px', borderRight: 'none', borderBottom: 'none'})}>
+          <div style={label}>SCALE 1:1 · SHEET 1/1</div>
+          <div style={{position: 'relative', height: 34, marginTop: 6}}>
+            {ticks.map((_, k) => (
+              <div key={k} style={{position: 'absolute', left: `${k * 5}%`, bottom: 0, width: 2, height: k % 5 === 0 ? 20 : 10, background: line, opacity: 0.8}} />
+            ))}
+            <div style={{position: 'absolute', left: 0, bottom: 0, height: 6, width: `${progress * 100}%`, background: '#FFD23F'}} />
+          </div>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud, filmstrip: FilmstripHud, postage: PostageHud, titleblock: TitleblockHud};
 export const lookHud = () => HUDS[look().hud.style];
