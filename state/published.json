@@ -1,6 +1,6 @@
 {
  "version": 1,
- "metrics_checked_at": "2026-12-03T19:10:47+00:00",
+ "metrics_checked_at": "2026-12-04T15:11:00+00:00",
  "published": {
   "auto_138529992_1794999955": {
    "video_id": "6afd8ac727a97c2bc6371f9c",
@@ -1435,7 +1435,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgCbti5j6zP/",
-   "views": 9,
+   "views": 10,
    "likes": 0,
    "comments": 0
   },
@@ -1562,7 +1562,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgFb0imDzIG/",
-   "views": 42,
+   "views": 44,
    "likes": 1,
    "comments": 0
   },
@@ -1665,7 +1665,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgIotjHkyoE/",
-   "views": 79,
+   "views": 80,
    "likes": 0,
    "comments": 0
   },
@@ -1769,7 +1769,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgLPxZ2zVp1/",
-   "views": 87,
+   "views": 91,
    "likes": 1,
    "comments": 0
   },
@@ -1821,7 +1821,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgMveqlhHwK/",
-   "views": 1246,
+   "views": 1247,
    "likes": 41,
    "comments": 0
   },
@@ -1976,7 +1976,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgQZx-dAQUY/",
-   "views": 1003,
+   "views": 1005,
    "likes": 14,
    "comments": 0
   },
@@ -2105,7 +2105,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgTY-6Thda6/",
-   "views": 1009,
+   "views": 1008,
    "likes": 17,
    "comments": 0
   },
@@ -2157,7 +2157,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgU5YEdOQdS/",
-   "views": 1113,
+   "views": 1123,
    "likes": 17,
    "comments": 0
   },
@@ -2208,7 +2208,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgV95KhNyIQ/",
-   "views": 1053,
+   "views": 1056,
    "likes": 24,
    "comments": 0
   },
@@ -2285,7 +2285,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgYGepIzoLM/",
-   "views": 1031,
+   "views": 1037,
    "likes": 5,
    "comments": 0
   },
@@ -2312,7 +2312,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgYi7UyBGGa/",
-   "views": 1037,
+   "views": 1036,
    "likes": 13,
    "comments": 1
   },
@@ -2364,7 +2364,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgaB8wZPH9l/",
-   "views": 973,
+   "views": 1013,
    "likes": 10,
    "comments": 0
   },
@@ -2415,8 +2415,8 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgbGKXGxSZY/",
-   "views": 880,
-   "likes": 9,
+   "views": 1036,
+   "likes": 10,
    "comments": 0
   },
   "reel_048": {
@@ -2442,8 +2442,8 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgcMj_-zIGf/",
-   "views": 1022,
-   "likes": 13,
+   "views": 1038,
+   "likes": 14,
    "comments": 0
   },
   "reel_049": {
@@ -2493,8 +2493,8 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgdRTFyp792/",
-   "views": 534,
-   "likes": 7,
+   "views": 1030,
+   "likes": 12,
    "comments": 0
   },
   "reel_051": {
@@ -2545,8 +2545,8 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgexThiJFD6/",
-   "views": 0,
-   "likes": 0,
+   "views": 1046,
+   "likes": 9,
    "comments": 0
   },
   "reel_053": {
@@ -2595,7 +2595,10 @@
    "instagram_title": "This GTA 6 tunnel is a trap 🧱",
    "status": "sent",
    "instagram_status": "sent",
-   "instagram_link": "https://www.instagram.com/reel/Dgf5RYNTb1o/"
+   "instagram_link": "https://www.instagram.com/reel/Dgf5RYNTb1o/",
+   "views": 647,
+   "likes": 14,
+   "comments": 0
   },
   "reel_055": {
    "video_id": "6b11f31377154279a91d2ccf",
@@ -2619,7 +2622,10 @@
    "instagram_title": "GTA 6 hides a Christmas house 🎄",
    "status": "sent",
    "instagram_status": "sent",
-   "instagram_link": "https://www.instagram.com/reel/DggP8O2RFdF/"
+   "instagram_link": "https://www.instagram.com/reel/DggP8O2RFdF/",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
   },
   "reel_056": {
    "video_id": "",
