@@ -315,7 +315,28 @@ const Plotter: React.FC<{f: number; n?: number}> = ({f, n = 0}) => {
   );
 };
 
-const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle, burn: Burn, postcard: Postcard, plotter: Plotter};
+// Police lights on every cut: a red glow sweeps in from the left and a blue one from the right,
+// they cross at the cut with a quick red/blue strobe, and fade.
+const Siren: React.FC<{f: number; n?: number}> = ({f, n = 0}) => {
+  if (f < -LEAD || f > 9) return null;
+  const p = interpolate(f, [-LEAD, 0, 9], [0, 0.5, 1], clamp);
+  const o = interpolate(f, [-LEAD, -2, 3, 9], [0, 1, 1, 0], clamp);
+  const flip = n % 2 === 1;
+  const rx = -300 + p * 1680;
+  const bx = 1380 - p * 1680;
+  const strobe = f >= -3 && f <= 4 ? (Math.abs(f) % 2 === 0 ? 'rgba(255,45,61,0.28)' : 'rgba(30,107,255,0.28)') : 'transparent';
+  return (
+    <AbsoluteFill style={{opacity: o}}>
+      <AbsoluteFill style={{background: strobe}} />
+      <div style={{position: 'absolute', left: (flip ? bx : rx) - 700, top: 260, width: 1400, height: 1400, borderRadius: '50%', mixBlendMode: 'screen',
+        background: 'radial-gradient(circle, rgba(255,45,61,0.95) 0%, rgba(255,45,61,0.45) 30%, rgba(255,45,61,0) 65%)'}} />
+      <div style={{position: 'absolute', left: (flip ? rx : bx) - 700, top: 260, width: 1400, height: 1400, borderRadius: '50%', mixBlendMode: 'screen',
+        background: 'radial-gradient(circle, rgba(30,107,255,0.95) 0%, rgba(30,107,255,0.45) 30%, rgba(30,107,255,0) 65%)'}} />
+    </AbsoluteFill>
+  );
+};
+
+const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle, burn: Burn, postcard: Postcard, plotter: Plotter, siren: Siren};
 
 export const CutFx: React.FC<{kind: CutStyle; n?: number}> = ({kind, n}) => {
   const frame = useCurrentFrame();

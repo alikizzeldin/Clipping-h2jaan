@@ -171,6 +171,21 @@ export const Grid: React.FC = () => (
   </AbsoluteFill>
 );
 
+// A wide-angle body camera lens: dark rounded corners, a faint red/blue fringe at the rim and a
+// small exposure flicker frame to frame.
+export const Lens: React.FC = () => {
+  const frame = useCurrentFrame();
+  const flick = 0.015 + random(`lens${frame}`) * 0.03;
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse 75% 62% at 50% 50%, rgba(0,0,0,0) 58%, rgba(0,0,0,0.55) 85%, rgba(0,0,0,0.92) 100%)'}} />
+      <AbsoluteFill style={{mixBlendMode: 'screen', background: 'radial-gradient(ellipse 75% 62% at 50% 50%, rgba(0,0,0,0) 80%, rgba(255,45,61,0.10) 88%, rgba(30,107,255,0.12) 94%, rgba(0,0,0,0) 100%)'}} />
+      <AbsoluteFill style={{boxShadow: 'inset 0 0 90px 30px rgba(0,0,0,0.75)', borderRadius: 60}} />
+      <AbsoluteFill style={{background: '#ffffff', opacity: flick, mixBlendMode: 'overlay'}} />
+    </AbsoluteFill>
+  );
+};
+
 const PARTS: Record<FinishFx, React.FC> = {
   vignette: () => <Vignette />,
   scanlines: Scanlines,
@@ -183,6 +198,7 @@ const PARTS: Record<FinishFx, React.FC> = {
   crt: Crt,
   bloom: Bloom,
   grid: Grid,
+  lens: Lens,
 };
 
 export const FinishStack: React.FC<{fx: FinishFx[]}> = ({fx}) => (

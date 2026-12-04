@@ -455,3 +455,41 @@ export const DimensionCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) 
     </Row>
   );
 };
+
+// A police dispatch transcript: a small DISPATCH label with a live waveform over a dark strip
+// whose edge flashes red and blue; the word being said is highlighted in tape yellow.
+const DISPATCH_YELLOW = '#FFD400';
+export const DispatchCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) => {
+  const size = sizeOf(82);
+  const speaking = words.some((w) => isActive(w, t));
+  const red = Math.floor(t * 2.5) % 2 === 0;
+  return (
+    <div style={{position: 'absolute', top: y, left: 50, right: 50, display: 'flex', flexDirection: 'column', alignItems: 'center',
+      transform: `translateY(${(1 - enter) * 26}px)`, opacity: Math.min(1, enter * 1.4)}}>
+      <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4, padding: '10px 26px 16px',
+        background: 'rgba(5,8,14,0.8)', borderRadius: 14, borderLeft: `10px solid ${red ? '#FF2D3D' : '#1E6BFF'}`, borderRight: `10px solid ${red ? '#1E6BFF' : '#FF2D3D'}`,
+        boxShadow: '0 12px 30px rgba(0,0,0,0.5)', transform: `scale(${0.9 + 0.1 * enter})`}}>
+      <div style={{display: 'flex', alignItems: 'center', gap: 12, fontFamily: F.mono, fontSize: 22, letterSpacing: 4, color: DISPATCH_YELLOW}}>
+        <span>◉ DISPATCH</span>
+        <span style={{display: 'flex', alignItems: 'center', gap: 3, height: 26}}>
+          {Array.from({length: 12}).map((_, k) => (
+            <span key={k} style={{width: 4, borderRadius: 2, background: DISPATCH_YELLOW,
+              height: speaking ? 6 + 20 * Math.abs(Math.sin(t * 9 + k * 0.9)) : 4}} />
+          ))}
+        </span>
+      </div>
+      <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', gap: '8px 18px'}}>
+        {words.map((w, i) => {
+          const on = isActive(w, t);
+          const said = t >= w.start - 0.03;
+          return (
+            <span key={i} style={{fontFamily: fontOf(), fontSize: size, lineHeight: 1.08, textTransform: 'uppercase', padding: '0 10px', borderRadius: 6,
+              color: on ? '#0A0F1A' : '#ffffff', background: on ? DISPATCH_YELLOW : 'transparent', opacity: said ? 1 : 0.45,
+              transform: `scale(${on ? 1.06 : 1})`}}>{clean(w)}</span>
+          );
+        })}
+      </div>
+      </div>
+    </div>
+  );
+};

@@ -358,5 +358,36 @@ export const TitleblockHud: React.FC<HudProps> = ({series, episode}) => {
   );
 };
 
-export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud, filmstrip: FilmstripHud, postage: PostageHud, titleblock: TitleblockHud};
+// A police bodycam: a blinking REC dot and the unit number on the left, a ticking date and time
+// stamp on the right, and a case line with the series and a battery under them.
+export const BodycamHud: React.FC<HudProps> = ({series, episode}) => {
+  const {frame, enter, progress} = useEnter();
+  const rec = Math.floor(frame / 18) % 2 === 0;
+  const secs = 14 * 60 + Math.floor(frame / FPS);
+  const clock = `02:${String(Math.floor(secs / 60)).padStart(2, '0')}:${String(secs % 60).padStart(2, '0')}`;
+  const mono: React.CSSProperties = {fontFamily: F.mono, color: '#ffffff', textShadow: '0 2px 6px rgba(0,0,0,0.9)', whiteSpace: 'nowrap'};
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none', opacity: enter}}>
+      <div style={{position: 'absolute', left: 44, top: 100, display: 'flex', alignItems: 'center', gap: 14}}>
+        <div style={{width: 26, height: 26, borderRadius: 13, background: '#FF2D3D', opacity: rec ? 1 : 0.15, boxShadow: rec ? '0 0 16px #FF2D3D' : 'none'}} />
+        <div style={{...mono, fontSize: 38, letterSpacing: 4}}>REC</div>
+      </div>
+      <div style={{...mono, position: 'absolute', left: 44, top: 150, fontSize: 24, letterSpacing: 3, color: '#d8dee8'}}>{`LPD BODYCAM · UNIT ${num(episode)}`}</div>
+      <div style={{...mono, position: 'absolute', right: 44, top: 100, fontSize: 32, letterSpacing: 2, textAlign: 'right'}}>2026-11-19</div>
+      <div style={{...mono, position: 'absolute', right: 44, top: 142, fontSize: 32, letterSpacing: 2, textAlign: 'right'}}>{`T ${clock}`}</div>
+      <div style={{position: 'absolute', left: 44, right: 44, top: 200, display: 'flex', alignItems: 'center', gap: 16}}>
+        <div style={{...mono, fontSize: 22, letterSpacing: 4, color: '#FFD400'}}>{`CASE · ${series}`}</div>
+        <div style={{flex: 1, height: 3, background: 'rgba(255,255,255,0.25)'}}>
+          <div style={{width: `${progress * 100}%`, height: '100%', background: '#FFD400'}} />
+        </div>
+        <div style={{width: 46, height: 22, border: '3px solid #fff', borderRadius: 4, padding: 2, boxSizing: 'border-box', position: 'relative'}}>
+          <div style={{width: `${92 - progress * 30}%`, height: '100%', background: '#3fd16b'}} />
+          <div style={{position: 'absolute', right: -8, top: 4, width: 4, height: 8, background: '#fff'}} />
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud, filmstrip: FilmstripHud, postage: PostageHud, titleblock: TitleblockHud, bodycam: BodycamHud};
 export const lookHud = () => HUDS[look().hud.style];

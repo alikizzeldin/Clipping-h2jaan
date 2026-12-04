@@ -113,6 +113,18 @@
     "cuts: plotter (a blueprint sheet wipes in behind a glowing pen carriage, a circle, a diagonal and a dimension line trace themselves, then the sheet wipes away; alternating direction)",
     "finish: grid (a faint blueprint drafting grid over the whole reel with crop marks and registration circles in the four corners)"
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "id": "leonida-bodycam",
+   "name": "Leonida Bodycam",
+   "mood": "Every secret as police bodycam evidence: a REC timestamp top bar, dispatch-transcript captions, siren lights sweeping every cut and a wide-angle lens.",
+   "new_code": [
+    "captions: dispatch (a dark transcript strip with a DISPATCH label and a live waveform; its edges flash red and blue; the word being said is highlighted in tape yellow, words not yet said wait dimmed)",
+    "hud: bodycam (a blinking red REC dot, LPD BODYCAM · UNIT <episode>, a ticking date and time stamp, a CASE · <series> line with a yellow progress line and a draining battery)",
+    "cuts: siren (a red glow sweeps in from one side and a blue one from the other, crossing at the cut with a quick red/blue strobe; direction alternates)",
+    "finish: lens (a wide-angle body-camera lens: dark rounded corners, a faint red/blue rim fringe and a small exposure flicker)"
+   ]
   }
  ],
  "ready": []
