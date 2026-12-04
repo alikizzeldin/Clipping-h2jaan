@@ -3,6 +3,48 @@
  "entries": [
   {
    "date": "2026-12-04",
+   "episode": "057-banshee-showroom",
+   "scene": "showroom",
+   "variant": "app: a phone with a RANDY message (CLONIN' KEYS, MAKIN' GS · MISSION DONE ✓), then a yellow KEY CLONER app icon pops onto the home screen with a NEW badge",
+   "new": true
+  },
+  {
+   "date": "2026-12-04",
+   "episode": "057-banshee-showroom",
+   "scene": "location",
+   "variant": "neon",
+   "new": false
+  },
+  {
+   "date": "2026-12-04",
+   "episode": "057-banshee-showroom",
+   "scene": "showroom",
+   "variant": "lot: looking in through reflective glass at a blue sports car on a podium under a spotlight, SUNRISE PREMIUM AUTOS sign; AT THE BACK chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-04",
+   "episode": "057-banshee-showroom",
+   "scene": "showroom",
+   "variant": "smash: a key-cloner ring fills green, headlights on, the car charges the window, cracks spread and the glass bursts into shards with a flash and shake; KEY CLONED / STRAIGHT THROUGH chips",
+   "new": true
+  },
+  {
+   "date": "2026-12-04",
+   "episode": "057-banshee-showroom",
+   "scene": "showroom",
+   "variant": "trophy: the jagged broken window frame, a gold trophy rises on spinning rays, TROPHY UNLOCKED · CAPITAL OFFENSE plate",
+   "new": true
+  },
+  {
+   "date": "2026-12-04",
+   "episode": "057-banshee-showroom",
+   "scene": "showroom",
+   "variant": "retro: an old CRT TV showing a pixel-art blue car bursting through blocky glass, GTA III · 2001 in a pixel font; THE CLASSIC chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-04",
    "episode": "056-palm-hunt",
    "scene": "palm",
    "variant": "prize: TURTLE BEACH · PALM HUNT title, a framed $25,000 in yellow with bills drifting, palm silhouettes, a date card that flips from DEC 1 – to ENDS DEC 10",

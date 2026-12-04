@@ -6017,5 +6017,114 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "wake_up": "12:41 UTC",
+  "ideas": [
+   {
+    "format": "secret",
+    "idea": "Capital Offense: with the Key Cloner from Randy's \"Clonin' Keys, Makin' Gs\", clone the blue Banshee's key at Sunrise Premium Autos (Southside, near VCIA) and drive through the showroom window; a GTA III callback",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 8,
+    "visual": 9,
+    "confidence": 9,
+    "score": 8.25,
+    "chosen": true,
+    "why_not": "",
+    "sources": [
+     "https://rockstarintel.com/gta-vi-brings-back-a-classic-gta-iii-banshee-easter-egg/",
+     "https://gta6.house/guides/gta-6-banshee-capital-offense-trophy"
+    ],
+    "note": "Both read in full. Left out the police escape and exactly when the trophy pops (the sources word it differently), and Capital Autos in Harwood (RockstarINTEL only)."
+   },
+   {
+    "format": "secret",
+    "idea": "Bonnie & Clyde nod: Martha & Lyle's shed in Bonanza holds a Declasse Vamos with Lyle's unique revolver in the trunk; a cabin fireplace hides Martha's 1922 Pistol",
+    "demand": 8,
+    "payoff": 9,
+    "retention": 8,
+    "fresh": 6,
+    "visual": 9,
+    "confidence": 9,
+    "score": 8.25,
+    "chosen": false,
+    "why_not": "Saved for the 19:01 YouTube slot",
+    "sources": [
+     "https://gamerant.com/gta-6-bonnie-and-clyde-easter-egg-location/",
+     "https://www.thegamer.com/grand-theft-auto-6-bonnie-clyde-easter-egg-walkthrough/"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Lucia's 'Tomás' necklace in a pre-release screenshot spoiled the prologue's son reveal",
+    "demand": 9,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 9,
+    "visual": 8,
+    "confidence": 8,
+    "score": 8.35,
+    "chosen": false,
+    "why_not": "Prologue spoiler; needs a spoiler warning and care",
+    "sources": [
+     "https://www.gamingbible.com/news/platform/xbox/gta-6-hid-prologue-biggest-secret-plain-sight-ahead-launch-444899-20261203",
+     "https://mmo.net/2026/12/03/rockstar-hinted-at-gta-6s-big-early-game-twist-without-any-of-us-realizing/"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Jason's Chapter 1 Ganado reappears in McClane Garage after the story",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 7,
+    "fresh": 8,
+    "visual": 8,
+    "confidence": 8,
+    "score": 7.8,
+    "chosen": false,
+    "why_not": "Endgame only; below the chosen idea",
+    "sources": [
+     "https://www.gamingbible.com/news/gta-6-secret-hides-jasons-chapter-1-ganado-510841-20261202",
+     "https://www.vice.com/en/article/gta-6-jasons-vapid-ganado-after-chapter-1/"
+    ]
+   },
+   {
+    "format": "news",
+    "idea": "Digital Foundry: the 'patch downgrade' was just cloudier weather",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 9,
+    "visual": 8,
+    "confidence": 9,
+    "score": 7.6,
+    "chosen": false,
+    "why_not": "Below the chosen idea",
+    "sources": [
+     "https://www.gtaboom.com/digital-foundry-says-the-gta-6-patch-downgrade-was-just-the-weather-7ddb",
+     "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch"
+    ]
+   },
+   {
+    "format": "news",
+    "idea": "Rockstar Store's 99-cent paper Leonida map",
+    "demand": 6,
+    "payoff": 7,
+    "retention": 6,
+    "fresh": 10,
+    "visual": 7,
+    "confidence": 10,
+    "score": 7.3,
+    "chosen": false,
+    "why_not": "Lower demand",
+    "sources": [
+     "https://rockstarintel.com/official-gta-vi-paper-map-is-finally-available-to-buy-from-rockstar/",
+     "https://www.notebookcheck.net/GTA-6-finally-gets-a-paper-map-and-it-costs-less-than-a-dollar.1467715.0.html"
+    ]
+   }
+  ]
  }
 ]
