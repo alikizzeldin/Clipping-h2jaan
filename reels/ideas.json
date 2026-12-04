@@ -5807,5 +5807,215 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "wake_up": "08:41 UTC",
+  "ideas": [
+   {
+    "format": "news",
+    "idea": "Turtle Beach's Palm Hunt (Dec 1-10): the GTA 6 palm that best matches their logo wins $25,000; screenshot and upload; scored on trunk curvature, frond count and silhouette; an arborist judges; Vice Beach and the Leonida Keys have the most palms",
+    "demand": 8,
+    "payoff": 9,
+    "retention": 8,
+    "fresh": 10,
+    "visual": 7,
+    "confidence": 9,
+    "score": 8.45,
+    "chosen": true,
+    "why_not": "",
+    "sources": [
+     "https://www.gtaboom.com/turtle-beach-will-pay-25000-for-the-right-gta-6-palm-tree-7dad",
+     "https://www.notebookcheck.net/Turtle-Beach-GTA-6-map-contest-awards-25-000-for-spotting-a-Leonida-palm-tree.1463483.0.html"
+    ],
+    "note": "Both read in full. Left out free entry, 3 entries a day, the $7,500 tax top-up, the 98.8% finals cutoff and the six-frond logo detail (GTABoom only), and Xbox/PS5 worldwide (Notebookcheck only). Not a Rockstar contest."
+   },
+   {
+    "format": "secret",
+    "idea": "Bonnie & Clyde nod: Martha & Lyle's shed in Bonanza (Lummox County) holds a Declasse Vamos with Lyle's unique H&L revolver in the trunk; a cabin's fireplace hides Martha's unique 1922 Pistol",
+    "demand": 8,
+    "payoff": 9,
+    "retention": 8,
+    "fresh": 6,
+    "visual": 9,
+    "confidence": 9,
+    "score": 8.25,
+    "chosen": false,
+    "why_not": "Strong evergreen backup for a later wake-up",
+    "sources": [
+     "https://gamerant.com/gta-6-bonnie-and-clyde-easter-egg-location/",
+     "https://www.thegamer.com/grand-theft-auto-6-bonnie-clyde-easter-egg-walkthrough/"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "GTA III Banshee showroom: clone the key with the Key Cloner and drive the Banshee out through Sunrise Premium Autos' window for the Capital Offense trophy",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 8,
+    "visual": 9,
+    "confidence": 9,
+    "score": 8.25,
+    "chosen": false,
+    "why_not": "Backup; equal score, keep for the next wake-up",
+    "sources": [
+     "https://rockstarintel.com/gta-vi-brings-back-a-classic-gta-iii-banshee-easter-egg/",
+     "https://gta6.house/guides/gta-6-banshee-capital-offense-trophy"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Lucia's 'Tomás' necklace in a pre-release Rockstar screenshot spoiled the prologue's son reveal",
+    "demand": 9,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 9,
+    "visual": 8,
+    "confidence": 8,
+    "score": 8.35,
+    "chosen": false,
+    "why_not": "Prologue spoiler; needs care, keep for later",
+    "sources": [
+     "https://www.gamingbible.com/news/platform/xbox/gta-6-hid-prologue-biggest-secret-plain-sight-ahead-launch-444899-20261203",
+     "https://mmo.net/2026/12/03/rockstar-hinted-at-gta-6s-big-early-game-twist-without-any-of-us-realizing/"
+    ]
+   },
+   {
+    "format": "trick",
+    "idea": "Military base stealth run (the 'Metal Gear' clip, 30M+ views)",
+    "demand": 8,
+    "payoff": 7,
+    "retention": 9,
+    "fresh": 8,
+    "visual": 10,
+    "confidence": 8,
+    "score": 8.2,
+    "chosen": false,
+    "why_not": "Player clip, not a repeatable secret; overlaps the steal-tank topic",
+    "sources": [
+     "https://www.gtaboom.com/this-japanese-player-is-turning-gta-6-military-bases-into-metal-gear-0f40",
+     "https://vgtimes.com/gaming-news/176354-gta-6-stealth-raid-video-hits-31-million-views-with-fans-joking-about-a-ban.html"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Jason's Chapter 1 Ganado reappears in McClane Garage after the story",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 7,
+    "fresh": 8,
+    "visual": 8,
+    "confidence": 8,
+    "score": 7.8,
+    "chosen": false,
+    "why_not": "Below the chosen idea; endgame only",
+    "sources": [
+     "https://www.gamingbible.com/news/gta-6-secret-hides-jasons-chapter-1-ganado-510841-20261202",
+     "https://www.vice.com/en/article/gta-6-jasons-vapid-ganado-after-chapter-1/"
+    ]
+   },
+   {
+    "format": "news",
+    "idea": "Rockstar considered a third protagonist; dataminer textures of a cut 'player_three'",
+    "demand": 9,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 10,
+    "visual": 5,
+    "confidence": 8,
+    "score": 7.95,
+    "chosen": false,
+    "why_not": "Leaked files; weak visuals",
+    "sources": [
+     "https://www.dexerto.com/gta/rockstar-says-they-considered-third-gta-6-character-but-he-was-scrapped-pretty-early-3433591/",
+     "https://rockstarintel.com/gta-vis-cut-third-protagonist-uncovered-in-leaked-files/"
+    ]
+   },
+   {
+    "format": "news",
+    "idea": "Digital Foundry: the 'patch downgrade' was just cloudier weather",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 9,
+    "visual": 8,
+    "confidence": 9,
+    "score": 7.6,
+    "chosen": false,
+    "why_not": "Below the chosen idea",
+    "sources": [
+     "https://www.gtaboom.com/digital-foundry-says-the-gta-6-patch-downgrade-was-just-the-weather-7ddb",
+     "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch"
+    ]
+   },
+   {
+    "format": "trick",
+    "idea": "Win street races by hanging back (suspected rubber-banding)",
+    "demand": 8,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 10,
+    "visual": 7,
+    "confidence": 7,
+    "score": 7.55,
+    "chosen": false,
+    "why_not": "Player theory, unconfirmed",
+    "sources": [
+     "https://rockstarintel.com/how-to-easily-win-races-in-gta-vi-using-this-clever-trick/",
+     "https://gamerant.com/gta-6-race-win-strategy-trick-guide/"
+    ]
+   },
+   {
+    "format": "news",
+    "idea": "Rockstar Store's 99-cent paper Leonida map",
+    "demand": 6,
+    "payoff": 7,
+    "retention": 6,
+    "fresh": 10,
+    "visual": 7,
+    "confidence": 10,
+    "score": 7.3,
+    "chosen": false,
+    "why_not": "Lower demand",
+    "sources": [
+     "https://rockstarintel.com/official-gta-vi-paper-map-is-finally-available-to-buy-from-rockstar/",
+     "https://www.notebookcheck.net/GTA-6-finally-gets-a-paper-map-and-it-costs-less-than-a-dollar.1467715.0.html"
+    ]
+   },
+   {
+    "format": "news",
+    "idea": "A Thanksgiving radio ad appeared; fans expect holiday content",
+    "demand": 7,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 9,
+    "visual": 5,
+    "confidence": 8,
+    "score": 6.75,
+    "chosen": false,
+    "why_not": "Weak visuals, speculative follow-up",
+    "sources": [
+     "https://gameinformer.com/2026/12/01/satirical-holiday-ads-suddenly-appearing-in-grand-theft-auto-vi",
+     "https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content"
+    ]
+   },
+   {
+    "format": "news",
+    "idea": "Fans think a Key West-style area from Trailer 2 was cut",
+    "demand": 8,
+    "payoff": 6,
+    "retention": 7,
+    "fresh": 9,
+    "visual": 8,
+    "confidence": 6,
+    "score": 7.2,
+    "chosen": false,
+    "why_not": "Confidence 6: fan speculation",
+    "sources": [
+     "https://www.dexerto.com/gta/gta-6-fans-convinced-parts-of-map-were-cut-super-late-before-release-3433271/"
+    ]
+   }
+  ]
  }
 ]

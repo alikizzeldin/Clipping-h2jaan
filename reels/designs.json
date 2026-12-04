@@ -2,6 +2,41 @@
  "about": "One entry per scene that uses a variant or a new design. Studios read it to avoid repeating a variant used by either of the last two episodes with that scene (PLAYBOOK step 6¾).",
  "entries": [
   {
+   "date": "2026-12-04",
+   "episode": "056-palm-hunt",
+   "scene": "palm",
+   "variant": "prize: TURTLE BEACH · PALM HUNT title, a framed $25,000 in yellow with bills drifting, palm silhouettes, a date card that flips from DEC 1 – to ENDS DEC 10",
+   "new": true
+  },
+  {
+   "date": "2026-12-04",
+   "episode": "056-palm-hunt",
+   "scene": "palm",
+   "variant": "match: a dashed reference palm (THE LOGO) beside candidate palms that cycle with a yellow MATCH meter until one locks green with a glow; CLOSEST MATCH chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-04",
+   "episode": "056-palm-hunt",
+   "scene": "palm",
+   "variant": "snap: a PHOTO MODE viewfinder on a beach palm, shutter flash, the shot shrinks into an upload card that fills to UPLOADED ✓",
+   "new": true
+  },
+  {
+   "date": "2026-12-04",
+   "episode": "056-palm-hunt",
+   "scene": "palm",
+   "variant": "judge: a SCORECARD with TRUNK CURVE, FROND COUNT and SILHOUETTE rows filling with checks, then a round green ARBORIST badge stamps on; PICKS THE WINNER chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-04",
+   "episode": "056-palm-hunt",
+   "scene": "location",
+   "variant": "radar",
+   "new": false
+  },
+  {
    "date": "2026-12-03",
    "episode": "055-christmas-house",
    "scene": "location",

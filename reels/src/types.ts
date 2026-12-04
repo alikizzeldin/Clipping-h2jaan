@@ -958,7 +958,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene | TunnelScene | XmasScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene | TunnelScene | XmasScene | PalmScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1331,6 +1331,38 @@ export type XmasScene = Base & {
   chipText?: string;
   chipAt?: number;
   chip2Text?: string;
+  ar?: string;
+};
+
+// A palm-tree photo contest (times in seconds into the scene). prize: contest name, a big prize and a
+// date card that flips to the closing date (`endAt`). match: candidate palms cycle beside a dashed
+// reference until one locks (`matchAt`). snap: photo mode, shutter (`shotAt`), an upload bar
+// (`uploadAt`). judge: scorecard rows fill (`rowsAt`), an ARBORIST badge (`badgeAt`).
+export type PalmScene = Base & {
+  type: 'palm';
+  step: string;
+  label: string;
+  mode: 'prize' | 'match' | 'snap' | 'judge';
+  title?: string;
+  sponsor?: string;
+  prize?: string;
+  startLabel?: string;
+  endLabel?: string;
+  endText?: string;
+  endAt?: number;
+  leftText?: string;
+  rightText?: string;
+  matchAt?: number;
+  modeText?: string;
+  shotAt?: number;
+  uploadAt?: number;
+  doneText?: string;
+  cardTitle?: string;
+  rows?: string[];
+  rowsAt?: number[];
+  badgeAt?: number;
+  badgeText?: string;
+  chipText?: string;
   ar?: string;
 };
 

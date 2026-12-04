@@ -1,0 +1,416 @@
+{
+ "episode": 56,
+ "kind": "news",
+ "topic": "Turtle Beach's Palm Hunt (Dec 1-10): find the GTA 6 palm tree that best matches Turtle Beach's logo, capture it with photo mode or the console's screenshot tool, upload it to the contest site; entries are scored on trunk curvature, frond count and silhouette, and an arborist judges the winner of $25,000; Vice Beach and the Leonida Keys have the most palms",
+ "title": {
+  "en": "One GTA 6 palm tree pays $25,000 🌴",
+  "ar": "نخلة وحدة في GTA 6 تجيب 25 ألف دولار 🌴"
+ },
+ "summary": "One GTA 6 palm tree pays $25,000. It's Turtle Beach's Palm Hunt, and it runs until December 10th. Find the palm in Leonida that looks most like their logo, screenshot it and upload it to the contest site. It's scored on trunk curve, frond count and silhouette, and an arborist picks the winner. Try Vice Beach or the Leonida Keys: they're packed with palms.",
+ "summary_ar": "نخلة وحدة في GTA 6 تجيب 25 ألف دولار. هذي مسابقة Palm Hunt من Turtle Beach، وتستمر لين 10 ديسمبر. دوّر النخلة في ليونيدا اللي تشبه شعارهم، صوّرها وارفعها على موقع المسابقة. التقييم على انحناء الجذع وعدد السعف والشكل العام، وخبير أشجار يختار الفايز. جرّب فايس بيتش أو جزر ليونيدا كيز: مليانة نخل.",
+ "keywords": [
+  "GTA6",
+  "GTA6News",
+  "PalmHunt",
+  "TurtleBeach",
+  "GTA6PhotoMode",
+  "GTAVI",
+  "Leonida",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 8,
+  "payoff": 9,
+  "retention": 8,
+  "fresh": 10,
+  "visual": 7,
+  "confidence": 9,
+  "score": 8.45
+ },
+ "sources": [
+  "https://www.gtaboom.com/turtle-beach-will-pay-25000-for-the-right-gta-6-palm-tree-7dad",
+  "https://www.notebookcheck.net/Turtle-Beach-GTA-6-map-contest-awards-25-000-for-spotting-a-Leonida-palm-tree.1463483.0.html"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7b/clip_01M7VRW5RA71X4HP9C6P4KQ7KT/playlist.m3u8",
+     "channel": "paymoneywubby",
+     "start": 0.0,
+     "dur": 4.5,
+     "x": 700
+    }
+   ]
+  },
+  "prize": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7b/clip_01M7VRW5RA71X4HP9C6P4KQ7KT/playlist.m3u8",
+     "channel": "paymoneywubby",
+     "start": 27.0,
+     "dur": 4.4,
+     "x": 900
+    }
+   ]
+  },
+  "match": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 158.0,
+     "dur": 4.0,
+     "x": 500
+    }
+   ]
+  },
+  "snap": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7b/clip_01M7VRW5RA71X4HP9C6P4KQ7KT/playlist.m3u8",
+     "channel": "paymoneywubby",
+     "start": 5.0,
+     "dur": 3.0,
+     "x": 700
+    }
+   ]
+  },
+  "judge": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 99.0,
+     "dur": 5.8,
+     "x": 1000
+    }
+   ]
+  },
+  "where": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 9.0,
+     "dur": 3.5,
+     "x": 900
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/09/clip_01M7Q6529T4FAM3XK3FBXA5MJY/playlist.m3u8",
+     "channel": "eray",
+     "start": 55.0,
+     "dur": 4.3,
+     "x": 420
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "money",
+  "bpm": 116,
+  "seed": 533,
+  "drop": 4.36,
+  "break": 12.62,
+  "back": 19.3,
+  "outro": 24.68
+ },
+ "reel": {
+  "series": "MONEY FILE",
+  "episode": 56,
+  "duration": 28.9,
+  "musicVolume": 0.42,
+  "style": "leonida-bodycam",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 4.36,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "warm",
+     "dim": 0.4,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "REAL CASH",
+    "kicker": "ONE GTA 6 PALM TREE PAYS",
+    "title": [
+     "$25,000"
+    ],
+    "color": "gold",
+    "ar": "نخلة وحدة في GTA 6 تجيب 25 ألف دولار"
+   },
+   {
+    "type": "palm",
+    "from": 4.36,
+    "to": 8.7,
+    "broll": {
+     "src": "prize",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "01",
+    "label": "THE CONTEST",
+    "mode": "prize",
+    "sponsor": "TURTLE BEACH",
+    "title": "PALM HUNT",
+    "prize": "$25,000",
+    "startLabel": "DEC 1 –",
+    "endLabel": "ENDS",
+    "endText": "DEC 10",
+    "endAt": 3.1,
+    "ar": "مسابقة بالم هانت من تيرتل بيتش… لين 10 ديسمبر"
+   },
+   {
+    "type": "palm",
+    "from": 8.7,
+    "to": 12.62,
+    "broll": {
+     "src": "match",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "02",
+    "label": "FIND THE PALM",
+    "mode": "match",
+    "leftText": "THE LOGO",
+    "rightText": "YOUR PALM",
+    "matchAt": 2.85,
+    "chipText": "CLOSEST MATCH",
+    "ar": "دوّر النخلة اللي تشبه شعارهم"
+   },
+   {
+    "type": "palm",
+    "from": 12.62,
+    "to": 15.54,
+    "broll": {
+     "src": "snap",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "03",
+    "label": "SCREENSHOT",
+    "mode": "snap",
+    "modeText": "PHOTO MODE",
+    "shotAt": 0.1,
+    "uploadAt": 0.95,
+    "doneText": "UPLOADED ✓",
+    "ar": "صوّرها وارفعها على موقع المسابقة"
+   },
+   {
+    "type": "palm",
+    "from": 15.54,
+    "to": 21.26,
+    "broll": {
+     "src": "judge",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "04",
+    "label": "THE JUDGING",
+    "mode": "judge",
+    "cardTitle": "SCORECARD",
+    "rows": [
+     "TRUNK CURVE",
+     "FROND COUNT",
+     "SILHOUETTE"
+    ],
+    "rowsAt": [
+     0.7,
+     1.92,
+     2.62
+    ],
+    "badgeAt": 3.76,
+    "badgeText": "ARBORIST",
+    "chipText": "PICKS THE WINNER",
+    "ar": "الجذع والسعف والشكل… وخبير أشجار يختار الفايز"
+   },
+   {
+    "type": "location",
+    "from": 21.26,
+    "to": 24.68,
+    "style": "radar",
+    "broll": {
+     "src": "where",
+     "grade": "warm",
+     "dim": 0.3,
+     "zoom": [
+      1.02,
+      1.1
+     ]
+    },
+    "step": "05",
+    "label": "WHERE TO LOOK",
+    "place": "VICE BEACH",
+    "target": "LEONIDA KEYS",
+    "direction": "PALMS",
+    "region": "PACKED WITH PALMS",
+    "ar": "جرّب فايس بيتش أو الكيز"
+   },
+   {
+    "type": "cta",
+    "from": 24.68,
+    "to": 28.9,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "warm",
+     "dim": 0.25
+    },
+    "line1": "A new GTA 6 secret",
+    "line2": "every day",
+    "button": "FOLLOW @GTA6FIED",
+    "ar": "تابعنا… كل يوم سر جديد في GTA 6",
+    "next": "NEXT GAME · TOMORROW"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.5
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.35
+   },
+   {
+    "src": "cash.wav",
+    "at": 2.54,
+    "volume": 0.6
+   },
+   {
+    "src": "impact.wav",
+    "at": 2.6,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 4.3,
+    "volume": 0.45
+   },
+   {
+    "src": "ping.wav",
+    "at": 4.5,
+    "volume": 0.3
+   },
+   {
+    "src": "ping.wav",
+    "at": 7.46,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 8.64,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 9.1,
+    "volume": 0.25
+   },
+   {
+    "src": "tick.wav",
+    "at": 9.56,
+    "volume": 0.25
+   },
+   {
+    "src": "tick.wav",
+    "at": 10.03,
+    "volume": 0.25
+   },
+   {
+    "src": "tick.wav",
+    "at": 10.5,
+    "volume": 0.25
+   },
+   {
+    "src": "ping.wav",
+    "at": 11.55,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 12.56,
+    "volume": 0.45
+   },
+   {
+    "src": "impact.wav",
+    "at": 12.7,
+    "volume": 0.5
+   },
+   {
+    "src": "scan.wav",
+    "at": 13.6,
+    "volume": 0.3
+   },
+   {
+    "src": "ping.wav",
+    "at": 14.4,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 15.48,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 16.24,
+    "volume": 0.3
+   },
+   {
+    "src": "tick.wav",
+    "at": 17.46,
+    "volume": 0.3
+   },
+   {
+    "src": "tick.wav",
+    "at": 18.16,
+    "volume": 0.3
+   },
+   {
+    "src": "impact.wav",
+    "at": 19.3,
+    "volume": 0.6
+   },
+   {
+    "src": "trophy.wav",
+    "at": 19.6,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 21.2,
+    "volume": 0.45
+   },
+   {
+    "src": "ping.wav",
+    "at": 21.6,
+    "volume": 0.3
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 24.62,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 24.7,
+    "volume": 0.5
+   }
+  ]
+ }
+}
