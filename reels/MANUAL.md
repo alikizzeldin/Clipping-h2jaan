@@ -41,7 +41,7 @@ differences:
    git fetch -q origin ccr-cceae731-x5d03t && git merge -q --no-edit origin/ccr-cceae731-x5d03t
    git push origin HEAD:ccr-cceae731-x5d03t
    ```
-   Then start the workflow `reel.yml` (GitHub tools, repo
+   Then start the workflow `reel.yml` (`gh api`, see step 0 of the playbook; repo
    `alikizzeldin/Clipping-h2jaan`, ref `ccr-cceae731-x5d03t`) once per folder,
    with input `episode` = the folder name. They render side by side (about 8
    minutes) and add themselves to `state/manual.json`, which the dashboard

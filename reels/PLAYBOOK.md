@@ -26,6 +26,21 @@ export HF_HUB_DISABLE_XET=1
 
 Then re-read this file from disk: it may have changed since your last wake-up.
 
+### GitHub from here: the `gh` command
+
+The built-in GitHub tools were retired. Use `gh api` (REST) for everything below
+(GraphQL and `gh pr` / `gh run` style commands are refused):
+
+```bash
+R=repos/alikizzeldin/Clipping-h2jaan
+# start a workflow (reel.yml with an episode; voice.yml the same way)
+gh api -X POST $R/actions/workflows/reel.yml/dispatches -f ref=ccr-cceae731-x5d03t -f "inputs[episode]=NNN-slug"
+# the latest runs of a workflow: id, title, status, result
+gh api "$R/actions/workflows/reel.yml/runs?per_page=5" --jq '.workflow_runs[] | "\(.id) \(.display_title) \(.status) \(.conclusion)"'
+# the log of a run (its job's last lines)
+J=$(gh api $R/actions/runs/RUN_ID/jobs --jq '.jobs[0].id'); gh api $R/actions/jobs/$J/logs | tail -80
+```
+
 ## 1. Post what is already made
 
 Every folder in `reels/episodes/` is one reel. A reel is published when
@@ -41,8 +56,8 @@ If one of your folders is not published yet:
   workflow for it (step 8), write `{"queued_at": "<now ISO>"}` there, commit,
   push, and stop for this wake-up.
 - If it was queued over 2 hours ago and still is not published, read that
-  workflow run's log (GitHub tools: list the runs of `reel.yml`, then the job
-  log), fix the cause in the plan if it is the plan's fault, and start it once
+  workflow run's log (`gh api`, see step 0: list the runs of `reel.yml`, then
+  the job log), fix the cause in the plan if it is the plan's fault, and start it once
   more. If it fails twice, write `"failed": "<reason>"` in status.json, skip it,
   and carry on with a new reel.
 
@@ -59,7 +74,7 @@ python -m clipper youtube-slots     # free now? when does Buffer's next day star
 Older reels marked `"status": "youtube_pending"` (001 and 002) still wait for
 YouTube: while a slot is free, start the workflow for the OLDEST of them (it
 then posts to YouTube only), wait until that run has finished (check with the
-GitHub tools every 2 minutes), pull, and check `youtube-slots` again. One at a
+`gh api` every 2 minutes), pull, and check `youtube-slots` again. One at a
 time. Then make this wake-up's new reel either way.
 
 ## 2. Find what players want right now
@@ -348,9 +363,9 @@ Commit only the plan folder's small files (plan.json, script.txt, voice.mp3,
 alignment.json, any .png) and, on a new look's day, its code, fonts and textures —
 never rendered video or audio. The workflow renders from the pushed branch, so the
 look must be pushed before the workflow starts. Then start the
-workflow with the GitHub tools: run workflow `reel.yml` in
+workflow with `gh api` (step 0): workflow `reel.yml` in
 `alikizzeldin/Clipping-h2jaan` on ref `ccr-cceae731-x5d03t` with input
-`episode` = the folder name. Record `queued_at` in the folder's `status.json`.
+`episode` = the folder name, then check it appears in the latest runs. Record `queued_at` in the folder's `status.json`.
 
 ## 9. Report
 
