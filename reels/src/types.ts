@@ -961,7 +961,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene | TunnelScene | XmasScene | PalmScene | ShowroomScene | OutlawScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene | TunnelScene | XmasScene | PalmScene | ShowroomScene | OutlawScene | HeistScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1416,6 +1416,37 @@ export type OutlawScene = Base & {
   steps?: string[];
   stepsAt?: number[];
   dropAt?: number;
+  chipText?: string;
+  chipAt?: number;
+  ar?: string;
+};
+
+// A heist and its prep (times in seconds into the scene). save: a save slot fills and turns SAVED
+// (`savedAt`). cargo: crates of charges bouncing on a pickup bed with a counter. towers: three cell
+// towers blow up in turn (`blastsAt`), then a timer bar stretches (`timeAt`). vault: cash stacks
+// vanish one by one (`grabFrom`→`grabTo`) as a time bar drains. escape: a getaway truck's lights
+// pull in (`truckAt`), then a survivor card (`nameText`, `liveAt`).
+export type HeistScene = Base & {
+  type: 'heist';
+  step: string;
+  label: string;
+  mode: 'save' | 'cargo' | 'towers' | 'vault' | 'escape';
+  menuText?: string;
+  slotText?: string;
+  savedAt?: number;
+  count?: number;
+  countText?: string;
+  blastsAt?: number[];
+  timeAt?: number;
+  timerText?: string;
+  timeText?: string;
+  grabFrom?: number;
+  grabTo?: number;
+  truckAt?: number;
+  truckText?: string;
+  liveAt?: number;
+  liveLabel?: string;
+  nameText?: string;
   chipText?: string;
   chipAt?: number;
   ar?: string;

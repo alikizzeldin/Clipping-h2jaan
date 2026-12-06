@@ -68,6 +68,7 @@ import {Xmas} from './scenes/Xmas';
 import {Palm} from './scenes/Palm';
 import {Showroom} from './scenes/Showroom';
 import {Outlaw} from './scenes/Outlaw';
+import {Heist} from './scenes/Heist';
 import {Reel as ReelProps, Scene} from './types';
 import {FPS} from './theme';
 import {applyLook, look} from './looks/state';
@@ -159,6 +160,7 @@ const render = (s: Scene, words: ReelProps['words']) => {
     case 'palm': return <Palm s={s} />;
     case 'showroom': return <Showroom s={s} />;
     case 'outlaw': return <Outlaw s={s} />;
+    case 'heist': return <Heist s={s} />;
   }
 };
 

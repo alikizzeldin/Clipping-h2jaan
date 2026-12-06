@@ -3,6 +3,41 @@
  "entries": [
   {
    "date": "2026-12-06",
+   "episode": "059-cartel-heist",
+   "scene": "heist",
+   "variant": "save: a MANUAL SAVE menu, slot 2 fills to BEFORE THE HEIST and flips to SAVED ✓",
+   "new": true
+  },
+  {
+   "date": "2026-12-06",
+   "episode": "059-cartel-heist",
+   "scene": "heist",
+   "variant": "cargo: the back of a teal pickup at night with three CHARGE crates bouncing, a CHARGES 3/3 counter, road lines rushing; DON'T LOSE ONE chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-06",
+   "episode": "059-cartel-heist",
+   "scene": "heist",
+   "variant": "towers: a night skyline with three cell towers blowing up in turn with fireballs and shake, then a POLICE RESPONSE bar stretches with + TIME",
+   "new": true
+  },
+  {
+   "date": "2026-12-06",
+   "episode": "059-cartel-heist",
+   "scene": "heist",
+   "variant": "vault: a vault wall of 10 cash stacks vanishing one by one, STACKS n/10 and a draining TIME bar; VAULT EMPTY chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-06",
+   "episode": "059-cartel-heist",
+   "scene": "heist",
+   "variant": "escape: GETAWAY TRUCK headlights swell into frame, then a green PERFECT HEIST · NICOLE LIVES ✓ card",
+   "new": true
+  },
+  {
+   "date": "2026-12-06",
    "episode": "058-bonnie-clyde",
    "scene": "outlaw",
    "variant": "wanted: two sepia WANTED posters pinned to a plank wall, silhouettes in a beret and a fedora, MARTHA / LYLE in red; LEONIDA'S BONNIE & CLYDE chip",

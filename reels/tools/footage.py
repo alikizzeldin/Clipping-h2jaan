@@ -233,11 +233,22 @@ def _frames_index(judge):
         out = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", str(CACHE / meta["file"]), "-vf", "fps=1/2,scale=448:-2",
                               "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True).stdout
         ims, ats = [], []
-        for i, part in enumerate(out.split(b"\x89PNG")[1:]):
-            im = Image.open(io.BytesIO(b"\x89PNG" + part)).convert("RGB")
+        # The PNG signature can also turn up inside a frame's compressed data, which splits that
+        # frame in two: join pieces until they decode as one whole image.
+        buf, i = b"", 0
+        for part in out.split(b"\x89PNG")[1:]:
+            buf += b"\x89PNG" + part
+            try:
+                im = Image.open(io.BytesIO(buf))
+                im.load()
+                im = im.convert("RGB")
+            except Exception:
+                continue
+            buf = b""
             if _has_detail(im):
                 ims.append(im)
                 ats.append(i * 2.0)
+            i += 1
         for k in range(0, len(ims), 32):
             feats.append(judge._embed(ims[k:k + 32]))
         keys += [(cid, at) for at in ats]

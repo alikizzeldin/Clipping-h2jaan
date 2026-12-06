@@ -6303,5 +6303,131 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "wake_up": "18:41 UTC",
+  "ideas": [
+   {
+    "format": "DON'T MISS",
+    "idea": "The Cartel Heist's good ending: keep all charges in Company Property, blow all three cell towers in Hidden Charges, empty the vault before time runs out; Felipe brings the getaway truck and Nicole lives. Manual save first",
+    "demand": 9,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 7,
+    "visual": 8,
+    "confidence": 8,
+    "score": 8.15,
+    "chosen": true,
+    "why_not": "",
+    "sources": [
+     "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
+     "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
+    ],
+    "note": "Score 8.15 -0.5 (DON'T MISS x0.59) = 7.65. Left out the 55-second timer, the perfect-run safecracking theory, Monty/alligator, needing both characters, the 11 minutes and the 10 bundles count (one source each)."
+   },
+   {
+    "format": "GTA 6 NEWS",
+    "idea": "Modders force snow in Vice City (clips Dec 5)",
+    "demand": 9,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 9,
+    "visual": 10,
+    "confidence": 6,
+    "score": 8.25,
+    "chosen": false,
+    "why_not": "Only Pro-Gamer and Insider Gaming (no major outlet found); modded footage players cannot trigger and we have none",
+    "sources": [
+     "https://pro-gamer.gg/gta-6-hidden-snow-weather-vice-city-leonida-clips/",
+     "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "A Liberty City postcard in rack slot '107' (GTA 7 hint theory)",
+    "demand": 8,
+    "payoff": 6,
+    "retention": 7,
+    "fresh": 10,
+    "visual": 7,
+    "confidence": 9,
+    "score": 7.65,
+    "chosen": false,
+    "why_not": "7.65 -0.5 (EASTER EGG x0.75) = 7.15; speculative payoff",
+    "sources": [
+     "https://www.dexerto.com/gaming/gta-6-players-convinced-postcard-easter-egg-confirms-gta-7s-setting-3434279/",
+     "https://rockstarintel.com/first-potential-gta-7-liberty-city-hint-found-in-gta-vi/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "Mount Kalaga flag sets off fireworks",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 8,
+    "visual": 9,
+    "confidence": 7,
+    "score": 7.5,
+    "chosen": false,
+    "why_not": "7.5 -0.5 = 7.0; smaller guide sites",
+    "sources": [
+     "https://gamerpillar.com/gta-6-how-to-get-secret-fireworks-easter-egg/",
+     "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-secret-fireworks-easter-egg-mount-kalaga/"
+    ]
+   },
+   {
+    "format": "GTA 6 NEWS",
+    "idea": "Ocarina of Time retakes Metacritic #1 from GTA 6",
+    "demand": 8,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 9,
+    "visual": 5,
+    "confidence": 8,
+    "score": 7.4,
+    "chosen": false,
+    "why_not": "Weak visuals; date not confirmed under 48 h",
+    "sources": [
+     "https://pro-gamer.gg/zelda-ocarina-of-time-reclaims-no-1-highest-rated-game-ever-metacritic-gta-6/",
+     "https://tech4gamers.com/ocarina-of-time-gta-6-metacritic/"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Beat the story with zero kills (Focus marks lethal hits red)",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 6,
+    "confidence": 8,
+    "score": 7.4,
+    "chosen": false,
+    "why_not": "Both report one interview",
+    "sources": [
+     "https://beebom.com/gta-6-non-lethal-pacifist-run/",
+     "https://www.notebookcheck.net/GTA-6-can-be-beaten-in-a-way-no-previous-GTA-game-could.1465255.0.html"
+    ]
+   },
+   {
+    "format": "GTA 6 NEWS",
+    "idea": "The Music of GTA VI live at The Game Awards (Dec 10)",
+    "demand": 7,
+    "payoff": 4,
+    "retention": 5,
+    "fresh": 9,
+    "visual": 4,
+    "confidence": 9,
+    "score": 6.2,
+    "chosen": false,
+    "why_not": "Low payoff; better near Dec 10",
+    "sources": [
+     "https://www.ign.com/articles/the-game-awards-live-music-gta-6",
+     "https://insider-gaming.com/music-of-gta-6-live-game-awards/"
+    ]
+   }
+  ]
  }
 ]
