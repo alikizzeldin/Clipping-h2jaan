@@ -958,7 +958,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene | TunnelScene | XmasScene | PalmScene | ShowroomScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene | TunnelScene | XmasScene | PalmScene | ShowroomScene | OutlawScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1389,6 +1389,32 @@ export type ShowroomScene = Base & {
   chipText?: string;
   chipAt?: number;
   chip2Text?: string;
+  ar?: string;
+};
+
+// An outlaw couple's hideout (times in seconds into the scene). wanted: two WANTED posters (`names`).
+// shed: doors open on a rusty muscle car (`openAt`), a scrapbook clipping (`scrapAt`). trunk: the lid
+// lifts and a revolver rises (`openAt`, `itemText`). cabin: a cross-section with a route from the
+// cellar hatch up the ladder to the fireplace (`steps`, `stepsAt`). pistol: a pistol drops down the
+// chimney (`dropAt`).
+export type OutlawScene = Base & {
+  type: 'outlaw';
+  step: string;
+  label: string;
+  mode: 'wanted' | 'shed' | 'trunk' | 'cabin' | 'pistol';
+  names?: string[];
+  subText?: string;
+  openAt?: number;
+  scrapAt?: number;
+  scrapTitle?: string;
+  scrapText?: string;
+  itemText?: string;
+  itemSub?: string;
+  steps?: string[];
+  stepsAt?: number[];
+  dropAt?: number;
+  chipText?: string;
+  chipAt?: number;
   ar?: string;
 };
 

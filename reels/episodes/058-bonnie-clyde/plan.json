@@ -1,0 +1,442 @@
+{
+ "episode": 58,
+ "kind": "secret",
+ "topic": "Bonnie & Clyde Easter egg: Martha & Lyle are Leonida's Bonnie & Clyde; in Bonanza (Lummox County) a shed holds Martha's beat-up Declasse Vamos and a scrapbook about the couple; Lyle's unique H&L revolver is in the trunk; in the cabin to the east, go in through the cellar hatch, up the ladder and inspect the fireplace for Martha's unique 1922 Pistol; a plaque honours the officers they shot",
+ "title": {
+  "en": "GTA 6 hid Bonnie & Clyde's guns 🔫",
+  "ar": "GTA 6 خبّت مسدسات بوني وكلايد 🔫"
+ },
+ "summary": "GTA 6 hid Bonnie and Clyde's guns. Here they're called Martha and Lyle. Go to Bonanza in Lummox County and open the shed: inside is Martha's beat-up Vamos and a scrapbook about the couple. Pop the trunk for Lyle's unique revolver. Then drive east to the cabin: in through the cellar, up the ladder, check the fireplace, and Martha's 1922 Pistol drops out.",
+ "summary_ar": "GTA 6 خبّت مسدسات بوني وكلايد، واسمهم في اللعبة مارثا ولايل. روح بونانزا في مقاطعة لوموكس وافتح المخزن: فيه سيارة مارثا الفامو المكسّرة ودفتر قصاصات عنهم. افتح الشنطة وخذ مسدس لايل الفريد. بعدها سوق شرق للكوخ: ادخل من القبو، اطلع السلم، وافحص المدفأة، ويطيح لك مسدس مارثا 1922.",
+ "keywords": [
+  "GTA6",
+  "GTA6Secrets",
+  "GTA6EasterEggs",
+  "BonnieAndClyde",
+  "GTA6Weapons",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 8,
+  "payoff": 9,
+  "retention": 8,
+  "fresh": 6,
+  "visual": 9,
+  "confidence": 9,
+  "score": 8.25
+ },
+ "sources": [
+  "https://gamerant.com/gta-6-bonnie-and-clyde-easter-egg-location/",
+  "https://www.thegamer.com/grand-theft-auto-6-bonnie-clyde-easter-egg-walkthrough/"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7b/clip_01M7VRW5RA71X4HP9C6P4KQ7KT/playlist.m3u8",
+     "channel": "paymoneywubby",
+     "start": 0.0,
+     "dur": 3.2,
+     "x": 700
+    }
+   ]
+  },
+  "wanted": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 12.6,
+     "dur": 2.4,
+     "x": 500
+    }
+   ]
+  },
+  "map": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 56.0,
+     "dur": 4.2,
+     "x": 1000
+    }
+   ]
+  },
+  "shed": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/09/clip_01M7Q6529T4FAM3XK3FBXA5MJY/playlist.m3u8",
+     "channel": "eray",
+     "start": 55.0,
+     "dur": 4.0,
+     "x": 420
+    }
+   ]
+  },
+  "trunk": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/93/clip_01M7RP0WZYS0W8VVWWZ4CR5M7B/playlist.m3u8",
+     "channel": "adinross",
+     "start": 14.0,
+     "dur": 2.9,
+     "x": 600
+    }
+   ]
+  },
+  "cabin": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7b/clip_01M7VRW5RA71X4HP9C6P4KQ7KT/playlist.m3u8",
+     "channel": "paymoneywubby",
+     "start": 5.0,
+     "dur": 5.5,
+     "x": 700
+    }
+   ]
+  },
+  "pistol": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/21/clip_01M7YDWGMPGGCFS07SZDEWD473/playlist.m3u8",
+     "channel": "8bit_rusherwow",
+     "start": 99.0,
+     "dur": 3.5,
+     "x": 1000
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M7XRSJ2ZSJY4HAQHF3M4EY55/playlist.m3u8",
+     "channel": "xqc",
+     "start": 13.0,
+     "dur": 4.4,
+     "x": 900
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "mystery",
+  "bpm": 92,
+  "seed": 547,
+  "drop": 3.0,
+  "break": 13.14,
+  "back": 21.2,
+  "outro": 24.5
+ },
+ "reel": {
+  "series": "SECRET FILE",
+  "episode": 58,
+  "duration": 28.8,
+  "musicVolume": 0.42,
+  "style": "leonida-prime-time",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 3.0,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "warm",
+     "dim": 0.4,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "EASTER EGG",
+    "kicker": "GTA 6 HID BONNIE & CLYDE'S",
+    "title": [
+     "GUNS"
+    ],
+    "color": "gold",
+    "ar": "GTA 6 خبّت مسدسات بوني وكلايد"
+   },
+   {
+    "type": "outlaw",
+    "from": 3.0,
+    "to": 5.26,
+    "broll": {
+     "src": "wanted",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "01",
+    "label": "THE OUTLAWS",
+    "mode": "wanted",
+    "names": [
+     "MARTHA",
+     "LYLE"
+    ],
+    "subText": "DEAD OR ALIVE",
+    "chipText": "LEONIDA'S BONNIE & CLYDE",
+    "chipAt": 1.2,
+    "ar": "اسمهم هنا مارثا ولايل"
+   },
+   {
+    "type": "location",
+    "from": 5.26,
+    "to": 9.26,
+    "style": "paper",
+    "broll": {
+     "src": "map",
+     "grade": "warm",
+     "dim": 0.3,
+     "zoom": [
+      1.02,
+      1.1
+     ]
+    },
+    "step": "02",
+    "label": "BONANZA",
+    "place": "LUMMOX COUNTY",
+    "target": "BONANZA",
+    "direction": "THE SHED",
+    "region": "LUMMOX COUNTY",
+    "ar": "بونانزا في مقاطعة لوموكس… افتح المخزن"
+   },
+   {
+    "type": "outlaw",
+    "from": 9.26,
+    "to": 13.14,
+    "broll": {
+     "src": "shed",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "03",
+    "label": "THE SHED",
+    "mode": "shed",
+    "openAt": 0.06,
+    "scrapAt": 2.4,
+    "scrapTitle": "SCRAPBOOK",
+    "scrapText": "THE BANDIT COUPLE",
+    "chipText": "MARTHA'S VAMOS",
+    "ar": "سيارة مارثا ودفتر قصاصات عنهم"
+   },
+   {
+    "type": "outlaw",
+    "from": 13.14,
+    "to": 15.9,
+    "broll": {
+     "src": "trunk",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "04",
+    "label": "THE TRUNK",
+    "mode": "trunk",
+    "openAt": 0.2,
+    "itemText": "LYLE'S H&L REVOLVER",
+    "itemSub": "UNIQUE WEAPON",
+    "ar": "افتح الشنطة… مسدس لايل الفريد"
+   },
+   {
+    "type": "outlaw",
+    "from": 15.9,
+    "to": 21.2,
+    "broll": {
+     "src": "cabin",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "05",
+    "label": "THE CABIN",
+    "mode": "cabin",
+    "chipText": "DRIVE EAST",
+    "chipAt": 0.5,
+    "steps": [
+     "CELLAR",
+     "LADDER",
+     "FIREPLACE"
+    ],
+    "stepsAt": [
+     2.52,
+     3.3,
+     4.18
+    ],
+    "ar": "من القبو… السلم… للمدفأة"
+   },
+   {
+    "type": "outlaw",
+    "from": 21.2,
+    "to": 24.5,
+    "broll": {
+     "src": "pistol",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "06",
+    "label": "THE FIREPLACE",
+    "mode": "pistol",
+    "dropAt": 2.2,
+    "itemText": "MARTHA'S 1922 PISTOL",
+    "itemSub": "UNIQUE WEAPON",
+    "ar": "ويطيح مسدس مارثا 1922"
+   },
+   {
+    "type": "cta",
+    "from": 24.5,
+    "to": 28.8,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "warm",
+     "dim": 0.25
+    },
+    "line1": "A new GTA 6 secret",
+    "line2": "every day",
+    "button": "FOLLOW @GTA6FIED",
+    "ar": "تابعنا… كل يوم سر جديد في GTA 6",
+    "next": "NEXT GAME · TOMORROW"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.5
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 1.68,
+    "volume": 0.55
+   },
+   {
+    "src": "impact.wav",
+    "at": 2.14,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 2.94,
+    "volume": 0.45
+   },
+   {
+    "src": "impact.wav",
+    "at": 3.14,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 3.4,
+    "volume": 0.5
+   },
+   {
+    "src": "ping.wav",
+    "at": 4.2,
+    "volume": 0.3
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 5.2,
+    "volume": 0.45
+   },
+   {
+    "src": "ping.wav",
+    "at": 5.6,
+    "volume": 0.3
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 9.2,
+    "volume": 0.45
+   },
+   {
+    "src": "scan.wav",
+    "at": 9.32,
+    "volume": 0.3
+   },
+   {
+    "src": "ping.wav",
+    "at": 11.66,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 13.08,
+    "volume": 0.45
+   },
+   {
+    "src": "impact.wav",
+    "at": 13.5,
+    "volume": 0.45
+   },
+   {
+    "src": "trophy.wav",
+    "at": 13.9,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 15.84,
+    "volume": 0.45
+   },
+   {
+    "src": "ping.wav",
+    "at": 16.44,
+    "volume": 0.3
+   },
+   {
+    "src": "tick.wav",
+    "at": 18.42,
+    "volume": 0.35
+   },
+   {
+    "src": "tick.wav",
+    "at": 19.2,
+    "volume": 0.35
+   },
+   {
+    "src": "tick.wav",
+    "at": 20.08,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 21.14,
+    "volume": 0.45
+   },
+   {
+    "src": "riser.wav",
+    "at": 22.4,
+    "volume": 0.3
+   },
+   {
+    "src": "impact.wav",
+    "at": 23.7,
+    "volume": 0.7
+   },
+   {
+    "src": "trophy.wav",
+    "at": 23.9,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 24.44,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 24.52,
+    "volume": 0.5
+   }
+  ]
+ }
+}

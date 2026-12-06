@@ -2,6 +2,48 @@
  "about": "One entry per scene that uses a variant or a new design. Studios read it to avoid repeating a variant used by either of the last two episodes with that scene (PLAYBOOK step 6¾).",
  "entries": [
   {
+   "date": "2026-12-06",
+   "episode": "058-bonnie-clyde",
+   "scene": "outlaw",
+   "variant": "wanted: two sepia WANTED posters pinned to a plank wall, silhouettes in a beret and a fedora, MARTHA / LYLE in red; LEONIDA'S BONNIE & CLYDE chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-06",
+   "episode": "058-bonnie-clyde",
+   "scene": "location",
+   "variant": "paper",
+   "new": false
+  },
+  {
+   "date": "2026-12-06",
+   "episode": "058-bonnie-clyde",
+   "scene": "outlaw",
+   "variant": "shed: wooden barn doors swing open on a rusty muscle car in a dusty beam of light, a SCRAPBOOK clipping slides in; MARTHA'S VAMOS chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-06",
+   "episode": "058-bonnie-clyde",
+   "scene": "outlaw",
+   "variant": "trunk: the back of the rusty car, the boot glows and a revolver rises out of it; UNIQUE WEAPON · LYLE'S H&L REVOLVER card",
+   "new": true
+  },
+  {
+   "date": "2026-12-06",
+   "episode": "058-bonnie-clyde",
+   "scene": "outlaw",
+   "variant": "cabin: a cabin in cross-section (plank room, stone fireplace, cellar, ladder, outside hatch); a dashed yellow route runs hatch → cellar → ladder → fireplace with numbered labels; DRIVE EAST chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-06",
+   "episode": "058-bonnie-clyde",
+   "scene": "outlaw",
+   "variant": "pistol: a stone fireplace close up with embers; a pistol tumbles down the chimney, bounces with a soot puff; UNIQUE WEAPON · MARTHA'S 1922 PISTOL card",
+   "new": true
+  },
+  {
    "date": "2026-12-04",
    "episode": "057-banshee-showroom",
    "scene": "showroom",

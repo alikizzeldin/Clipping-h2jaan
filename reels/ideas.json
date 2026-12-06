@@ -6126,5 +6126,182 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "wake_up": "12:41 UTC (run at 14:10 after the paused subscription)",
+  "ideas": [
+   {
+    "format": "secret",
+    "idea": "Bonnie & Clyde nod: Martha & Lyle's shed in Bonanza (Lummox County) holds Martha's beat-up Vamos and a scrapbook; Lyle's unique H&L revolver in the trunk; in the cabin to the east (cellar hatch, ladder, fireplace) Martha's unique 1922 Pistol drops out",
+    "demand": 8,
+    "payoff": 9,
+    "retention": 8,
+    "fresh": 6,
+    "visual": 9,
+    "confidence": 9,
+    "score": 8.25,
+    "chosen": true,
+    "why_not": "",
+    "sources": [
+     "https://gamerant.com/gta-6-bonnie-and-clyde-easter-egg-location/",
+     "https://www.thegamer.com/grand-theft-auto-6-bonnie-clyde-easter-egg-walkthrough/"
+    ],
+    "note": "Both read in full. Left out the '74 model year, registering the car loses its name, the rev-the-engine tip, the collector card and the couple escaping (one source each)."
+   },
+   {
+    "format": "news",
+    "idea": "Modders force snow in Vice City (modded footage; GTA Online gets festive snow every December)",
+    "demand": 9,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 9,
+    "visual": 10,
+    "confidence": 8,
+    "score": 8.55,
+    "chosen": false,
+    "why_not": "Modded footage players cannot trigger; no footage of it here",
+    "sources": [
+     "https://pro-gamer.gg/gta-6-hidden-snow-weather-vice-city-leonida-clips/",
+     "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "The Cartel Heist's hidden good ending: empty the vault in time and Felipe brings the truck, Nicole survives; Hidden Charges on all three cell towers buys time",
+    "demand": 9,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 7,
+    "visual": 8,
+    "confidence": 8,
+    "score": 8.15,
+    "chosen": false,
+    "why_not": "Next wake-up; needs a careful, spoiler-light script",
+    "sources": [
+     "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
+     "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "A modder loaded the Street Trash III minigame map: a detailed Liberty City-like city",
+    "demand": 8,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 8,
+    "visual": 9,
+    "confidence": 9,
+    "score": 7.85,
+    "chosen": false,
+    "why_not": "Mod / boundary break; pair with the postcard later",
+    "sources": [
+     "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see/"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "A Liberty City postcard in rack slot '107' at a Chapter 2 motel (GTA 7 hint theory)",
+    "demand": 8,
+    "payoff": 6,
+    "retention": 7,
+    "fresh": 10,
+    "visual": 7,
+    "confidence": 9,
+    "score": 7.65,
+    "chosen": false,
+    "why_not": "Speculative payoff",
+    "sources": [
+     "https://www.dexerto.com/gaming/gta-6-players-convinced-postcard-easter-egg-confirms-gta-7s-setting-3434279/",
+     "https://rockstarintel.com/first-potential-gta-7-liberty-city-hint-found-in-gta-vi/"
+    ]
+   },
+   {
+    "format": "news",
+    "idea": "Carly Rae Jepsen plays her own Run Away With Me mission",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 9,
+    "visual": 8,
+    "confidence": 9,
+    "score": 7.6,
+    "chosen": false,
+    "why_not": "Needs her clip",
+    "sources": [
+     "https://gameinformer.com/2026/12/04/grand-theft-auto-vi-watch-carly-rae-jepsen-play-through-the-amazing-run-away-with-me",
+     "https://www.dexerto.com/gta/carly-rae-jepsen-plays-gta-6-after-game-sends-her-2015-song-back-up-the-charts-3434229/"
+    ]
+   },
+   {
+    "format": "secret",
+    "idea": "Mount Kalaga flag: take a hiker's flag to the summit eagle spot for fireworks",
+    "demand": 7,
+    "payoff": 7,
+    "retention": 8,
+    "fresh": 8,
+    "visual": 9,
+    "confidence": 7,
+    "score": 7.5,
+    "chosen": false,
+    "why_not": "Smaller guide sites; keep as backup",
+    "sources": [
+     "https://gamerpillar.com/gta-6-how-to-get-secret-fireworks-easter-egg/",
+     "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-secret-fireworks-easter-egg-mount-kalaga/"
+    ]
+   },
+   {
+    "format": "news",
+    "idea": "Ocarina of Time retakes Metacritic #1 from GTA 6 on hidden decimals",
+    "demand": 8,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 9,
+    "visual": 5,
+    "confidence": 8,
+    "score": 7.4,
+    "chosen": false,
+    "why_not": "Weak visuals",
+    "sources": [
+     "https://pro-gamer.gg/zelda-ocarina-of-time-reclaims-no-1-highest-rated-game-ever-metacritic-gta-6/",
+     "https://tech4gamers.com/ocarina-of-time-gta-6-metacritic/"
+    ]
+   },
+   {
+    "format": "trick",
+    "idea": "A player beat the story with zero kills",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 7,
+    "fresh": 6,
+    "visual": 6,
+    "confidence": 8,
+    "score": 7.4,
+    "chosen": false,
+    "why_not": "Both report one interview; older",
+    "sources": [
+     "https://beebom.com/gta-6-non-lethal-pacifist-run/",
+     "https://www.notebookcheck.net/GTA-6-can-be-beaten-in-a-way-no-previous-GTA-game-could.1465255.0.html"
+    ]
+   },
+   {
+    "format": "news",
+    "idea": "The Music of GTA VI live at The Game Awards (Dec 10)",
+    "demand": 7,
+    "payoff": 4,
+    "retention": 5,
+    "fresh": 9,
+    "visual": 4,
+    "confidence": 9,
+    "score": 6.2,
+    "chosen": false,
+    "why_not": "Low payoff now; maybe on Dec 10",
+    "sources": [
+     "https://www.ign.com/articles/the-game-awards-live-music-gta-6",
+     "https://insider-gaming.com/music-of-gta-6-live-game-awards/"
+    ]
+   }
+  ]
  }
 ]
