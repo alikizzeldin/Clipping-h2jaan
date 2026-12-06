@@ -1,6 +1,6 @@
 {
  "version": 1,
- "metrics_checked_at": "2026-12-05T17:54:29+00:00",
+ "metrics_checked_at": "2026-12-06T15:09:36+00:00",
  "published": {
   "auto_138529992_1794999955": {
    "video_id": "6afd8ac727a97c2bc6371f9c",
@@ -1949,7 +1949,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgPu4R8zSO5/",
-   "views": 1107,
+   "views": 1108,
    "likes": 33,
    "comments": 1
   },
@@ -1976,7 +1976,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgQZx-dAQUY/",
-   "views": 1006,
+   "views": 1007,
    "likes": 14,
    "comments": 0
   },
@@ -2157,7 +2157,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgU5YEdOQdS/",
-   "views": 1127,
+   "views": 1134,
    "likes": 17,
    "comments": 0
   },
@@ -2208,7 +2208,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgV95KhNyIQ/",
-   "views": 1058,
+   "views": 1057,
    "likes": 24,
    "comments": 0
   },
@@ -2285,7 +2285,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgYGepIzoLM/",
-   "views": 1041,
+   "views": 1044,
    "likes": 5,
    "comments": 0
   },
@@ -2364,7 +2364,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgaB8wZPH9l/",
-   "views": 1017,
+   "views": 1019,
    "likes": 10,
    "comments": 0
   },
@@ -2415,7 +2415,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgbGKXGxSZY/",
-   "views": 1030,
+   "views": 1033,
    "likes": 10,
    "comments": 0
   },
@@ -2442,7 +2442,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgcMj_-zIGf/",
-   "views": 1045,
+   "views": 1048,
    "likes": 13,
    "comments": 0
   },
@@ -2493,7 +2493,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgdRTFyp792/",
-   "views": 1036,
+   "views": 1039,
    "likes": 12,
    "comments": 0
   },
@@ -2545,8 +2545,8 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgexThiJFD6/",
-   "views": 958,
-   "likes": 8,
+   "views": 1002,
+   "likes": 9,
    "comments": 0
   },
   "reel_053": {
@@ -2596,8 +2596,8 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/Dgf5RYNTb1o/",
-   "views": 947,
-   "likes": 12,
+   "views": 1004,
+   "likes": 13,
    "comments": 0
   },
   "reel_055": {
@@ -2623,8 +2623,8 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DggP8O2RFdF/",
-   "views": 861,
-   "likes": 13,
+   "views": 1031,
+   "likes": 15,
    "comments": 0
   },
   "reel_056": {
@@ -2678,7 +2678,7 @@
   "reel_058": {
    "video_id": "6b1572356f7991d6c555f1a1",
    "via": "buffer",
-   "link": "",
+   "link": "https://www.youtube.com/shorts/srzJ06Kb4Dg",
    "title": "GTA 6 hid Bonnie & Clyde's guns 🔫 | GTA 6 خبّت مسدسات بوني وكلايد 🔫 #shorts",
    "channel": "gta6fied",
    "source": "reel",
@@ -2694,7 +2694,13 @@
    "hook": "reel",
    "instagram": "6b157238b4760ec00e8a87af",
    "instagram_at": "2026-12-06T14:33:38+00:00",
-   "instagram_title": "GTA 6 hid Bonnie & Clyde's guns 🔫"
+   "instagram_title": "GTA 6 hid Bonnie & Clyde's guns 🔫",
+   "status": "sent",
+   "instagram_status": "sent",
+   "instagram_link": "https://www.instagram.com/reel/DgnFBLYPgM-/",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
   }
  },
  "skipped": {
