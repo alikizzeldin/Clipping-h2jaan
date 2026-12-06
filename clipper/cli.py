@@ -205,6 +205,7 @@ def _study(settings: Settings, state: State, client: Buffer, activity: Activity,
         if clip_id:
             link = values.pop("link", "")
             state.update(clip_id, **values, **({"link": link, "status": "sent"} if link else {}))
+    _instagram_numbers(settings, state, client, organization, now)
     update_history(settings.beside_state("history.json"), state.published, now)
 
     learned_path = settings.beside_state("learned.json")
@@ -218,6 +219,49 @@ def _study(settings: Settings, state: State, client: Buffer, activity: Activity,
         if rule["id"] not in known:
             activity.add("learned", f"Learned: {rule['text'][0].lower()}{rule['text'][1:]}")
     log.info("studied %d measured clips, %d rules", result["measured_clips"], len(result["rules"]))
+
+
+def _instagram_numbers(settings: Settings, state: State, client: Buffer, organization: str, now: datetime) -> None:
+    """Instagram's numbers for every reel (views, reach, watch time, shares, saves),
+    and the "what worked" summary the Reels studio reads (state/insights.json)."""
+    from . import insights
+
+    channel = settings.publish.instagram_channel_id
+    if channel:
+        try:
+            found = insights.apply_instagram(state.published, client.post_metrics(organization, channel))
+            log.info("Instagram numbers read for %d posts", found)
+        except BufferError as exc:
+            log.warning("could not read Instagram's numbers: %s", exc)
+    data, _ = insights.build_report(state.published, Path("reels/episodes"), now)
+    path = Path(settings.beside_state("insights.json"))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def cmd_insights(settings: Settings, args: argparse.Namespace) -> int:
+    """What worked: every reel's Instagram and YouTube numbers next to what it was."""
+    from . import insights
+
+    state = State(settings.state_path)
+    now = datetime.now(timezone.utc)
+    if args.fetch:
+        key = os.environ.get("BUFFER_API_KEY", "")
+        if not key:
+            log.error("--fetch needs BUFFER_API_KEY (it is read in the insights workflow)")
+            return 2
+        client = Buffer(key, settings.publish.buffer_channel_id)
+        state.metrics_checked_at = ""  # read now, whatever the daily timer says
+        _study(settings, state, client, Activity(settings.beside_state("activity.json")), now)
+        state.save()
+    data, text = insights.build_report(state.published, Path("reels/episodes"), now)
+    if args.out:
+        Path(args.out).write_text(text, encoding="utf-8")
+    if args.json:
+        print(json.dumps({k: v for k, v in data.items() if k != "rows"}, indent=1, ensure_ascii=False))
+    else:
+        _summary([text])
+    return 0
 
 
 def cmd_run(settings: Settings, args: argparse.Namespace) -> int:
@@ -917,6 +961,10 @@ def main(argv: list[str] | None = None) -> int:
     p_reel.add_argument("--keep", action="store_true", help="keep the rendered video after publishing")
 
     sub.add_parser("youtube-slots", help="how many YouTube posts Buffer still takes today")
+    p_ins = sub.add_parser("insights", help="what worked: each reel's Instagram and YouTube numbers")
+    p_ins.add_argument("--fetch", action="store_true", help="read fresh numbers from Buffer first (needs BUFFER_API_KEY)")
+    p_ins.add_argument("--out", help="also write the report (Markdown) to this file")
+    p_ins.add_argument("--json", action="store_true", help="print the summary as JSON instead")
 
     p_notify = sub.add_parser("notify", help="send a message to your Discord or Telegram")
     p_notify.add_argument("message")
@@ -951,6 +999,8 @@ def main(argv: list[str] | None = None) -> int:
         return cmd_reel(settings, args)
     if args.command == "youtube-slots":
         return cmd_youtube_slots(settings)
+    if args.command == "insights":
+        return cmd_insights(settings, args)
     if args.command == "run" and args.dry_run:
         args.keep = True
     return cmd_discover(settings, args) if args.command == "discover" else cmd_run(settings, args)

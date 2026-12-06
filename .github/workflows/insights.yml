@@ -1,0 +1,59 @@
+name: Insights
+run-name: What worked (Instagram and YouTube numbers per reel)
+
+# Reads every reel's numbers from Buffer (Instagram: views, reach, watch time,
+# likes, comments, shares, saves; YouTube: views, likes, comments), saves them
+# in the publish history and state/insights.json, and shows the "what worked"
+# report in the run's summary. The clip runs also do this once a day; this
+# workflow is for a fresh read on demand (the Reels studio can start it).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: insights
+  cancel-in-progress: false
+
+jobs:
+  insights:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY || secrets.BUFFER }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -q -r requirements.txt
+
+      - name: Read the numbers
+        run: python -m clipper insights --fetch
+
+      - name: Save them
+        run: |
+          if [ -z "$(git status --porcelain state)" ]; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ours="$RUNNER_TEMP/ours"
+          rm -rf "$ours" && mkdir -p "$ours" && cp -r state "$ours"/
+          for attempt in 1 2 3 4; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git reset -q --hard "origin/$GITHUB_REF_NAME"
+            python -m clipper merge-state "$ours"
+            git add state
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Insights: Instagram and YouTube numbers per reel"
+            if git push -q origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+            echo "Someone saved meanwhile (try $attempt); merging again."
+            sleep $((attempt * 5))
+          done
+          exit 1

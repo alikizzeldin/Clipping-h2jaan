@@ -41,6 +41,14 @@ query Metrics($input: PostsInput!) {
   }
 }"""
 
+_POSTS = """
+query Posts($input: PostsInput!, $after: String) {
+  posts(first: 50, after: $after, input: $input) {
+    edges { node { id externalLink sentAt metricsUpdatedAt metrics { type value } } }
+    pageInfo { endCursor hasNextPage }
+  }
+}"""
+
 _ORGS = "query Orgs { account { organizations { id name } } }"
 
 _CHANNELS = """
@@ -177,6 +185,34 @@ class Buffer:
                 "comments": int(values.get("comments", 0) or 0),
                 "link": str(node.get("externalLink") or ""),
             }
+        return found
+
+    def post_metrics(self, organization_id: str, channel_id: str, limit: int = 200) -> dict[str, dict[str, Any]]:
+        """Every metric Buffer has for a channel's latest sent posts (all of them,
+        e.g. Instagram's watch time, shares and saves), by Buffer post id, 50 per
+        request. Posts the network has not reported on yet are left out."""
+        found: dict[str, dict[str, Any]] = {}
+        after = None
+        while len(found) < limit:
+            data = self._gql(_POSTS, {"after": after, "input": {
+                "organizationId": organization_id,
+                "filter": {"status": ["sent"], "channelIds": [channel_id]},
+            }})
+            page = data.get("posts") or {}
+            for edge in page.get("edges") or []:
+                node = edge.get("node") or {}
+                if not node.get("metricsUpdatedAt") or node.get("metrics") is None:
+                    continue
+                found[str(node.get("id"))] = {
+                    "metrics": {m.get("type"): m.get("value") for m in node.get("metrics") or []},
+                    "link": str(node.get("externalLink") or ""),
+                    "sent_at": str(node.get("sentAt") or ""),
+                    "updated_at": str(node.get("metricsUpdatedAt") or ""),
+                }
+            info = page.get("pageInfo") or {}
+            if not info.get("hasNextPage") or not info.get("endCursor"):
+                break
+            after = info["endCursor"]
         return found
 
     def channels(self) -> list[dict[str, Any]]:

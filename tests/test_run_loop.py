@@ -278,6 +278,9 @@ def test_the_first_clips_of_the_day_also_go_to_instagram(world, tmp_path, monkey
         def metrics(self, organization):
             return {}
 
+        def post_metrics(self, organization, channel):
+            return {}
+
     class Both(FakePublisher):
         last_url = "https://host/clip.mp4"
 
