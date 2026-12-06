@@ -108,6 +108,20 @@ def _episode_folder(episodes: Path, number: int) -> Path | None:
     return hits[0] if hits else None
 
 
+def _voice_of(folder: Path) -> str:
+    """Which narrator: voice.json says so; older episodes are told apart by their
+    timings file (ElevenLabs gives letters, Kokoro's come from Whisper as words)."""
+    try:
+        return str(json.loads((folder / "voice.json").read_text(encoding="utf-8")).get("engine") or "")
+    except (OSError, ValueError):
+        pass
+    try:
+        timing = json.loads((folder / "alignment.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return ""
+    return "elevenlabs" if "characters" in timing else "kokoro" if "words" in timing else ""
+
+
 def reel_rows(published: dict[str, dict], episodes: Path) -> list[dict[str, Any]]:
     """One row per published reel: what it was and how it did."""
     rows = []
@@ -126,6 +140,7 @@ def reel_rows(published: dict[str, dict], episodes: Path) -> list[dict[str, Any]
                 script = (folder / "script.txt").read_text(encoding="utf-8")
             except OSError:
                 script = ""
+        voice = _voice_of(folder) if folder else ""
         lines = [l.strip() for l in script.splitlines() if l.strip()]
         hook = lines[0] if lines else ""
         reel = plan.get("reel") or {}
@@ -143,6 +158,7 @@ def reel_rows(published: dict[str, dict], episodes: Path) -> list[dict[str, Any]
             "series": reel.get("series") or "",
             "kind": plan.get("kind") or "",
             "look": reel.get("style") or "",
+            "voice": voice,
             "hook": hook,
             "hook_words": len(hook.split()),
             "hook_shape": hook_shape(hook),
@@ -240,8 +256,8 @@ def summarize(rows: list[dict], now: datetime | None = None) -> dict[str, Any]:
         "weeks": [{"week": w, "reels": len(m), "ig_views": _median(r["ig_views"] for r in m),
                    "watched_pct": _median(r["watched_pct"] for r in m)} for w, m in sorted(weeks.items())],
         "by": {field: compare(rows, field, "ig_views")
-               for field in ("series", "hook_shape", "length", "slot", "look")},
-        "watch_by": {field: compare(rows, field, "watched_pct") for field in ("series", "hook_shape", "length")},
+               for field in ("voice", "series", "hook_shape", "length", "slot", "look")},
+        "watch_by": {field: compare(rows, field, "watched_pct") for field in ("voice", "series", "hook_shape", "length")},
         "yt_by": {field: compare(rows, field, "yt_views") for field in ("series", "hook_shape", "length", "slot")},
         "experiments": experiments(rows),
         "top": sorted(measured, key=lambda r: r["ig_views"], reverse=True)[:5],
@@ -270,7 +286,7 @@ def markdown(summary: dict[str, Any], rows: list[dict]) -> str:
         out += ["## By week", "", "| Week | Reels | Median IG views | Watched % |", "|---|---|---|---|"]
         out += [f"| {w['week']} | {w['reels']} | {w['ig_views']} | {w['watched_pct']} |" for w in summary["weeks"]]
         out.append("")
-    names = {"series": "Format", "hook_shape": "Hook shape", "length": "Length", "slot": "Posting time", "look": "Look"}
+    names = {"voice": "Narrator", "series": "Format", "hook_shape": "Hook shape", "length": "Length", "slot": "Posting time", "look": "Look"}
     for field, groups in summary["by"].items():
         shown = [g for g in groups if g["reels"] >= MIN_GROUP]
         if not shown:
@@ -323,3 +339,56 @@ def build_report(published: dict[str, dict], episodes: Path, now: datetime | Non
     rows = reel_rows(published, episodes)
     summary = summarize(rows, now)
     return {**summary, "rows": rows}, markdown(summary, rows)
+
+
+# --- experiments --------------------------------------------------------------
+
+def next_arms(rows: list[dict], config: dict) -> dict[str, Any]:
+    """For each active experiment: the arm the next reel should take (the one with
+    the fewest reels so far), each arm's results, and a verdict once every arm has
+    enough measured reels."""
+    need = int(config.get("decide_after", 5))
+    margin = float(config.get("win_margin", 1.15))
+    out: dict[str, Any] = {"use": {}, "experiments": []}
+    for exp in config.get("active") or []:
+        name, arms = exp["name"], list((exp.get("arms") or {}).keys())
+        if not arms:
+            continue
+        stats = []
+        for arm in arms:
+            members = [r for r in rows if (r.get("experiment") or {}).get(name) == arm]
+            measured = [r for r in members if r["ig_measured"]]
+            stats.append({"arm": arm, "reels": len(members), "measured": len(measured),
+                          "ig_views": _median(r["ig_views"] for r in measured),
+                          "watched_pct": _median(r["watched_pct"] for r in measured)})
+        pick = min(stats, key=lambda a: (a["reels"], arms.index(a["arm"])))
+        out["use"][name] = pick["arm"]
+        verdict = f"collecting: needs {need} measured reels per arm"
+        if all(a["measured"] >= need for a in stats):
+            ranked = sorted(stats, key=lambda a: a["ig_views"] or 0, reverse=True)
+            best, second = ranked[0], ranked[1] if len(ranked) > 1 else None
+            beats = second is None or (best["ig_views"] or 0) >= margin * (second["ig_views"] or 0)
+            holds = all((best["watched_pct"] or 0) >= (a["watched_pct"] or 0) - 2 for a in stats)
+            if beats and holds:
+                verdict = f"DECIDED: {best['arm']} wins ({best['ig_views']} median views vs {second['ig_views'] if second else '-'})"
+            elif all(a["measured"] >= 2 * need for a in stats):
+                verdict = f"NO CLEAR WINNER after {2 * need} each: keep the simplest arm and move on"
+            else:
+                verdict = "no clear winner yet: keep collecting"
+        out["experiments"].append({"name": name, "question": exp.get("question", ""), "arms": stats, "verdict": verdict})
+    return out
+
+
+def next_text(plan: dict[str, Any], config: dict) -> str:
+    lines = ["# Experiments: what the next reel takes", "",
+             "Put this in plan.json: \"experiment\": " + json.dumps(plan["use"]), ""]
+    for exp in plan["experiments"]:
+        lines.append(f"## {exp['name']}: {exp['question']}")
+        lines.append(f"Next reel: **{plan['use'][exp['name']]}** · {exp['verdict']}")
+        for a in exp["arms"]:
+            how = ((next(e for e in config["active"] if e["name"] == exp["name"]).get("arms") or {}).get(a["arm"]) or "")
+            lines.append(f"- {a['arm']}: {a['reels']} reels ({a['measured']} measured) · median views {a['ig_views']} · "
+                         f"watched {a['watched_pct']}% — {how}")
+        lines.append("")
+    return "\n".join(lines).rstrip() + "\n"
+

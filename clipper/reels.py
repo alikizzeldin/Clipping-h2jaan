@@ -392,7 +392,9 @@ def metadata(plan: dict, keywords: list[str]) -> dict:
         lines.append("Checked against: " + ", ".join(re.sub(r"^https?://(www\.)?", "", s).split("/")[0] for s in plan["sources"][:4]))
     lines += ["", "New GTA 6 secret every day. Follow for more!", "", " ".join(tags + ["#shorts"])]
     description = "\n".join(lines)[:4900]
-    caption = "\n".join([f"{en} | {ar}" if ar else en, "", plan.get("summary", ""), "",
+    # Optional lines right under the title (e.g. "Save this for later 📌" and a question for the comments).
+    extra = [str(line) for line in plan.get("caption_lines") or [] if str(line).strip()]
+    caption = "\n".join([f"{en} | {ar}" if ar else en, *extra, "", plan.get("summary", ""), "",
                          "Follow for a new GTA 6 secret every day 🔥", "", " ".join(tags)])[:2200]
     return {"title": title, "description": description, "caption": caption, "tags": [t.lstrip("#") for t in tags],
             "clean_title": en, "hook": "reel"}

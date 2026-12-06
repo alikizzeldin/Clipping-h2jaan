@@ -1,0 +1,55 @@
+{
+ "about": "The studio's running tests. Every reel takes one arm of each ACTIVE experiment (python -m clipper insights --next says which: the arm with the fewest reels so far) and records it in plan.json as \"experiment\": {name: arm}. Buffer measures each reel about a day after it is posted. When every arm has at least decide_after measured reels, `insights --next` names the winner if its median Instagram views beat every other arm by win_margin and its watched % is not lower; the studio then moves the experiment to \"decided\" (with the numbers), follows the winning rule from then on, and starts the first experiment in \"queue\". If no arm wins after 2 x decide_after reels each, keep the simplest arm and move on. Invent new experiments for the queue when it runs low: one clear question each, 2–3 arms that are easy to make.",
+ "decide_after": 5,
+ "win_margin": 1.15,
+ "active": [
+  {
+   "name": "ending",
+   "question": "Which last line makes people rewatch, comment and share?",
+   "since": "2026-12-06",
+   "arms": {
+    "follow": "The usual last line: \"Follow for a new GTA 6 secret every day.\"",
+    "question": "The last line asks something viewers answer in one or two words, tied to the topic (\"Would you keep the guns or sell them? 👇\"). The follow line moves into the caption's first line.",
+    "loop": "No call to action: the last line runs straight back into the hook so the reel replays seamlessly (\"…and that's how GTA 6 hid…\" → hook). The follow line moves into the caption."
+   }
+  },
+  {
+   "name": "structure",
+   "question": "Which story shape keeps people to the end?",
+   "since": "2026-12-06",
+   "arms": {
+    "steps": "The usual walkthrough: hook, then step 01, 02, 03…, the payoff last.",
+    "payoff_first": "Show the reward or the twist within the first 3 seconds (the item, the money, the reveal on screen), then \"here's how\": fast steps, and a last bonus detail at the end.",
+    "countdown": "Three quick items building to the best one (#3, #2, #1): one secret per item, 6–8 seconds each, the best saved for last."
+   }
+  }
+ ],
+ "queue": [
+  {
+   "name": "length",
+   "question": "Do shorter reels get watched more and pushed further?",
+   "arms": {
+    "short": "45–55 words, about 18–20 seconds spoken.",
+    "standard": "60–80 words, about 25–28 seconds spoken."
+   }
+  },
+  {
+   "name": "hook_text",
+   "question": "Which on-screen hook stops the scroll best?",
+   "arms": {
+    "claim": "A bold claim in 3–5 big words (\"GTA 6 HID A UFO\").",
+    "number": "A number leads (\"$25,000 FROM ONE TREE\", \"3 GUNS NOBODY FOUND\").",
+    "you": "Speaks to the viewer (\"YOU MISSED THIS\", \"DON'T SELL THIS CAR\")."
+   }
+  },
+  {
+   "name": "caption",
+   "question": "Does a caption with a question and a save prompt raise shares and saves?",
+   "arms": {
+    "plain": "The usual caption.",
+    "save_prompt": "First line: the hook. Second line: \"Save this for later 📌\" plus a one-line question for the comments."
+   }
+  }
+ ],
+ "decided": []
+}

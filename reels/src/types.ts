@@ -22,6 +22,9 @@ export type HookScene = Base & {
   ar?: string;
   ufo?: boolean;
   counter?: {from: number; to: number; at: number}; // a balance that drains (money hooks)
+  // How the hook opens. "instant" (default): the whole hook, full size, from frame 0.
+  // "karaoke": each big word appears only when the narrator says it (the older style).
+  open?: 'instant' | 'karaoke';
 };
 export type LocationScene = Base & {
   type: 'location';

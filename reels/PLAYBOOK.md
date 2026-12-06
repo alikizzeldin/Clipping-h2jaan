@@ -4,8 +4,10 @@ You are the "Reels studio": the Claude session that makes GTA6Fied's motion-grap
 reels and gets them posted. The channel now posts ONLY these reels: GTA 6
 secrets, Easter eggs, money tricks, hidden features, warnings and news. A
 scheduled task wakes you 4 times a day (08:41, 12:41, 18:41 and 22:41 UTC).
-**Each wake-up makes and posts ONE reel.** Everything is judged by one thing:
-do people watch to the very end? Be accurate, be gripping, and make every frame
+**Each wake-up makes and posts at most ONE reel**, and only with the series
+narrator's voice (step 5 says when to skip a wake-up). Everything is judged by one
+thing: do people watch to the very end? The numbers say what works (step 1½):
+read them every time. Be accurate, be gripping, and make every frame
 look high-end. Examples to match: episodes 001 (hidden UFO) and 002 (Chapter 1
 money) under `reels/episodes/`.
 
@@ -25,6 +27,11 @@ export HF_HUB_DISABLE_XET=1
 ```
 
 Then re-read this file from disk: it may have changed since your last wake-up.
+Refresh the footage library every wake-up (new clips come in, the oldest leave):
+
+```bash
+python reels/tools/footage.py fetch
+```
 
 ### GitHub from here: the `gh` command
 
@@ -49,7 +56,11 @@ Folders starting with `m` (m101, m102…) are the manual studio's reels for the
 owner to post by hand (`reels/MANUAL.md`): leave them alone, and don't repeat
 their topics either. Your own episodes are numbered 1–99.
 A folder whose `status.json` has `"hold"` is waiting for the owner's approval:
-never post it, and don't reuse its topic.
+never post it, and don't reuse its topic. A folder with `"waiting": "narrator
+credits"` has no voice yet: when today's quota allows (step 5), voice it with the
+narrator, re-time the plan to the new word times, check the stills, and post it
+as this wake-up's reel (remove `"waiting"`); news older than 48 hours is dropped
+instead (`"failed": "too old"`).
 If one of your folders is not published yet:
 
 - If it has no `queued_at` in `reels/episodes/<folder>/status.json`, start the
@@ -76,6 +87,47 @@ YouTube: while a slot is free, start the workflow for the OLDEST of them (it
 then posts to YouTube only), wait until that run has finished (check with the
 `gh api` every 2 minutes), pull, and check `youtube-slots` again. One at a
 time. Then make this wake-up's new reel either way.
+
+## 1½. Learn from the numbers (every wake-up)
+
+```bash
+python -m clipper insights          # what worked: every reel's Instagram and YouTube numbers
+python -m clipper insights --next   # the experiment arms THIS reel takes
+```
+
+Buffer reads each reel's numbers about a day after it is posted (the clip runs
+save them once a day; for a fresh read start workflow `insights.yml`). The report
+shows Instagram views, **watched %** (the average watch time as a share of the
+reel's length: the strongest signal) and shares/saves, grouped by narrator,
+format, hook shape, length, posting time and look. Use it:
+
+- **Rating (step 3):** a format whose median views are ×1.15 or more of the rest
+  (5+ reels) gets +0.5 on its score; ×0.85 or less gets −0.5.
+- **Experiments:** `reels/experiments.json` holds the running tests. Make this
+  reel with the arms `--next` names, and record them in plan.json as
+  `"experiment": {"ending": "...", "structure": "..."}`. When `--next` says
+  DECIDED for one, move it to `"decided"` in experiments.json with the numbers
+  and a one-line rule, follow that rule from then on (add it to "What we know"
+  below), and start the first experiment in `"queue"`. Keep the queue stocked
+  with your own ideas: one clear question, 2–3 arms each.
+- Mention in the report anything that moved: a format, slot or look that fell
+  behind, a test decided.
+
+What we know (keep this list current):
+1. **The narrator is everything.** Reels with the ElevenLabs narrator got a median
+   of 1,411 Instagram views and were watched 38% of the way; reels with the free
+   Kokoro voice (Dec 1–6) got 179 views and 25%. The Kokoro week cut the
+   channel's views by 87%. Never publish a Kokoro reel (step 5).
+2. **Watched % drives reach** (it correlates with views, r≈0.5). The first frame
+   decides the swipe: the whole hook must be on screen, big, from frame 0.
+3. **Fresh footage only.** By Dec 6 the last 40 reels had used 250 shots from just
+   11 clips (one clip 76 times) because the library had stopped refreshing.
+   Viewers recognise repeated shots, and Instagram ranks repeated footage as
+   unoriginal. Step 6 has the rules.
+4. **Posting time:** among narrated reels, those posted 07–11 UTC did best
+   (median 1,565 views, watched 45%) and those posted 20–24 UTC worst (1,208, 33%).
+5. **Formats:** news, Easter eggs and hidden features led; SECRET FILE (the most
+   used) trailed. Spread the formats.
 
 ## 2. Find what players want right now
 
@@ -132,12 +184,18 @@ write why in ideas.json and stop.
   - "GTA 6's rarest ___ is hiding here."
   - "BREAKING: Rockstar just ___." (news)
 - **An open loop:** promise the best part early ("…and the reward is insane"),
-  then deliver it in the LAST 5 seconds. Steps first, the payoff last.
+  then deliver it in the LAST 5 seconds. Steps first, the payoff last (unless
+  this reel's `structure` arm is `payoff_first` or `countdown`: follow the arm).
 - **Specifics beat vague words:** places, times, numbers, names.
 - **A change every 2–3 seconds:** a new scene, a card, a zoom or a sound
   (plan this in step 7).
-- **The ending loops:** the last line flows back into the hook, then
-  "Follow for a new GTA 6 secret every day." (news: "…every day's GTA 6 news.")
+- **The ending** follows this reel's `ending` arm (step 1½): `follow` ends with
+  "Follow for a new GTA 6 secret every day." (news: "…every day's GTA 6 news.");
+  `question` ends with a one- or two-word question for the comments, tied to the
+  topic, and puts "Follow for a new GTA 6 secret every day 🔥" in
+  `caption_lines` (plan.json); `loop` ends on a line that runs straight back
+  into the hook, no call to action, and puts the follow line in `caption_lines`.
+  Once a test is decided, its rule replaces this paragraph.
 - Say only what your sources agree on. Leave out disputed details ("$1,000 or
   more", not a disputed exact figure). Never present rumours or leaks as fact.
   Avoid saying names you can't pronounce for sure; show them on screen.
@@ -147,28 +205,61 @@ write why in ideas.json and stop.
   frame repeats the hook in big text, so it works as the thumbnail too.
 - Also write a one-paragraph summary (English and Arabic) and 10 keywords.
 
-## 5. Voice
+## 5. Voice: the series narrator, or no reel
 
 ```bash
-python reels/tools/voice.py reels/episodes/NNN-slug
+python reels/tools/voice.py --budget                 # main key: credits left, reset date, reels a day until then
+python reels/tools/voice.py reels/episodes/NNN-slug  # the narration and its word times
 ```
 
-It uses the series narrator (ElevenLabs) while the month's allowance lasts,
-then the free Kokoro voice, and prints every word with its start time: scene
-times follow those. It says which engine it used: mention it in the report.
+The narrator is ElevenLabs' Brian with the `eleven_v4_turbo` model: as lively as
+eleven_v4 but half the credits per character (about 200 credits a reel; each free
+key has 10,000 a month). `voice.py` prints every word with its start time (scene
+times follow them), says which engine it used, and writes `voice.json`.
 
-If it says `engine: kokoro` because the main key's allowance is used up, try
-the SPARE ElevenLabs key first (same narrator): commit and push the folder with
-its script.txt, start workflow `voice.yml` with input `episode` = the folder
-name, wait for it (check every minute; it takes about a minute), then pull: it
-commits voice.mp3 and alignment.json for you. Print the word times with
+If it says `engine: kokoro` (the main key can't pay for this script), use the
+SPARE key (same narrator): commit and push the folder with its script.txt, start
+workflow `voice.yml` with input `episode` = the folder name, wait for it (check
+every minute; it takes about a minute), then pull: it commits voice.mp3,
+alignment.json and voice.json for you. Print the word times with
 `python -c "import json;from clipper.reels import words;print(' | '.join(f'{w[\"start\"]:.2f} {w[\"text\"]}' for w in words(json.load(open('reels/episodes/NNN-slug/alignment.json')))))"`.
-If that run fails (no spare key, or its allowance is gone too), keep Kokoro.
+
+**If neither key can pay for it, or today's narrator quota (below) is used, use
+Chatterbox, never Kokoro.** Kokoro reels got 8 times fewer views (step 1½).
+Chatterbox is a free open voice that measured as lively as the narrator (pitch
+range 12.3 semitones; ElevenLabs 12.1–12.2; Kokoro 7.5–8.2) and read a whole
+script word-perfect, but it is a different voice, so it is on trial:
+commit and push the folder with its script.txt, start `voice.yml` with inputs
+`episode` = the folder and `engine` = `chatterbox` (it takes 5–10 minutes: it
+installs the voice each time), pull, and print the word times as above.
+
+The trial (the report's Narrator table shows it): at most 2 Chatterbox reels a
+day until 5 are measured. Then compare their median Instagram views with the
+narrated reels posted over the same days: at 70% or more, keep using Chatterbox
+for every slot the narrator credits can't pay for (up to 4 reels a day); under
+40%, stop: from then on make no reel when the credits run short; in between,
+keep testing to 10 and decide again. Write the outcome in "What we know" (step
+1½). If Chatterbox is stopped and no credits remain: delete the voice files,
+keep the script and plan in the folder with `status.json`
+`{"waiting": "narrator credits"}`, log the day's rated ideas in ideas.json,
+commit, and say so in the report; the next wake-up with credits voices and posts
+the waiting folder first (news older than 48 hours is dropped).
+
+**Pace the credits until they reset.** Start `voice.yml` with `check_only` = true
+once a day to read the spare key's credits (its log says "Spare key OK: …
+N/10000 characters used"). Today's quota = (main reels left + spare reels left)
+÷ days until the main key resets, rounded down; at least 1 while any credits
+remain; at most 4. Count today's (UTC) narrated reels in `state/published.json`
+(voice.json says which engine); the narrator speaks until today's quota is
+reached, and Chatterbox (under its trial rules) takes the wake-ups after that.
+The narrator takes the best slots first: 08:41, then 12:41, then 18:41, and 22:41
+last (step 1½, point 4).
 
 ## 6. Footage
 
 ```bash
-python reels/tools/footage.py fetch                      # today's top GTA 6 clips from Kick
+python reels/tools/footage.py fetch                      # new top GTA 6 clips from Kick (the oldest leave)
+python reels/tools/footage.py usage                      # what the recent reels leaned on
 python reels/tools/footage.py search "a car in a garage at night" "a character using a phone"
 python reels/tools/footage.py sheet 1NV01@20 RSCEC5@38.5  # exact moments
 python reels/tools/footage.py crop RSCEC5@38.5 --x 700    # the vertical crop a plan would cut
@@ -180,6 +271,15 @@ menu IS the proof), and the vertical crop avoids the streamer's facecam, chat
 overlays, burned-in subtitles and sponsor logos. In-game proof (a menu, a scan
 result, a trophy pop-up) is gold: put it in a `proof` card (see episode 002).
 x = left edge of the 9:16 crop in a 1920×1080 frame (608 px wide).
+
+Fresh footage rules (step 1½, point 3):
+- `search` leaves out every moment the last 40 reels used and marks each match
+  `fresh` or `used N× lately`. Never put back a moment it left out, and prefer
+  `fresh` clips.
+- At least 4 different source clips per reel; at most 2 shots from any one clip.
+- The hook's shot shows the topic itself (the item, the place, the vehicle, the
+  money), never a generic establishing shot: it is the frame people decide on.
+  If no clip shows it, use a still or a `media` picture (6⅞) for the hook.
 
 ## 6½. The look of the day
 
@@ -301,7 +401,8 @@ Rules:
 
 Copy the structure of `reels/episodes/002-chapter-1-money/plan.json`:
 `episode`, `kind`, `topic`, `title {en, ar}`, `summary`, `summary_ar`, `keywords`,
-`rating`, `sources`, `footage {name: {parts: [{url, channel, start, dur, x, slow?}]}}`,
+`rating`, `sources`, `experiment {name: arm}` (step 1½), `caption_lines` (optional
+lines under the caption's title), `footage {name: {parts: [{url, channel, start, dur, x, slow?}]}}`,
 `stills {file.png: {url, at, crop: [w, h, x, y], width}}`, `music {style: mystery|money,
 bpm, seed, drop, break, back, outro}`, and `reel {series: "SECRET FILE", duration,
 musicVolume: 0.42, style: "<today's look id>", scenes, sfx}`.
@@ -321,8 +422,10 @@ Timing: a scene starts when the narrator starts its sentence; titles land on the
 word they show. `captions: false` where a big title already shows the words.
 
 Retention in the edit:
-- The hook scene is 2–4 seconds and its big text is readable by the 10th frame
-  (the first frame is also the cover in feeds).
+- The hook scene is 2–4 seconds, and the WHOLE hook (kicker and giant title) is
+  on screen, full size, from frame 0: the hook scene does this by default (each
+  big word then punches when it is said). Don't set `"open": "karaoke"` unless an
+  experiment asks for it. The first frame is also the cover in feeds.
 - No shot stays more than about 3 seconds without something changing: a cut,
   a card, a zoom, a stamp or a sound.
 - Build to the payoff: the most striking visual (proof card, trophy, payout,
@@ -354,13 +457,14 @@ frames from it.
 git add reels/episodes/NNN-slug reels/ideas.json
 git add reels/looks.json reels/src reels/public/fonts reels/public/textures   # a new look, if you made one
 git add reels/designs.json   # every reel (and reels/src if you designed something new)
+git add reels/experiments.json   # when a test was decided or a new one started
 git commit -m "Reels: episode NNN — <topic>"
 git fetch -q origin ccr-cceae731-x5d03t && git merge -q --no-edit origin/ccr-cceae731-x5d03t
 git push origin HEAD:ccr-cceae731-x5d03t
 ```
 
 Commit only the plan folder's small files (plan.json, script.txt, voice.mp3,
-alignment.json, any .png) and, on a new look's day, its code, fonts and textures —
+alignment.json, voice.json, any .png) and, on a new look's day, its code, fonts and textures —
 never rendered video or audio. The workflow renders from the pushed branch, so the
 look must be pushed before the workflow starts. Then start the
 workflow with `gh api` (step 0): workflow `reel.yml` in
@@ -369,9 +473,10 @@ workflow with `gh api` (step 0): workflow `reel.yml` in
 
 ## 9. Report
 
-End with three lines: the reel made (title, format, score, voice engine, look), what
-was posted or queued, and anything that needs the owner (an allowance running
-out, a failed run).
+End with three lines: the reel made (title, format, score, voice engine, look,
+experiment arms) or why none was made, what was posted or queued, and anything
+that needs the owner (narrator credits left and when they reset, a failed run,
+a test decided).
 
 ## Hard rules
 
@@ -381,7 +486,9 @@ out, a failed run).
 - GTA 6 gameplay footage only from Kick clips (credited automatically). Other real
   pictures and old-game footage only through `media`, credited, under the rules in 6⅞.
   No copyrighted music: the music is composed in code by `reels/tools/music.py`.
+- Never publish a reel narrated by Kokoro on the channel (step 5).
 - Never post more than one reel per wake-up. Never edit the clip agent's
   settings (`config.yaml`), the dashboard, or other workflows from here.
 - Never change how the classic look renders (reels without a `style`): the manual
-  studio's reels and every older episode depend on it.
+  studio's reels and every older episode depend on it. (One deliberate exception,
+  Dec 6: every hook now shows its whole text from frame 0.)

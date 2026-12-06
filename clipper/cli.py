@@ -255,6 +255,11 @@ def cmd_insights(settings: Settings, args: argparse.Namespace) -> int:
         _study(settings, state, client, Activity(settings.beside_state("activity.json")), now)
         state.save()
     data, text = insights.build_report(state.published, Path("reels/episodes"), now)
+    if args.next:
+        config = _read_json(Path("reels/experiments.json"))
+        plan = insights.next_arms(data["rows"], config)
+        print(json.dumps(plan["use"]) if args.json else insights.next_text(plan, config))
+        return 0
     if args.out:
         Path(args.out).write_text(text, encoding="utf-8")
     if args.json:
@@ -965,6 +970,8 @@ def main(argv: list[str] | None = None) -> int:
     p_ins.add_argument("--fetch", action="store_true", help="read fresh numbers from Buffer first (needs BUFFER_API_KEY)")
     p_ins.add_argument("--out", help="also write the report (Markdown) to this file")
     p_ins.add_argument("--json", action="store_true", help="print the summary as JSON instead")
+    p_ins.add_argument("--next", action="store_true",
+                       help="the experiment arms the next reel takes (reels/experiments.json) and each test's verdict")
 
     p_notify = sub.add_parser("notify", help="send a message to your Discord or Telegram")
     p_notify.add_argument("message")

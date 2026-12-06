@@ -1,11 +1,12 @@
 name: Voice
-run-name: Voice ${{ inputs.episode }} (spare ElevenLabs key)
+run-name: Voice ${{ inputs.episode }} (${{ inputs.engine == 'chatterbox' && 'Chatterbox' || 'spare ElevenLabs key' }})
 
 # Speaks an episode's script.txt with the SPARE ElevenLabs key (repository
 # secret ELEVENLABS_SPARE_KEY) and commits voice.mp3 + alignment.json to the
 # episode folder. The Reels studio starts it when this month's allowance on
 # the main key (the one the Claude environment sends) is used up — see step 5
-# of reels/PLAYBOOK.md.
+# of reels/PLAYBOOK.md. With engine "chatterbox" it speaks the script with the
+# free Chatterbox voice instead (too big to install in the studio itself).
 on:
   workflow_dispatch:
     inputs:
@@ -13,12 +14,20 @@ on:
         description: Episode folder under reels/episodes (e.g. 008-some-topic)
         required: true
         type: string
-      model:
-        description: ElevenLabs model (eleven_v4, or eleven_v3 for [emotion] tags)
+      engine:
+        description: elevenlabs (the spare key) or chatterbox (free open voice)
         type: string
-        default: eleven_v4
+        default: elevenlabs
+      model:
+        description: ElevenLabs model (eleven_v4_turbo costs half; eleven_v4; eleven_v3 for [emotion] tags)
+        type: string
+        default: eleven_v4_turbo
       check_only:
         description: Only check the spare key and its monthly allowance (speaks nothing)
+        type: boolean
+        default: false
+      preview:
+        description: Attach the voice to the run instead of committing it (to try a voice)
         type: boolean
         default: false
 
@@ -32,13 +41,14 @@ concurrency:
 jobs:
   voice:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     env:
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_SPARE_KEY }}
       EPISODE: ${{ inputs.episode }}
       MODEL: ${{ inputs.model }}
       BRANCH: ${{ github.ref_name }}
       CHECK_ONLY: ${{ inputs.check_only }}
+      ENGINE: ${{ inputs.engine }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -65,9 +75,12 @@ jobs:
         if: ${{ !inputs.check_only }}
         run: |
           case "$EPISODE" in */*|*..*|"") echo "Give the folder name only, e.g. 008-some-topic"; exit 1;; esac
-          case "$MODEL" in eleven_v4|eleven_v3|eleven_multilingual_v2) ;; *) echo "Unknown model $MODEL"; exit 1;; esac
+          case "$ENGINE" in elevenlabs|chatterbox) ;; *) echo "Unknown engine $ENGINE"; exit 1;; esac
+          case "$MODEL" in eleven_v4_turbo|eleven_v4|eleven_v3|eleven_multilingual_v2) ;; *) echo "Unknown model $MODEL"; exit 1;; esac
           test -f "reels/episodes/$EPISODE/script.txt" || { echo "No script at reels/episodes/$EPISODE"; exit 1; }
-          test -n "$ELEVENLABS_API_KEY" || { echo "Add the repository secret ELEVENLABS_SPARE_KEY first"; exit 1; }
+          if [ "$ENGINE" = elevenlabs ]; then
+            test -n "$ELEVENLABS_API_KEY" || { echo "Add the repository secret ELEVENLABS_SPARE_KEY first"; exit 1; }
+          fi
 
       - uses: actions/setup-python@v5
         if: ${{ !inputs.check_only }}
@@ -77,19 +90,37 @@ jobs:
 
       - name: Install
         if: ${{ !inputs.check_only }}
-        run: pip install -q -r requirements.txt
+        run: |
+          pip install -q -r requirements.txt
+          if [ "$ENGINE" = chatterbox ]; then
+            # CPU-only torch first (Chatterbox pins torch 2.6.0; the CUDA build would be gigabytes more)
+            pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+            pip install -q chatterbox-tts
+            command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          fi
 
       - name: Speak
         if: ${{ !inputs.check_only }}
-        run: python reels/tools/voice.py "reels/episodes/$EPISODE" --engine elevenlabs --model "$MODEL"
+        run: python reels/tools/voice.py "reels/episodes/$EPISODE" --engine "$ENGINE" --model "$MODEL"
+
+      - name: Attach the voice (preview)
+        if: ${{ !inputs.check_only && inputs.preview }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ inputs.episode }}-${{ inputs.engine }}
+          path: |
+            reels/episodes/${{ inputs.episode }}/voice.mp3
+            reels/episodes/${{ inputs.episode }}/alignment.json
+            reels/episodes/${{ inputs.episode }}/voice.json
+          retention-days: 5
 
       - name: Commit the voice
-        if: ${{ !inputs.check_only }}
+        if: ${{ !inputs.check_only && !inputs.preview }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "reels/episodes/$EPISODE/voice.mp3" "reels/episodes/$EPISODE/alignment.json"
-          git commit -q -m "Voice for $EPISODE (spare ElevenLabs key)" || { echo "Nothing changed"; exit 0; }
+          git add "reels/episodes/$EPISODE/voice.mp3" "reels/episodes/$EPISODE/alignment.json" "reels/episodes/$EPISODE/voice.json"
+          git commit -q -m "Voice for $EPISODE ($ENGINE)" || { echo "Nothing changed"; exit 0; }
           for i in 1 2 3 4; do
             git pull -q --rebase origin "$BRANCH" && git push -q origin "HEAD:$BRANCH" && exit 0
             sleep $((i * 5))
