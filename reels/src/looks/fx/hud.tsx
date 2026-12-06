@@ -389,5 +389,47 @@ export const BodycamHud: React.FC<HudProps> = ({series, episode}) => {
   );
 };
 
-export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud, filmstrip: FilmstripHud, postage: PostageHud, titleblock: TitleblockHud, bodycam: BodycamHud};
+// A game-show marquee: a blue sign ringed with chasing gold bulbs, the brand and the series on the
+// left, the episode as a big number on the right, and a row of prize lights that fill as it plays.
+export const MarqueeHud: React.FC<HudProps> = ({series, episode}) => {
+  const {frame, enter, progress} = useEnter();
+  const W = 1000;
+  const H = 150;
+  const bulbs: {x: number; y: number}[] = [];
+  const nx = 26;
+  const ny = 4;
+  for (let k = 0; k <= nx; k++) bulbs.push({x: (k / nx) * W, y: 0});
+  for (let k = 1; k < ny; k++) bulbs.push({x: W, y: (k / ny) * H});
+  for (let k = nx; k >= 0; k--) bulbs.push({x: (k / nx) * W, y: H});
+  for (let k = ny - 1; k > 0; k--) bulbs.push({x: 0, y: (k / ny) * H});
+  const step = Math.floor(frame / 3);
+  const lit = Math.round(progress * 10);
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none'}}>
+      <div style={{position: 'absolute', left: 40, top: 92, width: W, height: H, transform: `translateY(${(1 - enter) * -40}px)`, opacity: enter}}>
+        <div style={{position: 'absolute', inset: 0, borderRadius: 26, background: 'linear-gradient(180deg, #2a4bff, #0a1a8f)', border: '6px solid #FFC400',
+          boxShadow: '0 12px 30px rgba(0,0,0,0.45), inset 0 0 30px rgba(0,0,0,0.35)'}} />
+        {bulbs.map((b, k) => {
+          const on = (k + step) % 3 === 0;
+          return <div key={k} style={{position: 'absolute', left: b.x - 7, top: b.y - 7, width: 14, height: 14, borderRadius: 7,
+            background: on ? '#fff4b0' : '#8a6a00', boxShadow: on ? '0 0 12px #FFC400' : 'none'}} />;
+        })}
+        <div style={{position: 'absolute', left: 40, top: 22, fontFamily: F.brand, fontSize: 50, lineHeight: 1, color: '#FFC400', textShadow: '0 4px 0 #6b4a00', whiteSpace: 'nowrap'}}>GTA6FIED</div>
+        <div style={{position: 'absolute', left: 42, top: 84, fontFamily: F.mono, fontSize: 24, letterSpacing: 4, color: '#ffffff', whiteSpace: 'nowrap'}}>{`TONIGHT · ${series}`}</div>
+        <div style={{position: 'absolute', right: 40, top: 16, textAlign: 'right'}}>
+          <div style={{fontFamily: F.mono, fontSize: 20, letterSpacing: 4, color: '#bcd0ff'}}>EPISODE</div>
+          <div style={{fontFamily: F.brand, fontSize: 60, lineHeight: 1, color: '#ffffff'}}>{num(episode)}</div>
+        </div>
+        <div style={{position: 'absolute', left: 530, top: 98, display: 'flex', gap: 9}}>
+          {Array.from({length: 10}).map((_, k) => (
+            <div key={k} style={{width: 18, height: 18, transform: 'rotate(45deg)', background: k < lit ? '#FFC400' : 'rgba(255,255,255,0.25)',
+              boxShadow: k < lit ? '0 0 10px #FFC400' : 'none'}} />
+          ))}
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud, filmstrip: FilmstripHud, postage: PostageHud, titleblock: TitleblockHud, bodycam: BodycamHud, marquee: MarqueeHud};
 export const lookHud = () => HUDS[look().hud.style];

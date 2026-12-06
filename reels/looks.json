@@ -125,6 +125,18 @@
     "cuts: siren (a red glow sweeps in from one side and a blue one from the other, crossing at the cut with a quick red/blue strobe; direction alternates)",
     "finish: lens (a wide-angle body-camera lens: dark rounded corners, a faint red/blue rim fringe and a small exposure flicker)"
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "id": "leonida-prime-time",
+   "name": "Leonida Prime Time",
+   "mood": "Every secret as a TV game show: a marquee of chasing bulbs, puzzle-board letter tiles that flip as words are said, sweeping spotlights and red curtains on every cut.",
+   "new_code": [
+    "captions: tiles (a game-show puzzle board: each letter on its own tile; words not yet said wait as blank blue tiles, then flip over letter by letter as they are said, and the word being said glows gold)",
+    "hud: marquee (a blue game-show sign ringed with chasing gold bulbs, GTA6FIED and TONIGHT · <series> on the left, the episode number on the right, and ten prize diamonds that light up as the reel plays)",
+    "cuts: curtain (red velvet stage curtains with a gold hem and a scalloped valance swing shut from both sides at the cut, then part on the next scene)",
+    "finish: spotlight (two studio spotlight beams sweeping slowly across the frame from the top corners)"
+   ]
   }
  ],
  "ready": []

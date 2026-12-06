@@ -336,7 +336,29 @@ const Siren: React.FC<{f: number; n?: number}> = ({f, n = 0}) => {
   );
 };
 
-const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle, burn: Burn, postcard: Postcard, plotter: Plotter, siren: Siren};
+// Stage curtains: red velvet drapes with a gold hem swing shut from both sides at the cut, then
+// part again on the next scene.
+const Curtain: React.FC<{f: number; n?: number}> = ({f}) => {
+  if (f < -LEAD || f > 10) return null;
+  const close = f <= 0 ? interpolate(f, [-LEAD, 0], [0, 1], {...clamp, easing: (t) => 1 - Math.pow(1 - t, 2)}) : interpolate(f, [2, 10], [1, 0], {...clamp, easing: (t) => t * t});
+  const half = (side: 'l' | 'r') => (
+    <div style={{position: 'absolute', top: 0, bottom: 0, width: 560, [side === 'l' ? 'left' : 'right']: -560 + close * 560,
+      background: 'repeating-linear-gradient(90deg, #6e0a16 0px, #b3142a 34px, #d41f36 52px, #8e0d1d 80px, #6e0a16 100px)',
+      boxShadow: side === 'l' ? '18px 0 30px rgba(0,0,0,0.5)' : '-18px 0 30px rgba(0,0,0,0.5)'}}>
+      <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 26, background: 'linear-gradient(180deg, #ffd34d, #b8860b)'}} />
+    </div>
+  );
+  return (
+    <AbsoluteFill>
+      {half('l')}
+      {half('r')}
+      <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 120 * Math.min(1, close * 2), background: 'repeating-radial-gradient(circle at 50% -30px, #b3142a 0 60px, #8e0d1d 60px 64px)',
+        borderBottom: '10px solid #FFC400'}} />
+    </AbsoluteFill>
+  );
+};
+
+const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle, burn: Burn, postcard: Postcard, plotter: Plotter, siren: Siren, curtain: Curtain};
 
 export const CutFx: React.FC<{kind: CutStyle; n?: number}> = ({kind, n}) => {
   const frame = useCurrentFrame();

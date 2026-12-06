@@ -186,6 +186,21 @@ export const Lens: React.FC = () => {
   );
 };
 
+// Two studio spotlights sweeping slowly across the frame from the top corners.
+export const Spotlight: React.FC = () => {
+  const frame = useCurrentFrame();
+  const beam = (x: number, angle: number, hue: string) => (
+    <div style={{position: 'absolute', left: x - 260, top: -60, width: 520, height: 2300, transformOrigin: '50% 0%', transform: `rotate(${angle}deg)`,
+      clipPath: 'polygon(44% 0, 56% 0, 100% 100%, 0 100%)', background: `linear-gradient(180deg, ${hue} 0%, rgba(255,255,255,0) 75%)`, mixBlendMode: 'screen'}} />
+  );
+  return (
+    <AbsoluteFill style={{overflow: 'hidden'}}>
+      {beam(80, -24 + Math.sin(frame / 40) * 14, 'rgba(255,240,200,0.20)')}
+      {beam(1000, 24 + Math.sin(frame / 46 + 1.5) * 14, 'rgba(200,220,255,0.18)')}
+    </AbsoluteFill>
+  );
+};
+
 const PARTS: Record<FinishFx, React.FC> = {
   vignette: () => <Vignette />,
   scanlines: Scanlines,
@@ -199,6 +214,7 @@ const PARTS: Record<FinishFx, React.FC> = {
   bloom: Bloom,
   grid: Grid,
   lens: Lens,
+  spotlight: Spotlight,
 };
 
 export const FinishStack: React.FC<{fx: FinishFx[]}> = ({fx}) => (

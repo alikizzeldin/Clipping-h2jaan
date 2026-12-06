@@ -493,3 +493,39 @@ export const DispatchCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) =
     </div>
   );
 };
+
+// A game-show puzzle board: every letter sits on its own tile. Words not yet said wait as blank
+// blue tiles; when a word is said its tiles flip over one by one to show the letters, and the
+// word being said glows gold.
+export const TilesCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) => {
+  const size = sizeOf(84);
+  const tw = Math.round(size * 0.7);
+  const th = Math.round(size * 0.98);
+  return (
+    <Row y={y} enter={enter} gap="14px 24px">
+      {words.map((w, i) => {
+        const txt = clean(w).toUpperCase();
+        const on = isActive(w, t);
+        const span = Math.min(Math.max(0.12, w.end - w.start), 0.35);
+        return (
+          <span key={i} style={{display: 'inline-flex', gap: 4, perspective: 500}}>
+            {txt.split('').map((ch, k) => {
+              const at = w.start - 0.03 + (k / Math.max(1, txt.length)) * span;
+              const flip = interpolate(t, [at, at + 0.09], [0, 1], clamp);
+              const shown = flip >= 0.5;
+              const rot = shown ? (1 - flip) * 180 : flip * 180;
+              return (
+                <span key={k} style={{width: tw, height: th, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: 7,
+                  background: shown ? '#ffffff' : 'linear-gradient(180deg, #2a4bff, #1638ff)', border: `3px solid ${on && shown ? C.gold : '#0a1a8f'}`,
+                  boxShadow: on && shown ? `0 0 18px ${C.gold}, 0 4px 0 rgba(0,0,0,0.35)` : '0 4px 0 rgba(0,0,0,0.35)',
+                  transform: `rotateX(${rot}deg)`, fontFamily: fontOf(), fontSize: size, lineHeight: 1, color: '#0a0f2a'}}>
+                  {shown ? ch : ''}
+                </span>
+              );
+            })}
+          </span>
+        );
+      })}
+    </Row>
+  );
+};

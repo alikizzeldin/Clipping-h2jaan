@@ -5,6 +5,7 @@ import {evidenceLocker} from './catalog/evidence-locker';
 import {leonidaArcade} from './catalog/leonida-arcade';
 import {leonidaBlueprint} from './catalog/leonida-blueprint';
 import {leonidaBodycam} from './catalog/leonida-bodycam';
+import {leonidaPrimeTime} from './catalog/leonida-prime-time';
 import {leonidaSportsNight} from './catalog/leonida-sports-night';
 import {leonidaY2k} from './catalog/leonida-y2k';
 import {leonidaHerald} from './catalog/leonida-herald';
@@ -14,5 +15,5 @@ import {leonidaSunset} from './catalog/leonida-sunset';
 import {viceTape} from './catalog/vice-tape';
 
 export const LOOKS: Record<string, Look> = Object.fromEntries(
-  [viceTape, leonidaHerald, evidenceLocker, leonidaArcade, leonidaSportsNight, leonidaY2k, leonidaNoir, leonidaPostcard, leonidaSunset, leonidaBlueprint, leonidaBodycam].map((l) => [l.id, l]),
+  [viceTape, leonidaHerald, evidenceLocker, leonidaArcade, leonidaSportsNight, leonidaY2k, leonidaNoir, leonidaPostcard, leonidaSunset, leonidaBlueprint, leonidaBodycam, leonidaPrimeTime].map((l) => [l.id, l]),
 );
