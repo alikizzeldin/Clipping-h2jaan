@@ -1,0 +1,393 @@
+{
+ "episode": 60,
+ "kind": "feature",
+ "topic": "A GTA 6 player finished the story with zero kills: in Focus mode yellow marks a non-lethal takedown and red a kill; he saved often and reloaded every mistake; deaths in story cutscenes don't count against you; in one mission he let the police take out the enemies for him",
+ "title": {
+  "en": "He beat GTA 6 without killing anyone 😇",
+  "ar": "ختم GTA 6 بدون ما يقتل أحد 😇"
+ },
+ "summary": "This player beat GTA 6 with zero kills. In Focus mode, yellow marks a takedown and red marks a kill. He saved constantly and reloaded every mistake. Story cutscene deaths don't count against you. And the best trick: in one mission, he let the police take out the enemies for him.",
+ "summary_ar": "لاعب ختم GTA 6 بدون ولا قتلة. في وضع Focus الأصفر يعني إسقاط والأحمر يعني قتل. كان يحفظ كل شوي ويعيد أي غلطة. موتات المشاهد السينمائية ما تنحسب عليك. وأقوى حركة: في مهمة وحدة خلّى الشرطة تخلص على الأعداء بداله.",
+ "keywords": [
+  "GTA6",
+  "GTA6Pacifist",
+  "NoKillRun",
+  "GTA6Challenge",
+  "GTA6Tips",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 8,
+  "payoff": 8,
+  "retention": 7,
+  "fresh": 6,
+  "visual": 6,
+  "confidence": 8,
+  "score": 7.4,
+  "note": "HIDDEN FEATURE x1.14: neutral (step 1½)"
+ },
+ "sources": [
+  "https://beebom.com/gta-6-non-lethal-pacifist-run/",
+  "https://www.notebookcheck.net/GTA-6-can-be-beaten-in-a-way-no-previous-GTA-game-could.1465255.0.html"
+ ],
+ "experiment": {
+  "ending": "question",
+  "structure": "payoff_first"
+ },
+ "caption_lines": [
+  "Follow for a new GTA 6 secret every day 🔥"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/89/clip_01M96AKHXJABCSY1J9B0BCX6GG/playlist.m3u8",
+     "channel": "sweeneybomb",
+     "start": 18.0,
+     "dur": 3.0,
+     "x": 620
+    }
+   ]
+  },
+  "stats": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/f5/clip_01M96QQKF15SRTA9BFR13EY3Y9/playlist.m3u8",
+     "channel": "srmanji",
+     "start": 2.0,
+     "dur": 3.0,
+     "x": 680
+    }
+   ]
+  },
+  "focus": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/89/clip_01M96AKHXJABCSY1J9B0BCX6GG/playlist.m3u8",
+     "channel": "sweeneybomb",
+     "start": 34.0,
+     "dur": 3.3,
+     "x": 450
+    }
+   ]
+  },
+  "reload": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/ea/clip_01M96QMPCPHNN6RT8PBDDEHTG5/playlist.m3u8",
+     "channel": "epsilongamex",
+     "start": 46.0,
+     "dur": 2.8,
+     "x": 700
+    }
+   ]
+  },
+  "scripted": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/2a/clip_01M8KN1GX03J1JQCB6RK5FCNEG/master.m3u8",
+     "channel": "gattouz0",
+     "start": 26.0,
+     "dur": 2.2,
+     "x": 1000
+    }
+   ]
+  },
+  "police": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/0a/clip_01M8N8BXNB0KC0JVKY8EXGVT9F/playlist.m3u8",
+     "channel": "3li_boltx",
+     "start": 4.0,
+     "dur": 2.6,
+     "x": 520
+    },
+    {
+     "url": "https://clips.kick.com/clips/0a/clip_01M8N8BXNB0KC0JVKY8EXGVT9F/playlist.m3u8",
+     "channel": "3li_boltx",
+     "start": 10.0,
+     "dur": 2.6,
+     "x": 520
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/ea/clip_01M96QMPCPHNN6RT8PBDDEHTG5/playlist.m3u8",
+     "channel": "epsilongamex",
+     "start": 40.0,
+     "dur": 3.8,
+     "x": 700
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "mystery",
+  "bpm": 96,
+  "seed": 561,
+  "drop": 2.98,
+  "break": 9.26,
+  "back": 14.14,
+  "outro": 19.28
+ },
+ "reel": {
+  "series": "HIDDEN FEATURE",
+  "episode": 60,
+  "duration": 23.0,
+  "musicVolume": 0.42,
+  "style": "leonida-prime-time",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 2.98,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "warm",
+     "dim": 0.4,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "NO-KILL RUN",
+    "kicker": "THIS PLAYER BEAT GTA 6 WITH",
+    "title": [
+     "ZERO",
+     "KILLS"
+    ],
+    "color": "gold",
+    "ar": "ختم GTA 6 بدون ولا قتلة"
+   },
+   {
+    "type": "pacifist",
+    "from": 2.98,
+    "to": 5.96,
+    "broll": {
+     "src": "stats",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "✓",
+    "label": "THE PROOF",
+    "mode": "stats",
+    "cardTitle": "STORY STATS",
+    "lockAt": 0.5,
+    "doneAt": 1.4,
+    "doneText": "STORY COMPLETE",
+    "ar": "ولا قتلة وحدة في إحصائياته"
+   },
+   {
+    "type": "pacifist",
+    "from": 5.96,
+    "to": 9.26,
+    "broll": {
+     "src": "focus",
+     "grade": "night",
+     "dim": 0.5
+    },
+    "step": "01",
+    "label": "FOCUS MODE",
+    "mode": "focus",
+    "yellowAt": 0.78,
+    "redAt": 2.02,
+    "yellowText": "YELLOW = TAKEDOWN",
+    "redText": "RED = KILL",
+    "modeText": "FOCUS MODE",
+    "ar": "الأصفر إسقاط… والأحمر قتل"
+   },
+   {
+    "type": "pacifist",
+    "from": 9.26,
+    "to": 12.02,
+    "broll": {
+     "src": "reload",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "02",
+    "label": "SAVE & RELOAD",
+    "mode": "reload",
+    "slipAt": 0.5,
+    "reloadAt": 1.08,
+    "slipText": "MISTAKE",
+    "reloadText": "RELOAD",
+    "ar": "يحفظ كل شوي ويعيد أي غلطة"
+   },
+   {
+    "type": "pacifist",
+    "from": 12.02,
+    "to": 14.14,
+    "broll": {
+     "src": "scripted",
+     "grade": "night",
+     "dim": 0.5
+    },
+    "step": "03",
+    "label": "CUTSCENES",
+    "mode": "scripted",
+    "stampAt": 0.98,
+    "stampText": "DOESN'T COUNT",
+    "cutText": "▶ STORY CUTSCENE",
+    "ar": "موتات المشاهد ما تنحسب عليك"
+   },
+   {
+    "type": "pacifist",
+    "from": 14.14,
+    "to": 19.28,
+    "broll": {
+     "src": "police",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "step": "04",
+    "label": "THE BEST TRICK",
+    "mode": "police",
+    "copsAt": 2.3,
+    "chipText": "LET THE COPS DO IT",
+    "ar": "خلّى الشرطة تخلص على الأعداء بداله"
+   },
+   {
+    "type": "cta",
+    "from": 19.28,
+    "to": 23.0,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "warm",
+     "dim": 0.3
+    },
+    "line1": "Could you",
+    "line2": "pull it off?",
+    "button": "COMMENT YES OR NO",
+    "ar": "تقدر تسويها؟ علّق نعم أو لا",
+    "next": "@GTA6FIED"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.5
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 1.86,
+    "volume": 0.65
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 2.92,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 3.1,
+    "volume": 0.3
+   },
+   {
+    "src": "impact.wav",
+    "at": 3.48,
+    "volume": 0.6
+   },
+   {
+    "src": "ping.wav",
+    "at": 4.38,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 5.9,
+    "volume": 0.45
+   },
+   {
+    "src": "scan.wav",
+    "at": 6.2,
+    "volume": 0.35
+   },
+   {
+    "src": "ping.wav",
+    "at": 6.74,
+    "volume": 0.4
+   },
+   {
+    "src": "error.wav",
+    "at": 7.98,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 9.2,
+    "volume": 0.45
+   },
+   {
+    "src": "error.wav",
+    "at": 9.76,
+    "volume": 0.4
+   },
+   {
+    "src": "riser.wav",
+    "at": 10.34,
+    "volume": 0.3
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 11.96,
+    "volume": 0.45
+   },
+   {
+    "src": "impact.wav",
+    "at": 13.0,
+    "volume": 0.65
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 14.08,
+    "volume": 0.45
+   },
+   {
+    "src": "riser.wav",
+    "at": 15.2,
+    "volume": 0.3
+   },
+   {
+    "src": "impact.wav",
+    "at": 17.44,
+    "volume": 0.55
+   },
+   {
+    "src": "impact.wav",
+    "at": 17.84,
+    "volume": 0.65
+   },
+   {
+    "src": "trophy.wav",
+    "at": 17.9,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 19.22,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 19.3,
+    "volume": 0.5
+   }
+  ]
+ }
+}

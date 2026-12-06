@@ -1238,6 +1238,41 @@
    "variant": "default (payout with raining bills)",
    "new": false,
    "note": "$10,000+ per machine"
+  },
+  {
+   "date": "2026-12-06",
+   "episode": "060-zero-kills",
+   "scene": "pacifist",
+   "variant": "stats: a STORY STATS card: a KILLS counter spins through random numbers, locks on 0 with a gold halo, then a green STORY COMPLETE ✓ row",
+   "new": true
+  },
+  {
+   "date": "2026-12-06",
+   "episode": "060-zero-kills",
+   "scene": "pacifist",
+   "variant": "focus: a Focus-mode scope over a target silhouette: arms and legs glow yellow with YELLOW = TAKEDOWN, then head and chest red with RED = KILL",
+   "new": true
+  },
+  {
+   "date": "2026-12-06",
+   "episode": "060-zero-kills",
+   "scene": "pacifist",
+   "variant": "reload: a slip turns the card red with KILLS 1 and MISTAKE, then a rewind arrow spins with scanlines, RELOAD ×n ticks up and KILLS returns to 0",
+   "new": true
+  },
+  {
+   "date": "2026-12-06",
+   "episode": "060-zero-kills",
+   "scene": "pacifist",
+   "variant": "scripted: a letterboxed STORY CUTSCENE with two outlined silhouettes, one falls, DOESN'T COUNT is stamped while KILLS stays 0",
+   "new": true
+  },
+  {
+   "date": "2026-12-06",
+   "episode": "060-zero-kills",
+   "scene": "pacifist",
+   "variant": "police: a top-down street map: three police cars with flashing lights close in on red enemy dots that grey out, the player dot hides behind cover (YOU · HIDING); LET THE COPS DO IT chip",
+   "new": true
   }
  ]
 }
