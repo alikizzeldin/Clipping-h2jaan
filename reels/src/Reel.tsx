@@ -72,6 +72,7 @@ import {Heist} from './scenes/Heist';
 import {Pacifist} from './scenes/Pacifist';
 import {Cartrick} from './scenes/Cartrick';
 import {Tracker} from './scenes/Tracker';
+import {Cheatlist} from './scenes/Cheatlist';
 import {Reel as ReelProps, Scene} from './types';
 import {FPS} from './theme';
 import {applyLook, look} from './looks/state';
@@ -167,6 +168,7 @@ const render = (s: Scene, words: ReelProps['words']) => {
     case 'pacifist': return <Pacifist s={s} />;
     case 'cartrick': return <Cartrick s={s} />;
     case 'tracker': return <Tracker s={s} />;
+    case 'cheatlist': return <Cheatlist s={s} />;
   }
 };
 
