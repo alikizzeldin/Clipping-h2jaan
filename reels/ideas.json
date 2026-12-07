@@ -6964,5 +6964,124 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "wake_up": "22:41 UTC",
+  "note": "No reel: today's narrator quota (1) went to 061 and the Chatterbox trial allows at most 2 a day (062, 063), so no voice is allowed (step 5). Special sources searched for the next narrator slot: no idea reached edge 9-10 with two readable sources. No waiting folder made, so the Dec 8 08:41 wake-up starts its own special-first research.",
+  "ideas": [
+   {
+    "format": "SECRET FILE",
+    "source": "community (Reddit r/GTA6unmoderated guide; Notebookcheck Dec 5)",
+    "idea": "The full alien questline: an abandoned car in Kelly County at night, a trail into the woods, a dream with clues, a secret facility with puzzles; reward: permanent health, stamina and Focus boosts",
+    "demand": 8,
+    "edge": 6,
+    "payoff": 8,
+    "retention": 8,
+    "visual": 5,
+    "confidence": 7,
+    "score": 7.0,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Same questline rated on Nov 29 and covered since; a second outlet (ComingSoon) could not be read for the newer 'shoot the creature' detail.",
+    "sources": [
+     "https://www.notebookcheck.net/GTA-6-How-to-unlock-the-secret-alien-mission.1469034.0.html",
+     "https://insider-gaming.com/where-is-the-alien-building-in-gta-6-alien-bunker-code-puzzle-explained/"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "community (X, @xGarbett)",
+    "idea": "Shooting the creature in the alien facility sets off an emergency response",
+    "demand": 8,
+    "edge": 9,
+    "payoff": 7,
+    "retention": 7,
+    "visual": 4,
+    "confidence": 4,
+    "score": 6.9,
+    "angle": "",
+    "chosen": false,
+    "why_not": "One readable source only (ComingSoon blocked); no footage.",
+    "sources": [
+     "https://www.comingsoon.net/games/news/2239633-gta-6-alien-easter-egg-secret-bunker"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "community (modded clips, Dec 5-6)",
+    "idea": "Myth bust: the GTA 6 snow clips are modded; Rockstar has announced no snow; GTA Online gets snow every December",
+    "demand": 9,
+    "edge": 8,
+    "payoff": 7,
+    "retention": 7,
+    "visual": 5,
+    "confidence": 7,
+    "score": 7.3,
+    "angle": "",
+    "chosen": false,
+    "why_not": "No voice left today; kept as a backup for the narrator slot (seasonal).",
+    "sources": [
+     "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
+     "https://pro-gamer.gg/gta-6-hidden-snow-weather-vice-city-leonida-clips/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "community (X, TheGameVerse)",
+    "idea": "Lucia's 'Tomás' necklace in a pre-release screenshot spoiled the prologue's son reveal",
+    "demand": 8,
+    "edge": 5,
+    "payoff": 7,
+    "retention": 7,
+    "visual": 6,
+    "confidence": 8,
+    "score": 6.7,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Rated Dec 4; now covered by GamesRadar, GameRant and others; a story spoiler.",
+    "sources": [
+     "https://www.gamesradar.com/games/grand-theft-auto/rockstar-revealed-gta-6s-big-early-game-plot-twist-months-ago-but-almost-nobody-noticed-how-did-we-miss-this/",
+     "https://gamerant.com/gta-6-tomas-child-story-spoiler/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "connection (real Florida places)",
+    "idea": "The real Florida places behind Leonida's regions (Vice City/Miami, the Keys, sugar country/Clewiston)",
+    "demand": 7,
+    "edge": 5,
+    "payoff": 6,
+    "retention": 6,
+    "visual": 7,
+    "confidence": 6,
+    "score": 6.0,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Widely compared already (GTABase, games.gg); most pairings are fan analysis.",
+    "sources": [
+     "https://www.gtabase.com/articles/gta-6/how-gta-6-s-leonida-compares-to-real-life-florida-locations",
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-real-life-locations/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "community (Key West building cut from Trailer 2)",
+    "idea": "A building from Trailer 2 missing in the game fuels Key West expansion theories",
+    "demand": 7,
+    "edge": 6,
+    "payoff": 5,
+    "retention": 6,
+    "visual": 5,
+    "confidence": 5,
+    "score": 5.7,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Theory only; weak sources.",
+    "sources": [
+     "https://egamers.io/is-key-west-coming-to-gta-6-a-building-cut-from-the-trailer-has-fans-eyeing-an-expansion/"
+    ]
+   }
+  ]
  }
 ]
