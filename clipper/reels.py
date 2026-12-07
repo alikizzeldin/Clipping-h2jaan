@@ -96,6 +96,68 @@ def episode_id(plan: dict) -> str:
     return f"{'manual' if is_manual(plan) else 'reel'}_{int(plan['episode']):03d}"
 
 
+# A hook that says the game hides something or never teaches it is a claim viewers check.
+# Reel 061 said "GTA 6 never explains these 3 car tricks"; a story mission teaches one of
+# them, and the top comment said so. From these episodes on, such a hook (and every
+# HIDDEN FEATURE reel, whose label makes the same claim) needs a claim_check in plan.json.
+CLAIM_CHECK_FROM = {"reel": 62, "manual": 144}
+ABSOLUTE_CLAIM = re.compile(
+    r"\bnever (?:explains?|tells?|shows?|teach(?:es)?|mentions?)\b"
+    r"|\b(?:doesn'?t|does not|won'?t|will not) (?:tell|explain|show|teach)\b"
+    r"|\bnobody\b|\bno[- ]one\b|\b99 ?%|\bonly 1 ?%"
+    r"|\bhidden (?:features?|controls?|mechanics?|settings?|tricks?|options?|menus?)\b",
+    re.I,
+)
+SOFT_HOOKS = '"easy to miss", "most players skip", "you probably missed", "the game barely mentions"'
+
+
+def hook_claims(plan: dict, script: str = "") -> list[str]:
+    """The hook's words that claim the game hides something or never teaches it."""
+    hook = next((s for s in plan.get("reel", {}).get("scenes", []) if s.get("type") == "hook"), {})
+    title = hook.get("title", [])
+    texts = [
+        str((plan.get("title") or {}).get("en", "")),
+        re.split(r"(?<=[.!?…])\s", script.strip(), maxsplit=1)[0] if script.strip() else "",
+        str(hook.get("kicker", "")),
+        " ".join(title) if isinstance(title, list) else str(title),
+        str(hook.get("stamp", "")),
+    ]
+    return sorted({m.group(0).lower() for t in texts for m in ABSOLUTE_CLAIM.finditer(t)})
+
+
+def claim_problems(plan: dict, script: str = "") -> list[str]:
+    """Why the hook's "the game never tells you" claim is not proven yet (empty: fine to make).
+
+    claim_check: {"claim": "...", "items": [{"item": "...", "taught_in_game": false,
+    "checked": "what was searched and found", "sources": ["url", ...]}, ...]}
+    """
+    kind = "manual" if is_manual(plan) else "reel"
+    if int(plan.get("episode", 0)) < CLAIM_CHECK_FROM[kind]:
+        return []
+    claims = hook_claims(plan, script)
+    hidden_series = str(plan.get("reel", {}).get("series", "")).upper() == "HIDDEN FEATURE"
+    if not claims and not hidden_series:
+        return []
+    said = f"the hook says {', '.join(repr(c) for c in claims)}" if claims else "the HIDDEN FEATURE label says it"
+    check = plan.get("claim_check")
+    if not isinstance(check, dict) or not check.get("items"):
+        return [f"{said}: the game hides this or never teaches it. Check every item (is it taught in a mission, "
+                f"tutorial, help prompt or loading tip?) and add claim_check to plan.json, or soften the hook "
+                f"({SOFT_HOOKS}) and use another series (DON'T MISS)."]
+    problems = []
+    for item in check["items"]:
+        name = item.get("item") or "an item"
+        taught = item.get("taught_in_game")
+        if taught is True:
+            problems.append(f"{name} is taught in the game, so {said} is false: soften the hook ({SOFT_HOOKS}), "
+                            f"use DON'T MISS instead of HIDDEN FEATURE, or drop the item.")
+        elif taught is not False:
+            problems.append(f"{name}: set taught_in_game to true or false after checking.")
+        if len(str(item.get("checked", ""))) < 20 or not item.get("sources"):
+            problems.append(f"{name}: say what you searched and found (checked) and list the sources.")
+    return problems
+
+
 def cover(video: Path, dest: Path, at: float = 2.2) -> Path:
     """A still from the hook (big title on screen) to show on the dashboard."""
     _run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", str(at), "-i", str(video), "-frames:v", "1",

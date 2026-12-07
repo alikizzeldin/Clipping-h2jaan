@@ -128,6 +128,15 @@ What we know (keep this list current):
    (median 1,565 views, watched 45%) and those posted 20–24 UTC worst (1,208, 33%).
 5. **Formats:** news, Easter eggs and hidden features led; SECRET FILE (the most
    used) trailed. Spread the formats.
+6. **Viewers fact-check the hook.** A false framing costs more trust than it
+   wins clicks. See "Caught by viewers" below and step 4.
+
+Caught by viewers (read before you write; add every correction the owner passes on):
+- **061, Dec 7:** "GTA 6 never explains these 3 car tricks." Top comment: "There's
+  literally a whole mission explaining the second one." The WAiNK car scan is
+  taught in the story. Lesson: check the hook's claim for every item; list and
+  countdown reels are the riskiest, because tips pulled from "things the game
+  doesn't tell you" articles often are taught somewhere.
 
 ## 2. Find what players want right now
 
@@ -183,6 +192,17 @@ write why in ideas.json and stop.
   - "Only a few players found ___."
   - "GTA 6's rarest ___ is hiding here."
   - "BREAKING: Rockstar just ___." (news)
+- **The hook is a fact too, and viewers check it.** "GTA 6 never explains…",
+  "nobody tells you…", "hidden feature", "99% missed…" each claim the game does
+  not teach something. Before you voice, check EVERY item it covers: search
+  "<item> GTA 6 mission", "<item> tutorial" and read a story walkthrough. If a
+  mission, tutorial, help prompt or loading tip teaches even one item, the claim
+  is false: say "easy to miss", "most players skip", "you probably missed"
+  instead, file it under DON'T MISS rather than HIDDEN FEATURE, or drop the item.
+  Record what you checked in `claim_check` (step 7). Reel 061 said "GTA 6 never
+  explains these 3 car tricks"; the story teaches the WAiNK car scan, and the
+  top comment called it out. `python -m clipper reel` now refuses such a hook,
+  and any HIDDEN FEATURE reel, without a passing `claim_check`.
 - **An open loop:** promise the best part early ("…and the reward is insane"),
   then deliver it in the LAST 5 seconds. Steps first, the payoff last (unless
   this reel's `structure` arm is `payoff_first` or `countdown`: follow the arm).
@@ -401,7 +421,11 @@ Rules:
 
 Copy the structure of `reels/episodes/002-chapter-1-money/plan.json`:
 `episode`, `kind`, `topic`, `title {en, ar}`, `summary`, `summary_ar`, `keywords`,
-`rating`, `sources`, `experiment {name: arm}` (step 1½), `caption_lines` (optional
+`rating`, `sources`, `claim_check` (when the hook says the game hides or never
+teaches something, and for every HIDDEN FEATURE reel: `{"claim": "...", "items":
+[{"item": "...", "taught_in_game": false, "checked": "what you searched and
+found", "sources": ["url"]}]}`; one entry per item in a list or countdown),
+`experiment {name: arm}` (step 1½), `caption_lines` (optional
 lines under the caption's title), `footage {name: {parts: [{url, channel, start, dur, x, slow?}]}}`,
 `stills {file.png: {url, at, crop: [w, h, x, y], width}}`, `music {style: mystery|money,
 bpm, seed, drop, break, back, outro}`, and `reel {series: "SECRET FILE", duration,
@@ -481,6 +505,8 @@ a test decided).
 ## Hard rules
 
 - Facts: two independent sources for every claim; nothing invented; no leaks.
+  The hook's framing is a claim too: never say the game hides or never teaches
+  something it teaches in a mission or tutorial (step 4).
 - No content that helps cheating in online play, piracy or exploits that harm
   other players. Single-player tips, secrets and money methods are fine.
 - GTA 6 gameplay footage only from Kick clips (credited automatically). Other real

@@ -34,6 +34,8 @@ def test_every_saved_episode_plan_is_complete():
             if scene.get("broll"):
                 assert scene["broll"]["src"] in shots, (folder.name, scene["broll"]["src"])
         assert p["rating"]["score"] >= 7 and len(p["sources"]) >= 2
+        script = folder / "script.txt"
+        assert not reels.claim_problems(p, script.read_text() if script.exists() else ""), folder.name
 
 
 def test_metadata_is_english_then_arabic_and_fits():
@@ -116,3 +118,30 @@ def test_kept_manual_reels_survive_an_older_copy():
     ours = {"items": {"manual_101": {"id": "manual_101", "created_at": "1", "hosted_until": "2026-11-25T00:00:00+00:00", "video_url": "old"}}}
     merged = merge_manual(theirs, ours)["items"]["manual_101"]
     assert merged["kept"] and merged["hosted_until"] == "" and merged["video_url"] == "new"
+
+
+def _hook_plan(episode=62, kicker="3 CAR TRICKS", series="DON'T MISS", **extra):
+    return {"episode": episode, "title": {"en": "3 car tricks"}, **extra,
+            "reel": {"series": series, "scenes": [{"type": "hook", "kicker": kicker, "title": ["3 CAR", "TRICKS"]}]}}
+
+
+def test_a_never_explains_hook_needs_every_item_checked():
+    script = "GTA 6 never explains these 3 car tricks. Number three: press Square."
+    assert reels.hook_claims(_hook_plan(), script) == ["never explains"]
+    assert "claim_check" in reels.claim_problems(_hook_plan(), script)[0]
+    assert reels.claim_problems(_hook_plan(episode=61), script) == []  # made before the rule
+    item = {"item": "Car scanner", "taught_in_game": True, "checked": "searched the story missions", "sources": ["u"]}
+    taught = reels.claim_problems(_hook_plan(claim_check={"items": [item]}), script)
+    assert len(taught) == 1 and "is taught in the game" in taught[0]
+    item["taught_in_game"] = False
+    assert reels.claim_problems(_hook_plan(claim_check={"items": [item]}), script) == []
+    del item["sources"]
+    assert "sources" in reels.claim_problems(_hook_plan(claim_check={"items": [item]}), script)[0]
+
+
+def test_soft_hooks_pass_but_the_hidden_feature_label_is_a_claim():
+    script = "3 car tricks most players skip in GTA 6. Number three: press Square."
+    assert reels.claim_problems(_hook_plan(), script) == []
+    assert reels.claim_problems(_hook_plan(series="HIDDEN FEATURE"), script)
+    assert reels.hook_claims(_hook_plan(kicker="NOBODY TELLS YOU")) == ["nobody"]
+    assert reels.claim_problems(_hook_plan(episode=143, manual=True, series="HIDDEN FEATURE"), script) == []

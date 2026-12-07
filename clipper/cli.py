@@ -642,6 +642,12 @@ def cmd_reel(settings: Settings, args: argparse.Namespace) -> int:
     except reels.ReelError as exc:
         log.error("%s", exc)
         return 2
+    script = folder / "script.txt"
+    claims = reels.claim_problems(plan, script.read_text(encoding="utf-8") if script.exists() else "")
+    if claims:
+        for problem in claims:
+            log.error("Claim check: %s", problem)
+        return 2
     if reels.is_manual(plan) and not args.stills:
         return _manual_reel(settings, plan, folder, args)
     pub = settings.publish
