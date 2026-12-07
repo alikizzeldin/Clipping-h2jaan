@@ -6684,5 +6684,164 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "wake_up": "12:41 UTC",
+  "note": "First wake-up on the edge rating. Special sources searched first (today's Kick clip titles had no find; community finds of the last 48 h were already made or edge 8 at best). No idea reached edge 9-10, so the best useful redo was made; the next wake-up again starts with the special sources.",
+  "ideas": [
+   {
+    "format": "MONEY FILE",
+    "source": "community (Reddit via TheGamer, Dec 4) + guides",
+    "idea": "Randy's advanced trackers vs your partner: clone the key, get in with your partner, order them to wait, go back to your car and order them to follow; the partner drives the supercar behind you and the tracker never triggers, even slowly (likely a bug)",
+    "demand": 8,
+    "edge": 7,
+    "payoff": 8,
+    "retention": 7,
+    "visual": 7,
+    "confidence": 8,
+    "score": 7.5,
+    "angle": "The partner-follow workaround in the exact order of commands, plus the catch most Randy guides skip: cloning the key alone does not stop the advanced tracker.",
+    "chosen": "062-tracker-partner",
+    "why_not": "",
+    "sources": [
+     "https://insider-gaming.com/easy-method-randy-supercars-advanced-trackers/",
+     "https://games.gg/grand-theft-auto-vi/guides/how-to-beat-advanced-trackers-in-gta-6/",
+     "https://www.thegamer.com/gta-6-advanced-tracker-exploit/"
+    ],
+    "note": "Saturation: Insider Gaming (Nov 23) and games.gg (Nov 25) already describe it; TheGamer (Dec 4) relays a Reddit variant. A useful redo (edge 7), not special. Left out: the partner 'arrives instantly' (one source), the $10,000 condition bonus and the gas-station repair (games.gg only)."
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "community (modded clips, Dec 5-6)",
+    "idea": "Myth bust: the viral GTA 6 snow clips are real footage, but modders forced the weather with their own tools; Rockstar has announced no snow, while GTA Online gets snow every December",
+    "demand": 9,
+    "edge": 8,
+    "payoff": 7,
+    "retention": 7,
+    "visual": 5,
+    "confidence": 7,
+    "score": 7.3,
+    "angle": "What is actually true about the snow clips: modded, not obtainable, and what GTA Online's December snow suggests.",
+    "chosen": false,
+    "why_not": "Scores 7.3 < 7.5; no snow footage in our Kick clips (motion graphics only). Keep as a backup this week.",
+    "sources": [
+     "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
+     "https://pro-gamer.gg/gta-6-hidden-snow-weather-vice-city-leonida-clips/"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "community (Key Lento radio tower)",
+    "idea": "The unkillable 'Immortal Man' who hunts you through a sniper scope",
+    "demand": 8,
+    "edge": 3,
+    "payoff": 8,
+    "retention": 8,
+    "visual": 6,
+    "confidence": 8,
+    "score": 6.5,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Already made: 037-immortal-man.",
+    "sources": [
+     "https://comicbook.com/gaming/feature/gta-6-has-an-unkillable-npc-that-wont-stop-until-hes-killed-you/",
+     "https://www.notebookcheck.net/GTA-6-has-an-unkillable-NPC-that-hunts-down-players-but-there-might-be-way-to-kill-him.1458771.0.html"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "community (RockstarINTEL, Dec 6-7)",
+    "idea": "Monument of Leonidan Supremacy: four horse statues lead to the Evergreen Cabin code 7304",
+    "demand": 7,
+    "edge": 5,
+    "payoff": 6,
+    "retention": 7,
+    "visual": 6,
+    "confidence": 7,
+    "score": 6.2,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Same room and code as 044-evergreen-cabin; only the route differs.",
+    "sources": [
+     "https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/",
+     "https://www.newsy-today.com/gta-6-players-unlock-secret-room-unique-weapons-in-leonida/"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "community (Reddit count)",
+    "idea": "5,588 buildings, 1,563 enterable",
+    "demand": 7,
+    "edge": 3,
+    "payoff": 6,
+    "retention": 6,
+    "visual": 6,
+    "confidence": 8,
+    "score": 5.7,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Already in 032-map-blue-buildings.",
+    "sources": [
+     "https://screenrant.com/gta-6-map-enter-buildings-player-discovery"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "mod find (Dec 3-4)",
+    "idea": "A modder loaded the Street Trash III minigame map: a detailed Liberty City-like city",
+    "demand": 8,
+    "edge": 6,
+    "payoff": 7,
+    "retention": 7,
+    "visual": 4,
+    "confidence": 9,
+    "score": 6.9,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Re-rated: every outlet already ran it; no footage.",
+    "sources": [
+     "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "community (Dec 5)",
+    "idea": "A Liberty City postcard in the seventh slot behind the Starlet Motel desk (GTA 7 theory)",
+    "demand": 8,
+    "edge": 5,
+    "payoff": 6,
+    "retention": 7,
+    "visual": 7,
+    "confidence": 9,
+    "score": 6.8,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Re-rated: saturated (Dexerto, GameRant, TheGamer); speculative payoff.",
+    "sources": [
+     "https://www.dexerto.com/gaming/gta-6-players-convinced-postcard-easter-egg-confirms-gta-7s-setting-3434279/",
+     "https://gamerant.com/gta-6-gta-7-location-easter-egg-liberty-city/"
+    ]
+   },
+   {
+    "format": "GTA 6 NEWS",
+    "source": "Rockstar Newswire (Dec 4)",
+    "idea": "Vice City Dreamin': the CircoLoco radio album arrives in March 2027",
+    "demand": 6,
+    "edge": 5,
+    "payoff": 4,
+    "retention": 5,
+    "visual": 4,
+    "confidence": 8,
+    "score": 5.3,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Over 48 hours old; low payoff.",
+    "sources": [
+     "https://endgametools.com/en/gta-6/news/gta-6-vice-city-dreamin"
+    ]
+   }
+  ]
  }
 ]

@@ -71,6 +71,7 @@ import {Outlaw} from './scenes/Outlaw';
 import {Heist} from './scenes/Heist';
 import {Pacifist} from './scenes/Pacifist';
 import {Cartrick} from './scenes/Cartrick';
+import {Tracker} from './scenes/Tracker';
 import {Reel as ReelProps, Scene} from './types';
 import {FPS} from './theme';
 import {applyLook, look} from './looks/state';
@@ -165,6 +166,7 @@ const render = (s: Scene, words: ReelProps['words']) => {
     case 'heist': return <Heist s={s} />;
     case 'pacifist': return <Pacifist s={s} />;
     case 'cartrick': return <Cartrick s={s} />;
+    case 'tracker': return <Tracker s={s} />;
   }
 };
 

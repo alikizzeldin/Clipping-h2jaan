@@ -1308,6 +1308,41 @@
    "scene": "cartrick",
    "variant": "tail: loop tail: IT'S CRAZY THAT… painted word by word with #3 #2 #1 badges, running straight back into the hook",
    "new": true
+  },
+  {
+   "date": "2026-12-07",
+   "episode": "062-tracker-partner",
+   "scene": "tracker",
+   "variant": "slow: a speedometer needle drops to 18 MPH, the ADVANCED TRACKER dot turns red and pings, red and blue police light washes with a COPS ALERTED tag, then a gold cloned key gets a red cross: CLONED KEY WON'T STOP IT",
+   "new": true
+  },
+  {
+   "date": "2026-12-07",
+   "episode": "062-tracker-partner",
+   "scene": "tracker",
+   "variant": "wait: a red supercar from the side with a teal key-clone scan line, KEY CLONED ✓, the J and L avatars hop in and a white command bubble pops: WAIT HERE",
+   "new": true
+  },
+  {
+   "date": "2026-12-07",
+   "episode": "062-tracker-partner",
+   "scene": "tracker",
+   "variant": "follow: the supercar with L inside next to a grey YOUR CAR, J walks over and a FOLLOW ME bubble pops",
+   "new": true
+  },
+  {
+   "date": "2026-12-07",
+   "episode": "062-tracker-partner",
+   "scene": "tracker",
+   "variant": "convoy: top-down road: your grey car with J leads, the red supercar with L follows with a green tracker dot; the road slows and the MPH readout drops 70 to 15 while the tracker stays QUIET; NO ALERT chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-07",
+   "episode": "062-tracker-partner",
+   "scene": "tracker",
+   "variant": "bug: a green bug crawls over a TITLE UPDATE · PATCH NOTES card, a red PROBABLY A BUG stamp slams on; BEFORE THE PATCH chip",
+   "new": true
   }
  ]
 }

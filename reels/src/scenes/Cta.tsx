@@ -5,6 +5,14 @@ import {ease, pop} from '../ui/motion';
 import {Arabic, Flash, SceneIn} from '../ui/Pieces';
 import {C, F} from '../theme';
 import {CtaScene} from '../types';
+import {look} from '../looks/state';
+
+// Very wide display fonts (over 0.6 em a letter, e.g. a stencil) shrink the two big lines to fit
+// the frame; every narrower look keeps its sizes.
+const fit = (text: string, size: number) => {
+  const dw = look().displayWidth;
+  return dw > 0.6 ? Math.min(size, Math.floor(940 / (Math.max(1, text.length) * dw))) : size;
+};
 
 export const Cta: React.FC<{s: CtaScene}> = ({s}) => {
   const frame = useCurrentFrame();
@@ -30,12 +38,12 @@ export const Cta: React.FC<{s: CtaScene}> = ({s}) => {
         />
       </div>
       <div style={{position: 'absolute', top: 820, left: 0, right: 0, textAlign: 'center'}}>
-        <div style={{fontFamily: F.display, fontSize: 112, color: '#fff', textTransform: 'uppercase', transform: `scale(${l1})`, opacity: l1, WebkitTextStroke: '8px #000', paintOrder: 'stroke fill'}}>
+        <div style={{fontFamily: F.display, fontSize: fit(s.line1, 112), color: '#fff', textTransform: 'uppercase', transform: `scale(${l1})`, opacity: l1, WebkitTextStroke: '8px #000', paintOrder: 'stroke fill'}}>
           {s.line1}
         </div>
         <div
           style={{
-            fontFamily: F.display, fontSize: 168, lineHeight: 1, textTransform: 'uppercase', transform: `scale(${l2})`, opacity: l2,
+            fontFamily: F.display, fontSize: fit(s.line2, 168), lineHeight: 1, textTransform: 'uppercase', transform: `scale(${l2})`, opacity: l2,
             background: `linear-gradient(90deg, ${C.pink}, ${C.orange}, ${C.pink})`, WebkitBackgroundClip: 'text', color: 'transparent',
             filter: `drop-shadow(0 0 24px ${C.pink}88) drop-shadow(0 6px 0 #000)`,
           }}

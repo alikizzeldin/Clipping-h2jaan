@@ -148,7 +148,8 @@
     "hud: tag (a strip of wall with GTA6FIED as a marker tag and a gold crown drawn over it, the series stencilled on a sprayed lime stripe, the episode in a dripping throw-up circle, and a sprayed progress line with a nozzle dot)",
     "cuts: spray (a wall of fresh paint sweeps in from the left with a fuzzy edge and splatter, covers the cut and carries on to the right; each cut takes the next colour)",
     "finish: wall (a still concrete texture, two clouds of old overspray in the corners and a scatter of paint flecks)",
-    "titles: drip (big words as flat spray paint with a heavy black outline, an overspray halo that flares when the word lands, and drips hanging from a few letters)"
+    "titles: drip (big words as flat spray paint with a heavy black outline, an overspray halo that flares when the word lands, and drips hanging from a few letters)",
+    "fix (062): displayWidth measured at 0.7 for Black Ops One (big words were overflowing), spray captions size 110; the cta scene now fits its two big lines for display fonts wider than 0.6 em (narrower looks unchanged)"
    ]
   }
  ],

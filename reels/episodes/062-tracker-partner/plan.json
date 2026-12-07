@@ -1,0 +1,371 @@
+{
+ "episode": 62,
+ "kind": "money",
+ "topic": "Randy's Wish List supercars carry advanced trackers that alert police when you drive slowly; cloning the key does not disable them. Clone the key, get in with your partner and order them to wait, return to your own car and order them to follow: the partner drives the supercar behind you and the advanced tracker does not trigger, even at low speed. Both guides call it a likely bug or unintended",
+ "angle": "The partner-follow workaround in the exact order of commands, plus the catch most Randy guides skip: cloning the key alone does not stop the advanced tracker.",
+ "title": {
+  "en": "Randy's car trackers have one blind spot 🚓",
+  "ar": "تراكر سيارات راندي له ثغرة وحدة 🚓"
+ },
+ "summary": "Randy's trackers have one blind spot: your partner. Drive slow and the advanced tracker calls the cops, and cloning the key won't stop it. Clone the key, get in with your partner and tell them to wait. Hop back in your car and tell them to follow. Your partner drives it behind you and the tracker never goes off, even at low speed. It's probably a bug, so use it before it's patched.",
+ "summary_ar": "تراكر سيارات راندي له ثغرة وحدة: شريكك. لو سقت ببطء التراكر المتقدم يبلغ الشرطة، ونسخ المفتاح ما يوقفه. انسخ المفتاح، اركب مع شريكك وقل له ينتظر. ارجع لسيارتك وقل له يلحقك. شريكك يسوقها وراك والتراكر ما يشتغل حتى لو بطيء. غالبًا قلتش، فاستغلها قبل التحديث.",
+ "keywords": [
+  "GTA6",
+  "GTA6Money",
+  "RandyWishList",
+  "GTA6Tips",
+  "GTA6Cars",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 8,
+  "edge": 7,
+  "payoff": 8,
+  "retention": 7,
+  "visual": 7,
+  "confidence": 8,
+  "score": 7.5,
+  "note": "MONEY FILE x0.95 (narrated): neutral. Not special: no idea reached edge 9 this wake-up (see ideas.json)."
+ },
+ "sources": [
+  "https://insider-gaming.com/easy-method-randy-supercars-advanced-trackers/",
+  "https://games.gg/grand-theft-auto-vi/guides/how-to-beat-advanced-trackers-in-gta-6/",
+  "https://www.thegamer.com/gta-6-advanced-tracker-exploit/",
+  "https://www.thegamer.com/gta-6-advanced-trackers-how-to-remove-randys-car-list-guide/"
+ ],
+ "experiment": {
+  "ending": "follow",
+  "structure": "steps"
+ },
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/ea/clip_01M96QMPCPHNN6RT8PBDDEHTG5/playlist.m3u8",
+     "channel": "epsilongamex",
+     "start": 8.0,
+     "dur": 2.6,
+     "x": 660
+    }
+   ]
+  },
+  "slow": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/ea/clip_01M96QMPCPHNN6RT8PBDDEHTG5/playlist.m3u8",
+     "channel": "epsilongamex",
+     "start": 28.0,
+     "dur": 4.3,
+     "x": 750
+    }
+   ]
+  },
+  "wait": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/dc/clip_01M9889D34T64BTQ3MSP15W102/playlist.m3u8",
+     "channel": "robbypantjoro21",
+     "start": 22.0,
+     "dur": 3.3,
+     "x": 760
+    }
+   ]
+  },
+  "follow": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/f2/clip_01M9349GGYFNCCNE90PWVXS2HW/master.m3u8",
+     "channel": "teamtemaki",
+     "start": 32.0,
+     "dur": 2.1,
+     "x": 600
+    }
+   ]
+  },
+  "convoy": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/a8/clip_01M97TH2D1SHFTE9XTZC0KQXR8/master.m3u8",
+     "channel": "gattouz0",
+     "start": 50.0,
+     "dur": 3.7,
+     "x": 620
+    }
+   ]
+  },
+  "bug": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/11/clip_01M988BBN3MJSB9MNWQC2VRN82/playlist.m3u8",
+     "channel": "vychcijux",
+     "start": 18.0,
+     "dur": 3.0,
+     "x": 600
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/11/clip_01M988BBN3MJSB9MNWQC2VRN82/playlist.m3u8",
+     "channel": "vychcijux",
+     "start": 40.0,
+     "dur": 4.1,
+     "x": 600
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "mystery",
+  "bpm": 94,
+  "seed": 583,
+  "drop": 2.58,
+  "break": 10.16,
+  "back": 12.24,
+  "outro": 18.94
+ },
+ "reel": {
+  "series": "MONEY FILE",
+  "episode": 62,
+  "duration": 23.0,
+  "musicVolume": 0.42,
+  "style": "leonida-graffiti",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 2.58,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "night",
+     "dim": 0.4,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "RANDY'S WISH LIST",
+    "kicker": "RANDY'S TRACKERS HAVE ONE BLIND SPOT",
+    "title": [
+     "YOUR",
+     "PARTNER"
+    ],
+    "color": "green",
+    "ar": "تراكر سيارات راندي له ثغرة وحدة… شريكك"
+   },
+   {
+    "type": "tracker",
+    "from": 2.58,
+    "to": 6.88,
+    "broll": {
+     "src": "slow",
+     "grade": "night",
+     "dim": 0.5
+    },
+    "mode": "slow",
+    "step": "!",
+    "label": "THE PROBLEM",
+    "slowAt": 0.1,
+    "copsAt": 1.86,
+    "keyAt": 2.62,
+    "ar": "سوق ببطء والتراكر يبلغ الشرطة… ونسخ المفتاح ما يوقفه"
+   },
+   {
+    "type": "tracker",
+    "from": 6.88,
+    "to": 10.16,
+    "broll": {
+     "src": "wait",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "mode": "wait",
+    "step": "01",
+    "label": "CLONE + WAIT",
+    "inAt": 0.86,
+    "cmdAt": 2.1,
+    "cmdText": "WAIT HERE",
+    "ar": "انسخ المفتاح، اركب مع شريكك، وقل له ينتظر"
+   },
+   {
+    "type": "tracker",
+    "from": 10.16,
+    "to": 12.24,
+    "broll": {
+     "src": "follow",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "mode": "follow",
+    "step": "02",
+    "label": "FOLLOW ME",
+    "cmdAt": 1.36,
+    "cmdText": "FOLLOW ME",
+    "ar": "ارجع لسيارتك وقل له يلحقك"
+   },
+   {
+    "type": "tracker",
+    "from": 12.24,
+    "to": 15.94,
+    "broll": {
+     "src": "convoy",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "mode": "convoy",
+    "step": "03",
+    "label": "THE BLIND SPOT",
+    "slowAt": 2.7,
+    "chipText": "NO ALERT",
+    "ar": "شريكك يسوقها وراك… والتراكر ما يشتغل حتى لو بطيء"
+   },
+   {
+    "type": "tracker",
+    "from": 15.94,
+    "to": 18.94,
+    "broll": {
+     "src": "bug",
+     "grade": "night",
+     "dim": 0.5
+    },
+    "mode": "bug",
+    "step": "04",
+    "label": "USE IT FAST",
+    "stampAt": 0.8,
+    "chipAt": 2.22,
+    "chipText": "BEFORE THE PATCH",
+    "ar": "غالبًا قلتش… استغلها قبل التحديث"
+   },
+   {
+    "type": "cta",
+    "from": 18.94,
+    "to": 23.0,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "night",
+     "dim": 0.3
+    },
+    "line1": "A new GTA 6 secret",
+    "line2": "every day",
+    "button": "FOLLOW @GTA6FIED",
+    "ar": "تابعنا… كل يوم سر جديد في GTA 6",
+    "next": "NEXT SECRET · TOMORROW"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.5
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.3
+   },
+   {
+    "src": "impact.wav",
+    "at": 1.8,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 2.52,
+    "volume": 0.45
+   },
+   {
+    "src": "error.wav",
+    "at": 3.0,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 4.44,
+    "volume": 0.55
+   },
+   {
+    "src": "error.wav",
+    "at": 5.9,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 6.82,
+    "volume": 0.45
+   },
+   {
+    "src": "scan.wav",
+    "at": 6.9,
+    "volume": 0.35
+   },
+   {
+    "src": "ping.wav",
+    "at": 7.74,
+    "volume": 0.4
+   },
+   {
+    "src": "tick.wav",
+    "at": 8.98,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 10.1,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 11.52,
+    "volume": 0.35
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 12.18,
+    "volume": 0.45
+   },
+   {
+    "src": "riser.wav",
+    "at": 13.2,
+    "volume": 0.3
+   },
+   {
+    "src": "ping.wav",
+    "at": 15.5,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 15.88,
+    "volume": 0.45
+   },
+   {
+    "src": "impact.wav",
+    "at": 16.74,
+    "volume": 0.6
+   },
+   {
+    "src": "cash.wav",
+    "at": 18.16,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 18.88,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 18.96,
+    "volume": 0.5
+   }
+  ]
+ }
+}
