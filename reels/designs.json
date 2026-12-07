@@ -1343,6 +1343,27 @@
    "scene": "tracker",
    "variant": "bug: a green bug crawls over a TITLE UPDATE · PATCH NOTES card, a red PROBABLY A BUG stamp slams on; BEFORE THE PATCH chip",
    "new": true
+  },
+  {
+   "date": "2026-12-07",
+   "episode": "063-cheat-challenges",
+   "scene": "cheatlist",
+   "variant": "menu: PROGRESS › CHEATS with a STORY COMPLETE badge: three green unlocked rows (UNLIMITED FOCUS, ATTACK FORCE, CYCLE WEATHER) and six ??? rows whose padlocks shake red; MOST NEED A CHALLENGE chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-07",
+   "episode": "063-cheat-challenges",
+   "scene": "cheatlist",
+   "variant": "costs: locked ??? placeholder rows that each flip into a cheat card on its word: an icon (bullets, infinity, N2O bottle, vest, tank), the name, the challenge in green and a padlock that springs open",
+   "new": true
+  },
+  {
+   "date": "2026-12-07",
+   "episode": "063-cheat-challenges",
+   "scene": "cheatlist",
+   "variant": "final: one big card: a jet inside a gold progress ring that fills to 100% (EVERY CHALLENGE · n%), then turns green with UNLOCKED",
+   "new": true
   }
  ]
 }

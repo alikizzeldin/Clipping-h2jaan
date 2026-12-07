@@ -1,0 +1,402 @@
+{
+ "episode": 63,
+ "kind": "warning",
+ "topic": "Finishing GTA 6's story opens the Cheats list but only unlocks a few cheats outright (Unlimited Focus, Attack Force, Cycle Weather); most of the 61 cheats need their own challenge: Max Ammo 25 bronze-or-better shooting range medals, Infinite Ammo 25 silver-or-better, Unlimited Nitrous 50 stunt jumps, Body Armor 100 workouts, the Hauners Rhino Tank every survival challenge, the Hauners P-996 Lazer every challenge",
+ "angle": "Not the cheat list every site posts: the catch (beating the story unlocks only a few cheats) and what the best cheats actually cost to unlock, cheapest to hardest.",
+ "title": {
+  "en": "GTA 6's best cheats cost more than beating it 🎮",
+  "ar": "أقوى غشات GTA 6 لها ثمن 🎮"
+ },
+ "summary": "Beating GTA 6 won't unlock most cheats. The story only unlocks a few, like Unlimited Focus and Attack Force; most others need their own challenge. Max ammo: 25 bronze medals at shooting ranges. Infinite ammo: 25 silver. Unlimited nitrous: 50 stunt jumps. Body armor: 100 workouts. The Rhino tank: every survival challenge. And the Lazer: every challenge in the game.",
+ "summary_ar": "ختمك لـ GTA 6 ما يفتح أغلب الغشات. القصة تفتح كم غش بس مثل Unlimited Focus و Attack Force، والباقي كل واحد له تحدي. ذخيرة كاملة: ٢٥ ميدالية برونزية في ميادين الرماية. ذخيرة لا نهائية: ٢٥ فضية. نيتروز لا نهائي: ٥٠ قفزة. درع: ١٠٠ تمرين. دبابة Rhino: كل تحديات النجاة. وطيارة Lazer: كل تحديات اللعبة.",
+ "keywords": [
+  "GTA6",
+  "GTA6Cheats",
+  "GTA6CheatCodes",
+  "GTA6Tips",
+  "Cheats",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 9,
+  "edge": 8,
+  "payoff": 8,
+  "retention": 8,
+  "visual": 7,
+  "confidence": 8,
+  "score": 8.1,
+  "note": "DON'T MISS x0.97 (narrated): neutral. A part 2 of our best reel (005, cheats). Not special (edge 8): the challenge lists exist; our angle is the catch plus the ranking."
+ },
+ "sources": [
+  "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
+  "https://meowdb.com/gta6/cheats",
+  "https://www.gamespot.com/articles/all-gta-6-cheats-and-how-to-unlock-them/"
+ ],
+ "experiment": {
+  "ending": "question",
+  "structure": "payoff_first"
+ },
+ "caption_lines": [
+  "Follow for a new GTA 6 secret every day 🔥"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/e5/clip_01M95KDRFJ528STDTMBPGRP9MY/master.m3u8",
+     "channel": "djmariio",
+     "start": 132.0,
+     "dur": 2.9,
+     "x": 620
+    }
+   ]
+  },
+  "menu": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/04/clip_01M987N20P0M7SHHNCXXVNPN13/playlist.m3u8",
+     "channel": "xmaximulive",
+     "start": 8.0,
+     "dur": 5.95,
+     "x": 800
+    }
+   ]
+  },
+  "costs1": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/2f/clip_01M987SX55MFKK8DE32JC30ACG/master.m3u8",
+     "channel": "gattouz0",
+     "start": 176.0,
+     "dur": 3.8,
+     "x": 300
+    },
+    {
+     "url": "https://clips.kick.com/clips/da/clip_01M97TEP5J1CV4XWQB73H8QW8W/playlist.m3u8",
+     "channel": "luismexican0",
+     "start": 68.0,
+     "dur": 3.75,
+     "x": 900
+    }
+   ]
+  },
+  "costs2": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/2f/clip_01M987SX55MFKK8DE32JC30ACG/master.m3u8",
+     "channel": "gattouz0",
+     "start": 108.0,
+     "dur": 3.6,
+     "x": 300
+    },
+    {
+     "url": "https://clips.kick.com/clips/ca/clip_01M8NPHJH9Y80QDMCGYEXT1C14/master.m3u8",
+     "channel": "xqc",
+     "start": 6.0,
+     "dur": 3.75,
+     "x": 760
+    }
+   ]
+  },
+  "final": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/da/clip_01M97TEP5J1CV4XWQB73H8QW8W/playlist.m3u8",
+     "channel": "luismexican0",
+     "start": 100.0,
+     "dur": 2.8,
+     "x": 900
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/e5/clip_01M95KDRFJ528STDTMBPGRP9MY/master.m3u8",
+     "channel": "djmariio",
+     "start": 148.0,
+     "dur": 3.3,
+     "x": 620
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "money",
+  "bpm": 102,
+  "seed": 593,
+  "drop": 2.82,
+  "break": 8.7,
+  "back": 16.22,
+  "outro": 26.3
+ },
+ "reel": {
+  "series": "DON'T MISS",
+  "episode": 63,
+  "duration": 29.5,
+  "musicVolume": 0.42,
+  "style": "leonida-graffiti",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 2.82,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "warm",
+     "dim": 0.4,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "61 CHEATS",
+    "kicker": "BEATING GTA 6 WON'T UNLOCK",
+    "title": [
+     "MOST",
+     "CHEATS"
+    ],
+    "color": "green",
+    "ar": "ختمك لـ GTA 6 ما يفتح أغلب الغشات"
+   },
+   {
+    "type": "cheatlist",
+    "from": 2.82,
+    "to": 8.7,
+    "broll": {
+     "src": "menu",
+     "grade": "night",
+     "dim": 0.5
+    },
+    "mode": "menu",
+    "step": "!",
+    "label": "THE CATCH",
+    "doneAt": 0.2,
+    "doneText": "STORY COMPLETE",
+    "unlocked": [
+     "UNLIMITED FOCUS",
+     "ATTACK FORCE",
+     "CYCLE WEATHER"
+    ],
+    "lockAt": 4.02,
+    "lockText": "MOST NEED A CHALLENGE",
+    "ar": "القصة تفتح كم غش بس… والباقي يبي تحدي"
+   },
+   {
+    "type": "cheatlist",
+    "from": 8.7,
+    "to": 16.22,
+    "broll": {
+     "src": "costs1",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "mode": "costs",
+    "step": "01",
+    "label": "WHAT THEY COST",
+    "items": [
+     {
+      "name": "MAX AMMO",
+      "cost": "25 BRONZE MEDALS · SHOOTING RANGES",
+      "at": 1.7,
+      "icon": "ammo"
+     },
+     {
+      "name": "INFINITE AMMO",
+      "cost": "25 SILVER MEDALS · SHOOTING RANGES",
+      "at": 5.18,
+      "icon": "infinite"
+     }
+    ],
+    "ar": "ذخيرة كاملة: ٢٥ برونزية… ولا نهائية: ٢٥ فضية"
+   },
+   {
+    "type": "cheatlist",
+    "from": 16.22,
+    "to": 23.54,
+    "broll": {
+     "src": "costs2",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "mode": "costs",
+    "step": "02",
+    "label": "HARDER",
+    "items": [
+     {
+      "name": "UNLIMITED NITROUS",
+      "cost": "50 STUNT JUMPS",
+      "at": 0.0,
+      "icon": "nitro"
+     },
+     {
+      "name": "BODY ARMOR",
+      "cost": "100 WORKOUTS",
+      "at": 2.4,
+      "icon": "armor"
+     },
+     {
+      "name": "RHINO TANK",
+      "cost": "EVERY SURVIVAL CHALLENGE",
+      "at": 4.5,
+      "icon": "tank"
+     }
+    ],
+    "ar": "٥٠ قفزة… ١٠٠ تمرين… وكل تحديات النجاة"
+   },
+   {
+    "type": "cheatlist",
+    "from": 23.54,
+    "to": 26.3,
+    "broll": {
+     "src": "final",
+     "grade": "night",
+     "dim": 0.5
+    },
+    "mode": "final",
+    "step": "03",
+    "label": "THE HARDEST",
+    "doneAt": 2.1,
+    "doneText": "UNLOCKED",
+    "items": [
+     {
+      "name": "LAZER",
+      "cost": "EVERY CHALLENGE",
+      "at": 0.5,
+      "icon": "jet"
+     }
+    ],
+    "ar": "والطيارة Lazer؟ كل تحديات اللعبة"
+   },
+   {
+    "type": "cta",
+    "from": 26.3,
+    "to": 29.5,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "warm",
+     "dim": 0.3
+    },
+    "line1": "Which one are you",
+    "line2": "unlocking first?",
+    "button": "COMMENT YOUR PICK",
+    "ar": "أي واحد بتفتحه أول؟",
+    "next": "@GTA6FIED"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.5
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.3
+   },
+   {
+    "src": "impact.wav",
+    "at": 1.72,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 2.76,
+    "volume": 0.45
+   },
+   {
+    "src": "ping.wav",
+    "at": 3.02,
+    "volume": 0.4
+   },
+   {
+    "src": "tick.wav",
+    "at": 4.54,
+    "volume": 0.3
+   },
+   {
+    "src": "tick.wav",
+    "at": 5.68,
+    "volume": 0.3
+   },
+   {
+    "src": "error.wav",
+    "at": 6.84,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 8.64,
+    "volume": 0.45
+   },
+   {
+    "src": "ping.wav",
+    "at": 10.4,
+    "volume": 0.4
+   },
+   {
+    "src": "coins.wav",
+    "at": 10.9,
+    "volume": 0.3
+   },
+   {
+    "src": "ping.wav",
+    "at": 13.88,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 16.16,
+    "volume": 0.45
+   },
+   {
+    "src": "ping.wav",
+    "at": 16.3,
+    "volume": 0.4
+   },
+   {
+    "src": "ping.wav",
+    "at": 18.62,
+    "volume": 0.4
+   },
+   {
+    "src": "impact.wav",
+    "at": 20.84,
+    "volume": 0.55
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 23.48,
+    "volume": 0.45
+   },
+   {
+    "src": "riser.wav",
+    "at": 23.9,
+    "volume": 0.35
+   },
+   {
+    "src": "trophy.wav",
+    "at": 25.64,
+    "volume": 0.5
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 26.24,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 26.32,
+    "volume": 0.45
+   }
+  ]
+ }
+}

@@ -146,23 +146,35 @@ const Menu: React.FC<{s: CheatlistScene; frame: number}> = ({s, frame}) => {
 
 const Costs: React.FC<{s: CheatlistScene; frame: number}> = ({s, frame}) => {
   const items = s.items ?? [];
-  const h = Math.min(250, Math.floor(800 / Math.max(1, items.length)));
+  const h = Math.min(300, Math.floor(800 / Math.max(1, items.length)));
+  const top0 = Math.max(30, Math.floor((880 - items.length * h) / 2));
   return (
     <Panel frame={frame}>
       {items.map((it, k) => {
         const at = sec(it.at);
-        if (frame < at - 2) return null;
-        const p = pop(frame, at, 10, 0.5, 220);
+        const shown = frame >= at - 2;
+        const p = shown ? pop(frame, at, 10, 0.5, 220) : 0;
         const open = interpolate(frame, [at + 8, at + 14], [0, 1], clamp);
+        const ghost = ease(frame, 2 + k * 3, 10 + k * 3);
         return (
-          <div key={k} style={{position: 'absolute', left: 30, right: 30, top: 40 + k * h, height: h - 24, borderRadius: 16, display: 'flex', alignItems: 'center', gap: 22, padding: '0 22px',
-            background: 'rgba(255,255,255,0.06)', border: `4px solid ${open > 0.5 ? C.green : 'rgba(255,255,255,0.2)'}`, transform: `translateX(${(1 - p) * 120}px)`, opacity: Math.min(1, p * 2)}}>
-            <Glyph icon={it.icon} size={Math.min(120, h - 60)} />
-            <div style={{flex: 1, minWidth: 0}}>
-              <div style={{fontFamily: F.display, fontSize: Math.min(54, h * 0.3), lineHeight: 1.05, color: '#fff', whiteSpace: 'nowrap'}}>{it.name}</div>
-              <div style={{fontFamily: F.mono, fontSize: Math.min(30, h * 0.17), letterSpacing: 1, color: C.green, marginTop: 6}}>{it.cost}</div>
+          <div key={k} style={{position: 'absolute', left: 30, right: 30, top: top0 + k * h, height: h - 24}}>
+            {/* still locked: a dim placeholder row */}
+            <div style={{position: 'absolute', inset: 0, borderRadius: 16, display: 'flex', alignItems: 'center', gap: 22, padding: '0 22px', background: 'rgba(255,255,255,0.03)',
+              border: '4px solid rgba(255,255,255,0.12)', opacity: ghost * (1 - Math.min(1, p * 2))}}>
+              <Padlock open={0} color="#666" size={Math.min(64, h - 70)} />
+              <span style={{fontFamily: F.display, fontSize: Math.min(54, h * 0.3), color: '#666'}}>? ? ? ? ? ?</span>
             </div>
-            <Padlock open={open} color={open > 0.5 ? C.green : '#777'} size={Math.min(64, h - 70)} />
+            {shown ? (
+              <div style={{position: 'absolute', inset: 0, borderRadius: 16, display: 'flex', alignItems: 'center', gap: 22, padding: '0 22px',
+                background: 'rgba(255,255,255,0.06)', border: `4px solid ${open > 0.5 ? C.green : 'rgba(255,255,255,0.2)'}`, transform: `translateX(${(1 - p) * 120}px)`, opacity: Math.min(1, p * 2)}}>
+                <Glyph icon={it.icon} size={Math.min(140, h - 60)} />
+                <div style={{flex: 1, minWidth: 0}}>
+                  <div style={{fontFamily: F.display, fontSize: Math.min(58, h * 0.3), lineHeight: 1.05, color: '#fff', whiteSpace: 'nowrap'}}>{it.name}</div>
+                  <div style={{fontFamily: F.mono, fontSize: Math.min(30, h * 0.17), letterSpacing: 1, color: C.green, marginTop: 8}}>{it.cost}</div>
+                </div>
+                <Padlock open={open} color={open > 0.5 ? C.green : '#777'} size={Math.min(64, h - 70)} />
+              </div>
+            ) : null}
           </div>
         );
       })}

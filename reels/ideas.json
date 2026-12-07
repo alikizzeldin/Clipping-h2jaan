@@ -6843,5 +6843,126 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "wake_up": "18:41 UTC",
+  "note": "Special sources first again: today's Kick clips (the top clip 'The Sleep tight Countdown' was not kept in the cache; the one cached find, a gas-station bike for Moses, is a known side job), community finds (nothing new since 12:41), and a part 2 of our best reel (005 cheats). Best: the cheat-challenge catch, edge 8; no idea reached edge 9-10.",
+  "ideas": [
+   {
+    "format": "DON'T MISS",
+    "source": "a part 2 of our best reel (005 cheats, 233k views) + our own ranking",
+    "idea": "Beating GTA 6 unlocks only a few cheats (Unlimited Focus, Attack Force, Cycle Weather); most need their own challenge: Max Ammo 25 bronze range medals, Infinite Ammo 25 silver, Unlimited Nitrous 50 stunt jumps, Body Armor 100 workouts, Rhino Tank every survival challenge, Lazer every challenge",
+    "demand": 9,
+    "edge": 8,
+    "payoff": 8,
+    "retention": 8,
+    "visual": 7,
+    "confidence": 8,
+    "score": 8.1,
+    "angle": "Not the cheat list every site posts: the catch (beating the story unlocks only a few cheats) and what the best cheats actually cost to unlock, cheapest to hardest.",
+    "chosen": "063-cheat-challenges",
+    "why_not": "",
+    "sources": [
+     "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
+     "https://meowdb.com/gta6/cheats"
+    ],
+    "note": "GameRant and MeowDB agree on 60 of 61 unlock conditions. Left out: the $250,000 cheat (story vs $250,000 from fenced goods: the sources disagree), the Unlimited Focus code (differs), and whether challenge progress counts before the story ends (one source). Edge 8, not 9: the lists exist; the angle is the catch plus the ranking."
+   },
+   {
+    "format": "MONEY FILE",
+    "source": "today's Kick clip (diecastleaue: 'Found a hidden motorcycle at Gas station')",
+    "idea": "A motorcycle hidden in a gas station back room that Moses Watkins wants (Steal Vehicles for Moses, Chapter 2)",
+    "demand": 7,
+    "edge": 6,
+    "payoff": 7,
+    "retention": 6,
+    "visual": 9,
+    "confidence": 7,
+    "score": 6.8,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Not a new find: the Chapter 2 'Steal Vehicles for Moses' list (game8, Thumb Wars) already covers it.",
+    "sources": [
+     "https://thethumbwars.com/gta-6-all-of-moses-vehicles-locations-and-how-to-steal-them-cleanly-in-chapter-2s-steal-vehicles-for-moses/",
+     "https://game8.co/games/GTA-6/archives/638877"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "community (modded clips, Dec 5-6)",
+    "idea": "Myth bust: the GTA 6 snow clips are modded; Rockstar has announced no snow; GTA Online gets snow every December",
+    "demand": 9,
+    "edge": 8,
+    "payoff": 7,
+    "retention": 7,
+    "visual": 5,
+    "confidence": 7,
+    "score": 7.3,
+    "angle": "What is actually true about the snow clips: modded, not obtainable, and what GTA Online's December snow suggests.",
+    "chosen": false,
+    "why_not": "Re-rated from 12:41; still behind (7.3) and no snow footage.",
+    "sources": [
+     "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
+     "https://pro-gamer.gg/gta-6-hidden-snow-weather-vice-city-leonida-clips/"
+    ]
+   },
+   {
+    "format": "MONEY FILE",
+    "source": "cheat guides",
+    "idea": "The $250,000 cheat: how it unlocks",
+    "demand": 9,
+    "edge": 7,
+    "payoff": 8,
+    "retention": 7,
+    "visual": 6,
+    "confidence": 5,
+    "score": 7.1,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Sources disagree (finish the story vs earn $250,000 from fenced goods).",
+    "sources": [
+     "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
+     "https://meowdb.com/gta6/cheats"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "source": "cheat guides",
+    "idea": "How to enter cheats (phone, hold L1 + R1, D-pad code)",
+    "demand": 8,
+    "edge": 3,
+    "payoff": 6,
+    "retention": 5,
+    "visual": 6,
+    "confidence": 9,
+    "score": 5.8,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Already in 005 and m105; the game shows it.",
+    "sources": [
+     "https://meowdb.com/gta6/cheats"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "community (Dec 5)",
+    "idea": "A Liberty City postcard in the seventh slot behind the Starlet Motel desk (GTA 7 theory)",
+    "demand": 8,
+    "edge": 5,
+    "payoff": 6,
+    "retention": 7,
+    "visual": 7,
+    "confidence": 9,
+    "score": 6.8,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Saturated; speculative payoff.",
+    "sources": [
+     "https://www.dexerto.com/gaming/gta-6-players-convinced-postcard-easter-egg-confirms-gta-7s-setting-3434279/",
+     "https://gamerant.com/gta-6-gta-7-location-easter-egg-liberty-city/"
+    ]
+   }
+  ]
  }
 ]
