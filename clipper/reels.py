@@ -100,7 +100,7 @@ def episode_id(plan: dict) -> str:
 # Reel 061 said "GTA 6 never explains these 3 car tricks"; a story mission teaches one of
 # them, and the top comment said so. From these episodes on, such a hook (and every
 # HIDDEN FEATURE reel, whose label makes the same claim) needs a claim_check in plan.json.
-CLAIM_CHECK_FROM = {"reel": 62, "manual": 144}
+CHECKS_FROM = {"reel": 62, "manual": 144}
 ABSOLUTE_CLAIM = re.compile(
     r"\bnever (?:explains?|tells?|shows?|teach(?:es)?|mentions?)\b"
     r"|\b(?:doesn'?t|does not|won'?t|will not) (?:tell|explain|show|teach)\b"
@@ -132,7 +132,7 @@ def claim_problems(plan: dict, script: str = "") -> list[str]:
     "checked": "what was searched and found", "sources": ["url", ...]}, ...]}
     """
     kind = "manual" if is_manual(plan) else "reel"
-    if int(plan.get("episode", 0)) < CLAIM_CHECK_FROM[kind]:
+    if int(plan.get("episode", 0)) < CHECKS_FROM[kind]:
         return []
     claims = hook_claims(plan, script)
     hidden_series = str(plan.get("reel", {}).get("series", "")).upper() == "HIDDEN FEATURE"
@@ -155,6 +155,41 @@ def claim_problems(plan: dict, script: str = "") -> list[str]:
             problems.append(f"{name}: set taught_in_game to true or false after checking.")
         if len(str(item.get("checked", ""))) < 20 or not item.get("sources"):
             problems.append(f"{name}: say what you searched and found (checked) and list the sources.")
+    return problems
+
+
+# How an idea is rated (PLAYBOOK step 3). `edge` is what the reel gives that the top
+# search results and reels on the topic don't. Coverage used to count as demand, so the
+# most-covered topics scored best and reels like 061 (three car tricks every guide lists)
+# got made. The owner's rule: be special sometimes, or at least redo something useful.
+RATING_WEIGHTS = {"demand": 0.15, "edge": 0.25, "payoff": 0.20, "retention": 0.15, "visual": 0.10, "confidence": 0.15}
+MIN_EDGE = 7
+MIN_SCORE = 7.0
+
+
+def rating_score(rating: dict) -> float:
+    return round(sum(weight * float(rating[key]) for key, weight in RATING_WEIGHTS.items()), 1)
+
+
+def idea_problems(plan: dict) -> list[str]:
+    """Why the idea is not good enough to make (empty: fine). Episodes before CHECKS_FROM are exempt."""
+    kind = "manual" if is_manual(plan) else "reel"
+    if int(plan.get("episode", 0)) < CHECKS_FROM[kind]:
+        return []
+    rating = plan.get("rating") or {}
+    missing = [key for key in RATING_WEIGHTS if not isinstance(rating.get(key), (int, float))]
+    if missing:
+        return [f"the rating has no {', '.join(missing)}: rate it with PLAYBOOK step 3."]
+    problems = []
+    if rating["edge"] < MIN_EDGE:
+        problems.append(f"edge {rating['edge']}: the top results already say this. Find what they miss (a deeper "
+                        f"step, the catch, numbers, a ranking, a myth busted, a new find) or pick another idea.")
+    if rating["confidence"] < 7:
+        problems.append(f"confidence {rating['confidence']}: two sources must agree on every claim.")
+    if rating_score(rating) < MIN_SCORE:
+        problems.append(f"score {rating_score(rating)} (needs {MIN_SCORE}).")
+    if len(str(plan.get("angle") or "").strip()) < 25:
+        problems.append("angle: say in one line what this reel gives that the top results and reels on the topic don't.")
     return problems
 
 

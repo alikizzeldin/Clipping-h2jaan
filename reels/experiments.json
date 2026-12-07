@@ -20,7 +20,7 @@
    "arms": {
     "steps": "The usual walkthrough: hook, then step 01, 02, 03…, the payoff last.",
     "payoff_first": "Show the reward or the twist within the first 3 seconds (the item, the money, the reveal on screen), then \"here's how\": fast steps, and a last bonus detail at the end.",
-    "countdown": "Three quick items building to the best one (#3, #2, #1): one secret per item, 6–8 seconds each, the best saved for last. Each item needs its own two sources, and the hook's claim must hold for all three: a countdown hook like \"never explains\" needs a claim_check entry per item (PLAYBOOK step 4)."
+    "countdown": "Three quick items building to the best one (#3, #2, #1): one secret per item, 6–8 seconds each, the best saved for last. Each item needs its own two sources, and the hook's claim must hold for all three: a countdown hook like \"never explains\" needs a claim_check entry per item (PLAYBOOK step 4). No filler: every item must pass the edge test by itself (PLAYBOOK step 3), so no basics any guide lists."
    }
   }
  ],

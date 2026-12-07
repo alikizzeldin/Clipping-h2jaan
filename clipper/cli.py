@@ -643,10 +643,12 @@ def cmd_reel(settings: Settings, args: argparse.Namespace) -> int:
         log.error("%s", exc)
         return 2
     script = folder / "script.txt"
-    claims = reels.claim_problems(plan, script.read_text(encoding="utf-8") if script.exists() else "")
-    if claims:
-        for problem in claims:
-            log.error("Claim check: %s", problem)
+    problems = [f"Idea check: {p}" for p in reels.idea_problems(plan)]
+    problems += [f"Claim check: {p}" for p in
+                 reels.claim_problems(plan, script.read_text(encoding="utf-8") if script.exists() else "")]
+    if problems:
+        for problem in problems:
+            log.error("%s", problem)
         return 2
     if reels.is_manual(plan) and not args.stills:
         return _manual_reel(settings, plan, folder, args)

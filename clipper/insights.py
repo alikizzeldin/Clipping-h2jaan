@@ -15,6 +15,7 @@ from __future__ import annotations
 import json
 import re
 import statistics
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -103,6 +104,15 @@ def slot_of(when: str) -> str:
     return "20–24 UTC"
 
 
+def novelty(rating: dict | None) -> str:
+    """How original the idea was: its `edge` score (from Dec 7), or `fresh` for older reels."""
+    rating = rating or {}
+    value = rating.get("edge", rating.get("fresh"))
+    if not isinstance(value, (int, float)):
+        return ""
+    return "special (9–10)" if value >= 9 else "useful (7–8)" if value >= 7 else "common (≤6)"
+
+
 def _episode_folder(episodes: Path, number: int) -> Path | None:
     hits = sorted(episodes.glob(f"{number:03d}-*"))
     return hits[0] if hits else None
@@ -158,6 +168,7 @@ def reel_rows(published: dict[str, dict], episodes: Path) -> list[dict[str, Any]
             "series": reel.get("series") or "",
             "kind": plan.get("kind") or "",
             "look": reel.get("style") or "",
+            "novelty": novelty(plan.get("rating")),
             "voice": voice,
             "hook": hook,
             "hook_words": len(hook.split()),
@@ -242,8 +253,13 @@ def summarize(rows: list[dict], now: datetime | None = None) -> dict[str, Any]:
         except ValueError:
             continue
         weeks.setdefault(f"{year}-W{week:02d}", []).append(r)
+    # The narrator outweighs everything else, so the other tables compare narrated
+    # reels only (once there are enough of them) and the voice can't hide the rest.
+    narrated = [r for r in rows if r["voice"] == "elevenlabs"]
+    fair = narrated if sum(r["ig_measured"] for r in narrated) >= 10 else rows
     return {
         "updated_at": now.isoformat(timespec="seconds"),
+        "fair": "narrated" if fair is narrated else "all",
         "reels": len(rows),
         "measured": len(measured),
         "median": {
@@ -255,9 +271,10 @@ def summarize(rows: list[dict], now: datetime | None = None) -> dict[str, Any]:
         },
         "weeks": [{"week": w, "reels": len(m), "ig_views": _median(r["ig_views"] for r in m),
                    "watched_pct": _median(r["watched_pct"] for r in m)} for w, m in sorted(weeks.items())],
-        "by": {field: compare(rows, field, "ig_views")
-               for field in ("voice", "series", "hook_shape", "length", "slot", "look")},
-        "watch_by": {field: compare(rows, field, "watched_pct") for field in ("voice", "series", "hook_shape", "length")},
+        "by": {field: compare(rows if field == "voice" else fair, field, "ig_views")
+               for field in ("voice", "novelty", "series", "hook_shape", "length", "slot", "look")},
+        "watch_by": {field: compare(rows if field == "voice" else fair, field, "watched_pct")
+                     for field in ("voice", "novelty", "series", "hook_shape", "length")},
         "yt_by": {field: compare(rows, field, "yt_views") for field in ("series", "hook_shape", "length", "slot")},
         "experiments": experiments(rows),
         "top": sorted(measured, key=lambda r: r["ig_views"], reverse=True)[:5],
@@ -282,11 +299,14 @@ def markdown(summary: dict[str, Any], rows: list[dict]) -> str:
         "when they share and save it.",
         "",
     ]
+    if summary.get("fair") == "narrated":
+        out += ["Every table but Narrator compares narrated (ElevenLabs) reels only: the voice outweighs everything",
+                "else, so mixing voices would hide what the rest changes.", ""]
     if summary["weeks"]:
         out += ["## By week", "", "| Week | Reels | Median IG views | Watched % |", "|---|---|---|---|"]
         out += [f"| {w['week']} | {w['reels']} | {w['ig_views']} | {w['watched_pct']} |" for w in summary["weeks"]]
         out.append("")
-    names = {"voice": "Narrator", "series": "Format", "hook_shape": "Hook shape", "length": "Length", "slot": "Posting time", "look": "Look"}
+    names = {"voice": "Narrator", "novelty": "Originality", "series": "Format", "hook_shape": "Hook shape", "length": "Length", "slot": "Posting time", "look": "Look"}
     for field, groups in summary["by"].items():
         shown = [g for g in groups if g["reels"] >= MIN_GROUP]
         if not shown:
@@ -354,10 +374,14 @@ def next_arms(rows: list[dict], config: dict) -> dict[str, Any]:
         name, arms = exp["name"], list((exp.get("arms") or {}).keys())
         if not arms:
             continue
+        # The voice outweighs everything else (Kokoro cut views by 87%), so judge an
+        # experiment on the voice most of its measured reels have, not a mix.
+        voices = Counter(r.get("voice") for r in rows if r["ig_measured"] and (r.get("experiment") or {}).get(name))
+        judged = voices.most_common(1)[0][0] if voices else None
         stats = []
         for arm in arms:
             members = [r for r in rows if (r.get("experiment") or {}).get(name) == arm]
-            measured = [r for r in members if r["ig_measured"]]
+            measured = [r for r in members if r["ig_measured"] and r.get("voice") == judged]
             stats.append({"arm": arm, "reels": len(members), "measured": len(measured),
                           "ig_views": _median(r["ig_views"] for r in measured),
                           "watched_pct": _median(r["watched_pct"] for r in measured)})
@@ -375,7 +399,8 @@ def next_arms(rows: list[dict], config: dict) -> dict[str, Any]:
                 verdict = f"NO CLEAR WINNER after {2 * need} each: keep the simplest arm and move on"
             else:
                 verdict = "no clear winner yet: keep collecting"
-        out["experiments"].append({"name": name, "question": exp.get("question", ""), "arms": stats, "verdict": verdict})
+        out["experiments"].append({"name": name, "question": exp.get("question", ""), "arms": stats,
+                                   "verdict": verdict, "judged_voice": judged or ""})
     return out
 
 
@@ -384,7 +409,8 @@ def next_text(plan: dict[str, Any], config: dict) -> str:
              "Put this in plan.json: \"experiment\": " + json.dumps(plan["use"]), ""]
     for exp in plan["experiments"]:
         lines.append(f"## {exp['name']}: {exp['question']}")
-        lines.append(f"Next reel: **{plan['use'][exp['name']]}** · {exp['verdict']}")
+        lines.append(f"Next reel: **{plan['use'][exp['name']]}** · {exp['verdict']}"
+                     + (f" (judged on {exp['judged_voice']} reels only)" if exp.get("judged_voice") else ""))
         for a in exp["arms"]:
             how = ((next(e for e in config["active"] if e["name"] == exp["name"]).get("arms") or {}).get(a["arm"]) or "")
             lines.append(f"- {a['arm']}: {a['reels']} reels ({a['measured']} measured) · median views {a['ig_views']} · "

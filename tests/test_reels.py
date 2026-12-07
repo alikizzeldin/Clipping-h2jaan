@@ -36,6 +36,7 @@ def test_every_saved_episode_plan_is_complete():
         assert p["rating"]["score"] >= 7 and len(p["sources"]) >= 2
         script = folder / "script.txt"
         assert not reels.claim_problems(p, script.read_text() if script.exists() else ""), folder.name
+        assert not reels.idea_problems(p), folder.name
 
 
 def test_metadata_is_english_then_arabic_and_fits():
@@ -145,3 +146,19 @@ def test_soft_hooks_pass_but_the_hidden_feature_label_is_a_claim():
     assert reels.claim_problems(_hook_plan(series="HIDDEN FEATURE"), script)
     assert reels.hook_claims(_hook_plan(kicker="NOBODY TELLS YOU")) == ["nobody"]
     assert reels.claim_problems(_hook_plan(episode=143, manual=True, series="HIDDEN FEATURE"), script) == []
+
+
+def test_an_idea_everyone_has_covered_is_not_made():
+    rating = {"demand": 9, "edge": 5, "payoff": 8, "retention": 8, "visual": 8, "confidence": 8}
+    plan_ = {"episode": 62, "rating": rating, "angle": "three car tricks from the usual guides"}
+    problems = reels.idea_problems(plan_)
+    assert len(problems) == 1 and problems[0].startswith("edge 5")  # scores 7.4, but adds nothing new
+    rating["edge"] = 8
+    assert reels.idea_problems(plan_) == []
+    assert reels.rating_score(dict.fromkeys(rating, 8)) == 8.0
+    assert reels.idea_problems({**plan_, "rating": dict.fromkeys(rating, 7)}) == []
+    assert reels.idea_problems({**plan_, "rating": {**dict.fromkeys(rating, 7), "edge": 8, "demand": 4}})[0] \
+        .startswith("score 6.8")
+    assert reels.idea_problems({**plan_, "angle": ""})[0].startswith("angle")
+    assert reels.idea_problems({"episode": 62, "rating": {"score": 9}})[0].startswith("the rating has no demand, edge")
+    assert reels.idea_problems({"episode": 61, "rating": {"score": 9}}) == []

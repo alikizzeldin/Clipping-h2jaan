@@ -130,51 +130,112 @@ What we know (keep this list current):
    used) trailed. Spread the formats.
 6. **Viewers fact-check the hook.** A false framing costs more trust than it
    wins clicks. See "Caught by viewers" below and step 4.
+7. **Special beats famous.** Fresh ideas (fresh 8–10) were watched 45% of the
+   way, the rest 34–40%; the most-covered topics got no more views. The report's
+   "Originality" table tracks it from now on. Steps 2–3.
 
 Caught by viewers (read before you write; add every correction the owner passes on):
 - **061, Dec 7:** "GTA 6 never explains these 3 car tricks." Top comment: "There's
   literally a whole mission explaining the second one." The WAiNK car scan is
-  taught in the story. Lesson: check the hook's claim for every item; list and
+  taught in the story. Lessons: check the hook's claim for every item; list and
   countdown reels are the riskiest, because tips pulled from "things the game
-  doesn't tell you" articles often are taught somewhere.
+  doesn't tell you" articles often are taught somewhere. And the owner: no more
+  simple things everyone is already talking about (steps 2–3).
 
-## 2. Find what players want right now
+## 2. Find something worth a reel: special, or a useful redo
 
-Use web search. Look for what GTA 6 players are searching and talking about
-today. Rotate the formats so the feed never feels samey; each has its series
-label (`reel.series` in plan.json):
+The owner's rule (Dec 7): **never a reel about a simple thing everyone is already
+talking about. Be special sometimes, or at least redo something useful.** Reel
+061 ("3 car tricks": a door slam, the car scanner, auto drive) was exactly what
+every "things GTA 6 doesn't tell you" list already had, and one of them is taught
+in the story. Our own numbers agree: the freshest ideas (fresh 8–10) were watched
+45% of the way, the rest 34–40%, and the most-covered topics (demand 9–10) got no
+more views than the rest.
+
+**Where special ideas come from** (look here first, every wake-up):
+- **Today's Kick clips:** `footage.py fetch` pulls the most-viewed GTA 6 clips of
+  the day and week. Read their titles: streamers find things live (a rare event,
+  a strange NPC, a glitch, a hidden interaction). The clip is both a source and
+  the footage.
+- **Fresh community finds:** search Reddit (r/GTA6, r/GTAVI), X and YouTube for
+  discoveries from the last 48 hours, before the big sites write them up. A
+  find needs a second source: another post or clip that shows it, or an outlet.
+- **Your own synthesis:** a ranking or a number nobody has published, built from
+  several guides: money per minute of every method, the five priciest legendary
+  animals ranked by effort, which property pays itself back first.
+- **Myth busts:** a viral claim that is wrong, with proof ("Stop dialing GTA 6
+  cheat numbers" did well).
+- **Connections:** the real Florida place behind a Leonida spot, a link to an
+  older Rockstar game, a detail that changes how a mission reads.
+- **The part guides skip:** a known topic, but the catch, the faster way, the
+  exact number, or the mistake most players make.
+- **A part 2 of a top reel:** `insights` shows our best; go deeper on it.
+
+**Never make:**
+- Basic controls, menus and settings, or anything the game shows on screen or
+  teaches in a mission or tutorial (how to auto drive, open the phone, equip
+  armour, scan a car).
+- A topic the top 5 search results all cover the same way, unless you add
+  something they don't (an edge of 7 or more, step 3).
+- A topic we have already done (read `reels/ideas.json` and the episodes).
+
+Rotate the formats so the feed never feels samey; each has its series label
+(`reel.series` in plan.json):
 
 | Format | Series label | Examples |
 |---|---|---|
 | Secret / hidden location / hidden trophy | SECRET FILE | the UFO abduction, a secret mission, a hidden vehicle |
 | Easter egg / reference | EASTER EGG | nods to old GTA games, films, real places |
-| Money | MONEY FILE | fastest money, what to never sell, a hidden payout |
-| Warning / missable | DON'T MISS | "do this before Chapter 2", things you lose forever |
-| Hidden feature / setting | HIDDEN FEATURE | a phone app trick, a setting that changes everything |
+| Money | MONEY FILE | a ranking of money methods, what to never sell, a hidden payout |
+| Warning / missable | DON'T MISS | "do this before Chapter 2", things you lose forever, the catch in a mission |
+| Hidden feature | HIDDEN FEATURE | a mechanic the game never teaches and most guides miss (claim_check, step 7); never a basic control |
 | News | GTA 6 NEWS | Rockstar announcements, updates, records, GTA Online news |
 
 News must come from Rockstar (Newswire) or two major outlets, be under 48
-hours old, and say when it happened. Read `reels/ideas.json` and the
-existing episodes first: never repeat a topic. Collect at least 6 candidates.
+hours old, and say when it happened. Collect at least 6 candidates, and at
+least 2 of them from the "special" sources above.
 
 ## 3. Rate every idea (1–10 each)
 
+First do the **saturation test** for each idea: search it, open the top 5
+results and look at the top GTA 6 reels and Shorts on it. Then write its
+`angle`: one line naming what OUR reel gives that they don't. If you can't
+write one, its edge is 6 or less.
+
 | | Weight | Meaning |
 |---|---|---|
-| demand | 0.25 | how many players want this today (searches, how many sites cover it) |
+| demand | 0.15 | how many PLAYERS want this today (searches, questions, comments), never how many sites cover it |
+| edge | 0.25 | what our reel adds that the top results and reels on it don't (scale below) |
 | payoff | 0.20 | how useful or jaw-dropping the reveal is |
-| retention | 0.20 | is there a payoff worth waiting for at the END (a reward, a twist, a number) |
-| fresh | 0.10 | new, or not yet everywhere |
+| retention | 0.15 | is there a payoff worth waiting for at the END (a reward, a twist, a number) |
 | visual | 0.10 | can we show it (footage from Kick clips, or motion graphics) |
 | confidence | 0.15 | how sure we are it is true |
 
-score = 0.25·demand + 0.2·payoff + 0.2·retention + 0.1·fresh + 0.1·visual + 0.15·confidence, one decimal.
+score = 0.15·demand + 0.25·edge + 0.2·payoff + 0.15·retention + 0.1·visual + 0.15·confidence, one decimal.
 
-**Gate:** confidence ≥ 7 and score ≥ 7.0. Confidence ≥ 7 needs at least TWO
-independent sources that agree on every claim you will say. Append all rated
-ideas of the day to `reels/ideas.json` (date, idea, scores, score, chosen,
+**Edge:**
+- **10:** we are among the first: a find from the last 48 hours (a streamer's
+  clip, a community post) confirmed by a second source, barely covered yet.
+- **9:** something nobody has published: our own ranking or calculation from
+  several guides, a comparison, a connection.
+- **8:** a known topic plus what most coverage misses: the deeper step, the
+  catch, the exact number, a faster way, a myth busted.
+- **7:** a useful redo: a known topic done clearly better than what is out
+  there (the steps that actually work, the common mistake fixed).
+- **5–6:** the same information as the top results, told well. Fails.
+- **1–4:** basics, controls, menus, what the game teaches, what every GTA 6
+  page already posted. Fails.
+
+**Gate:** confidence ≥ 7, edge ≥ 7 and score ≥ 7.0. Confidence ≥ 7 needs at
+least TWO independent sources that agree on every claim you will say.
+**Special quota:** at least one reel in three is special (edge 9–10). If
+neither of the last two reels was, spend this wake-up's research on the special
+sources first and make one if any passes. Re-rate ideas kept from earlier days
+with this table before using them. Append all rated ideas of the day to
+`reels/ideas.json` (date, idea, scores including edge, score, angle, chosen,
 why-not, sources). Make the best idea that passes. If none passes, make none:
-write why in ideas.json and stop.
+write why in ideas.json and stop. `python -m clipper reel` refuses a plan whose
+`rating` lacks edge, has edge under 7 or scores under 7.0, or has no `angle`.
 
 ## 4. Write the script: built to be watched to the end
 
@@ -421,7 +482,7 @@ Rules:
 
 Copy the structure of `reels/episodes/002-chapter-1-money/plan.json`:
 `episode`, `kind`, `topic`, `title {en, ar}`, `summary`, `summary_ar`, `keywords`,
-`rating`, `sources`, `claim_check` (when the hook says the game hides or never
+`rating` (all six scores, edge included, and score), `angle` (step 3), `sources`, `claim_check` (when the hook says the game hides or never
 teaches something, and for every HIDDEN FEATURE reel: `{"claim": "...", "items":
 [{"item": "...", "taught_in_game": false, "checked": "what you searched and
 found", "sources": ["url"]}]}`; one entry per item in a list or countdown),

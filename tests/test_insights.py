@@ -108,3 +108,21 @@ def test_a_clear_winner_is_called_only_with_enough_measured_reels():
 def test_a_small_lead_is_not_a_win():
     rows = _rows_for([("follow", [1000, 1100, 1200]), ("question", [1100, 1150, 1250]), ("loop", [900, 1000, 950])])
     assert "no clear winner" in insights.next_arms(rows, CONFIG)["experiments"][0]["verdict"]
+
+
+def test_originality_uses_edge_then_fresh():
+    assert insights.novelty({"edge": 9, "fresh": 3}) == "special (9–10)"
+    assert insights.novelty({"fresh": 7}) == "useful (7–8)"
+    assert insights.novelty({"edge": 5}) == "common (≤6)"
+    assert insights.novelty(None) == ""
+
+
+def test_an_experiment_is_judged_on_one_voice():
+    rows = _rows_for([("follow", [1000, 1100, 1200]), ("question", [1500, 1600, 1700]), ("loop", [900, 1000, 950])])
+    for r in rows:
+        r["voice"] = "elevenlabs"
+    trial = [{"experiment": {"ending": "follow"}, "ig_measured": True, "ig_views": 5000, "watched_pct": 60,
+              "voice": "chatterbox"}]
+    exp = insights.next_arms(rows + trial, CONFIG)["experiments"][0]
+    assert exp["verdict"].startswith("DECIDED: question") and exp["judged_voice"] == "elevenlabs"
+    assert exp["arms"][0]["reels"] == 4 and exp["arms"][0]["measured"] == 3  # the trial reel counts, isn't judged
