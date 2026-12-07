@@ -529,3 +529,42 @@ export const TilesCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) => {
     </Row>
   );
 };
+
+// Spray paint on a wall: every word waits as a thin stencil outline; when it is said, paint
+// sprays in from left to right with an overspray glow, and a drip or two runs down from it.
+// The word being said is in the accent colour, words already said dry to white.
+export const SprayCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) => {
+  const size = sizeOf(92);
+  const accent = accentOf();
+  return (
+    <Row y={y} enter={enter} gap="16px 28px">
+      {words.map((w, i) => {
+        const txt = clean(w).toUpperCase();
+        const on = isActive(w, t);
+        const said = t >= w.start - 0.03;
+        const spray = interpolate(t, [w.start - 0.03, w.start + Math.min(0.24, Math.max(0.1, (w.end - w.start) * 0.7))], [0, 1], clamp);
+        const run = interpolate(t, [w.start + 0.1, w.start + 0.8], [0, 1], {...clamp, easing: (q) => 1 - Math.pow(1 - q, 2)});
+        const paint = on ? accent : '#ffffff';
+        const key = `${w.start.toFixed(2)}${txt}`;
+        const drips = [0, 1].map((k) => ({x: 12 + random(`spx${key}${k}`) * 72, len: 22 + random(`spl${key}${k}`) * 44, show: k === 0 || random(`sps${key}`) > 0.5}));
+        const text: React.CSSProperties = {fontFamily: fontOf(), fontSize: size, lineHeight: 1.05, whiteSpace: 'nowrap'};
+        return (
+          <span key={i} style={{position: 'relative', display: 'inline-block'}}>
+            <span style={{...text, color: 'rgba(8,8,12,0.35)', WebkitTextStroke: '3px rgba(255,255,255,0.7)'}}>{txt}</span>
+            {said ? (
+              <span style={{...text, position: 'absolute', left: 0, top: 0, color: paint, WebkitTextStroke: '10px #0b0b0f', paintOrder: 'stroke fill',
+                textShadow: `0 0 14px ${paint}aa, 0 0 34px ${paint}55`,
+                WebkitMaskImage: `linear-gradient(100deg, #000 ${spray * 130 - 30}%, transparent ${spray * 130}%)`}}>{txt}</span>
+            ) : null}
+            {said ? drips.filter((d) => d.show).map((d, k) => (
+              <span key={k} style={{position: 'absolute', left: `${d.x}%`, top: '82%', width: 9, height: d.len * run, background: paint,
+                borderRadius: '0 0 6px 6px', boxShadow: '0 0 0 3px #0b0b0f'}}>
+                <span style={{position: 'absolute', left: -3, bottom: -6, width: 15, height: 15, borderRadius: 8, background: paint, opacity: run}} />
+              </span>
+            )) : null}
+          </span>
+        );
+      })}
+    </Row>
+  );
+};

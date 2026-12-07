@@ -201,6 +201,25 @@ export const Spotlight: React.FC = () => {
   );
 };
 
+// A painted concrete wall: a still concrete texture laid softly over everything, two clouds of
+// old overspray in the corners and a scatter of paint flecks (all static, so it stays cheap).
+export const Wall: React.FC = () => (
+  <AbsoluteFill>
+    <svg width="1080" height="1920" style={{position: 'absolute', opacity: 0.16, mixBlendMode: 'overlay'}}>
+      <filter id="concrete">
+        <feTurbulence type="fractalNoise" baseFrequency="0.018 0.6" numOctaves="3" seed={7} />
+        <feColorMatrix type="saturate" values="0" />
+      </filter>
+      <rect width="1080" height="1920" filter="url(#concrete)" />
+    </svg>
+    <AbsoluteFill style={{mixBlendMode: 'screen', background: `radial-gradient(circle at 104% 18%, ${C.pink}33 0%, rgba(0,0,0,0) 26%), radial-gradient(circle at -4% 86%, ${C.teal}2e 0%, rgba(0,0,0,0) 28%)`}} />
+    {Array.from({length: 18}).map((_, k) => (
+      <div key={k} style={{position: 'absolute', left: (k % 2 ? 980 : 10) + random(`wfx${k}`) * 90, top: 300 + random(`wfy${k}`) * 1500,
+        width: 4 + random(`wfs${k}`) * 10, height: 4 + random(`wfs${k}`) * 10, borderRadius: '50%', background: [C.pink, C.green, C.teal][k % 3], opacity: 0.55}} />
+    ))}
+  </AbsoluteFill>
+);
+
 const PARTS: Record<FinishFx, React.FC> = {
   vignette: () => <Vignette />,
   scanlines: Scanlines,
@@ -215,6 +234,7 @@ const PARTS: Record<FinishFx, React.FC> = {
   grid: Grid,
   lens: Lens,
   spotlight: Spotlight,
+  wall: Wall,
 };
 
 export const FinishStack: React.FC<{fx: FinishFx[]}> = ({fx}) => (

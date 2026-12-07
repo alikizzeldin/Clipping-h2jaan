@@ -1273,6 +1273,41 @@
    "scene": "pacifist",
    "variant": "police: a top-down street map: three police cars with flashing lights close in on red enemy dots that grey out, the player dot hides behind cover (YOU · HIDING); LET THE COPS DO IT chip",
    "new": true
+  },
+  {
+   "date": "2026-12-07",
+   "episode": "061-car-tricks",
+   "scene": "cartrick",
+   "variant": "door: #3 DOOR SLAM: a top-down street, a pink car rolls up beside a pedestrian on the sidewalk, Square presses and the driver's door swings out, knocking them over with a BONK burst; XBOX: X chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-07",
+   "episode": "061-car-tricks",
+   "scene": "cartrick",
+   "variant": "scan: #2 CAR SCANNER: a phone rises in front of a parked red car, hold-Up and R1 pads, lock-on brackets and a scan line in the WAiNK app, then SECURITY · ALARM and TRACKER · ACTIVE rows slide in; BEFORE YOU STEAL IT chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-07",
+   "episode": "061-car-tricks",
+   "scene": "cartrick",
+   "variant": "setup: #1 AUTO DRIVE setup: a mini map where a gold waypoint pin drops and a dashed route draws, then HOLD ↓ and OPTIONS tiles light up and the panel letterboxes into CINEMATIC VIEW",
+   "new": true
+  },
+  {
+   "date": "2026-12-07",
+   "episode": "061-car-tricks",
+   "scene": "cartrick",
+   "variant": "drive: #1 AUTO DRIVE: a letterboxed top-down S-route, an Enable Auto Drive prompt whose Circle ring fills, the car drives the route by itself with a HANDS-FREE wheel turning, a light turns red and the car stops before it; STOPS AT RED LIGHTS chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-07",
+   "episode": "061-car-tricks",
+   "scene": "cartrick",
+   "variant": "tail: loop tail: IT'S CRAZY THAT… painted word by word with #3 #2 #1 badges, running straight back into the hook",
+   "new": true
   }
  ]
 }

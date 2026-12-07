@@ -60,5 +60,24 @@ export const PrintTitle: React.FC<TitleProps> = ({text, size, color, glitch, sty
   );
 };
 
-export const TITLES: Record<string, React.FC<TitleProps>> = {chrome: ChromeTitle, outline: OutlineTitle, neon: NeonTitle, print: PrintTitle};
+// Drip: big words sprayed on a wall: flat paint with a heavy black outline, an overspray halo
+// that flares when the word lands, and paint drips hanging from a few letters.
+export const DripTitle: React.FC<TitleProps> = ({text, size, color, glitch, style}) => {
+  const n = Math.max(1, text.length);
+  const drips = Array.from({length: Math.min(3, Math.ceil(n / 3))}).map((_, k) => ({
+    x: 8 + random(`dtx${text}${k}`) * 80, len: size * (0.18 + random(`dtl${text}${k}`) * 0.3), w: Math.max(8, size / 16),
+  }));
+  return (
+    <div style={{position: 'relative', transform: `rotate(${-1.5 + glitch * 2}deg) scale(${1 + glitch * 0.05})`, ...style}}>
+      <div style={{...base(size), position: 'relative', color, WebkitTextStroke: `${Math.max(8, size / 12)}px #0b0b0f`, paintOrder: 'stroke fill',
+        textShadow: `0 0 ${size / 8 + glitch * 40}px ${color}${glitch > 0.1 ? 'cc' : '77'}, ${size / 20}px ${size / 18}px 0 #0b0b0f`}}>{text}</div>
+      {drips.map((d, k) => (
+        <div key={k} style={{position: 'absolute', left: `${d.x}%`, top: '80%', width: d.w, height: d.len, background: color, borderRadius: `0 0 ${d.w}px ${d.w}px`,
+          boxShadow: `0 0 0 ${Math.max(3, size / 40)}px #0b0b0f`}} />
+      ))}
+    </div>
+  );
+};
+
+export const TITLES: Record<string, React.FC<TitleProps>> = {chrome: ChromeTitle, outline: OutlineTitle, neon: NeonTitle, print: PrintTitle, drip: DripTitle};
 export const lookTitle = () => TITLES[look().title];

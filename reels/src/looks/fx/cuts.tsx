@@ -358,7 +358,28 @@ const Curtain: React.FC<{f: number; n?: number}> = ({f}) => {
   );
 };
 
-const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle, burn: Burn, postcard: Postcard, plotter: Plotter, siren: Siren, curtain: Curtain};
+// A spray-can pass: a wall of fresh paint sweeps in from the left with a fuzzy leading edge and
+// splatter, covers the cut, and keeps going off to the right; each cut takes the next colour.
+const Spray: React.FC<{f: number; n?: number}> = ({f, n = 0}) => {
+  if (f < -LEAD || f > 11) return null;
+  const colors = [C.green, C.pink, C.teal, C.gold];
+  const col = colors[n % colors.length];
+  const x = interpolate(f, [-LEAD, 0, 11], [-2300, -500, 1500], {...clamp, easing: (t) => t});
+  return (
+    <AbsoluteFill style={{overflow: 'hidden'}}>
+      <div style={{position: 'absolute', top: -300, bottom: -300, left: x, width: 1900, transform: 'skewX(-12deg)', background: col}}>
+        <div style={{position: 'absolute', top: 0, bottom: 0, right: -120, width: 160, background: `linear-gradient(90deg, ${col}, ${col}00)`, filter: 'blur(18px)'}} />
+        <div style={{position: 'absolute', top: 0, bottom: 0, left: 160, width: 26, background: '#0b0b0f', opacity: 0.85}} />
+        {Array.from({length: 26}).map((_, k) => (
+          <div key={k} style={{position: 'absolute', left: 1900 + random(`spr${n}${k}`) * 220, top: 300 + random(`spy${n}${k}`) * 1920,
+            width: 6 + random(`spw${n}${k}`) * 22, height: 6 + random(`spw${n}${k}`) * 22, borderRadius: '50%', background: col}} />
+        ))}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle, burn: Burn, postcard: Postcard, plotter: Plotter, siren: Siren, curtain: Curtain, spray: Spray};
 
 export const CutFx: React.FC<{kind: CutStyle; n?: number}> = ({kind, n}) => {
   const frame = useCurrentFrame();

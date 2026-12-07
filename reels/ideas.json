@@ -6555,5 +6555,134 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "wake_up": "08:41 UTC",
+  "ideas": [
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "3 car tricks GTA 6 never explains (countdown): Square door slam; WAiNK scan of a parked car (hold Up, hold R1) shows security and tracker; Auto Drive (waypoint, hold Down + Options for the cinematic view, hold Circle; obeys traffic, stops at red lights)",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 8,
+    "fresh": 7,
+    "visual": 8,
+    "confidence": 8,
+    "score": 7.9,
+    "chosen": "061-car-tricks",
+    "why_not": "",
+    "sources": [
+     "https://www.videogameschronicle.com/guide/how-to-auto-drive-in-gta-6/",
+     "https://beebom.com/how-to-auto-drive-in-gta-6/",
+     "https://insider-gaming.com/how-to-enable-auto-drive-in-gta-6/",
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-guide-20-things-game-doesnt-tell-you/",
+     "https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/"
+    ],
+    "note": "HIDDEN FEATURE x1.14: neutral. Countdown arm: three items, best last. Left out: Auto Drive speeds (L2/R2 vs three speeds: sources differ), the Unrestricted setting (one source), boats (one source), sell value (one source)."
+   },
+   {
+    "format": "GTA 6 NEWS",
+    "idea": "Take-Two DMCA notices point to an official PC version (GitHub takedowns, an AMD port follow-up)",
+    "demand": 9,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 5,
+    "visual": 5,
+    "confidence": 8,
+    "score": 6.85,
+    "chosen": false,
+    "why_not": "The main wave was Dec 1 (over 48 h); only \"implies\" a PC release; weak visuals",
+    "sources": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
+     "https://notebookcheck.net/Take-Two-s-own-takedown-notices-all-but-confirm-GTA-VI-is-coming-to-PC.1467195.0.html"
+    ]
+   },
+   {
+    "format": "GTA 6 NEWS",
+    "idea": "A December GTA VI update expected (GTA+ month ends Dec 9)",
+    "demand": 7,
+    "payoff": 5,
+    "retention": 5,
+    "fresh": 7,
+    "visual": 4,
+    "confidence": 4,
+    "score": 5.45,
+    "chosen": false,
+    "why_not": "Speculation only; nothing from Rockstar",
+    "sources": [
+     "https://rockstarintel.com/new-gta-vi-update-released-and-heres-what-you-need-to-know/",
+     "https://news.instant-gaming.com/en/articles/23258-upd-gta-vi-is-getting-another-update-this-monday"
+    ]
+   },
+   {
+    "format": "HIDDEN FEATURE",
+    "idea": "Shove a stranded jet ski or boat back into the water (hold L1 / Square at the prompt)",
+    "demand": 6,
+    "payoff": 6,
+    "retention": 6,
+    "fresh": 7,
+    "visual": 7,
+    "confidence": 8,
+    "score": 6.5,
+    "chosen": false,
+    "why_not": "Small payoff on its own; candidate for a later countdown",
+    "sources": [
+     "https://www.ggrecon.com/articles/gta-6-tips-game-doesnt-tell-you/",
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-guide-20-things-game-doesnt-tell-you/"
+    ]
+   },
+   {
+    "format": "MONEY FILE",
+    "idea": "Marked bills carry dye packs that burst if you carry them too far; the Dye Pack Jammer from Credit Check stops it",
+    "demand": 8,
+    "payoff": 8,
+    "retention": 7,
+    "fresh": 8,
+    "visual": 7,
+    "confidence": 6,
+    "score": 7.4,
+    "chosen": false,
+    "why_not": "Details from one guide only (Insider Gaming only names a blocker)",
+    "sources": [
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-guide-20-things-game-doesnt-tell-you/",
+     "https://insider-gaming.com/30-things-you-might-have-missed-in-gta-6/"
+    ]
+   },
+   {
+    "format": "MONEY FILE",
+    "idea": "Hand stash bags to your partner and pick Fence Goods (hold D-pad Right) to sell without driving to a fence",
+    "demand": 8,
+    "payoff": 7,
+    "retention": 7,
+    "fresh": 8,
+    "visual": 6,
+    "confidence": 6,
+    "score": 7.1,
+    "chosen": false,
+    "why_not": "The two guides describe different steps",
+    "sources": [
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-guide-20-things-game-doesnt-tell-you/",
+     "https://insider-gaming.com/30-things-you-might-have-missed-in-gta-6/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "idea": "A Liberty City postcard in rack slot '107' (GTA 7 hint theory)",
+    "demand": 8,
+    "payoff": 6,
+    "retention": 7,
+    "fresh": 9,
+    "visual": 7,
+    "confidence": 9,
+    "score": 7.55,
+    "chosen": false,
+    "why_not": "7.55 -0.5 (EASTER EGG x0.75) = 7.05; speculative payoff",
+    "sources": [
+     "https://www.dexerto.com/gaming/gta-6-players-convinced-postcard-easter-egg-confirms-gta-7s-setting-3434279/",
+     "https://rockstarintel.com/first-potential-gta-7-liberty-city-hint-found-in-gta-vi/"
+    ]
+   }
+  ]
  }
 ]

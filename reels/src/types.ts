@@ -961,7 +961,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene | TunnelScene | XmasScene | PalmScene | ShowroomScene | OutlawScene | HeistScene | PacifistScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene | TunnelScene | XmasScene | PalmScene | ShowroomScene | OutlawScene | HeistScene | PacifistScene | CartrickScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1475,6 +1475,36 @@ export type PacifistScene = Base & {
   cutText?: string;
   copsAt?: number;
   chipText?: string;
+  ar?: string;
+};
+
+export type CartrickScene = Base & {
+  type: 'cartrick';
+  mode: 'door' | 'scan' | 'setup' | 'drive' | 'tail';
+  rank?: string; // "3" … "1": the countdown badge
+  label?: string; // the trick's name next to the badge
+  chipText?: string;
+  pressAt?: number;
+  slamAt?: number;
+  upAt?: number;
+  scanAt?: number;
+  r1At?: number;
+  rowsAt?: number[];
+  rows?: {k: string; v: string}[];
+  appText?: string;
+  pinAt?: number;
+  pinText?: string;
+  downAt?: number;
+  downText?: string;
+  optAt?: number;
+  optText?: string;
+  camText?: string;
+  holdAt?: number;
+  driveAt?: number;
+  redAt?: number;
+  wheelText?: string;
+  promptText?: string;
+  line?: string;
   ar?: string;
 };
 

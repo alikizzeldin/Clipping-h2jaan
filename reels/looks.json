@@ -137,6 +137,19 @@
     "cuts: curtain (red velvet stage curtains with a gold hem and a scalloped valance swing shut from both sides at the cut, then part on the next scene)",
     "finish: spotlight (two studio spotlight beams sweeping slowly across the frame from the top corners)"
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "id": "leonida-graffiti",
+   "name": "Leonida Graffiti",
+   "mood": "Every secret spray-painted on a Vice City wall: stencil captions that spray in and drip, a marker-tag top bar with a gold crown, dripping paint titles and a spray-can pass on every cut.",
+   "new_code": [
+    "captions: spray (every word waits as a thin stencil outline; when it is said, paint sprays in from left to right with an overspray glow and a drip or two runs down; the word being said is lime, words already said dry to white)",
+    "hud: tag (a strip of wall with GTA6FIED as a marker tag and a gold crown drawn over it, the series stencilled on a sprayed lime stripe, the episode in a dripping throw-up circle, and a sprayed progress line with a nozzle dot)",
+    "cuts: spray (a wall of fresh paint sweeps in from the left with a fuzzy edge and splatter, covers the cut and carries on to the right; each cut takes the next colour)",
+    "finish: wall (a still concrete texture, two clouds of old overspray in the corners and a scatter of paint flecks)",
+    "titles: drip (big words as flat spray paint with a heavy black outline, an overspray halo that flares when the word lands, and drips hanging from a few letters)"
+   ]
   }
  ],
  "ready": []

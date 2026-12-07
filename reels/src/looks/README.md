@@ -13,13 +13,13 @@ manual studio's reels and every older episode use it).
 | `fonts` | `display` (big words, captions), `brand` (kickers, top bar, card names), `mono` (labels, chips), `arabic` | the table below |
 | `displayWidth` | letter width of the display font; big words shrink to fit | the table below |
 | `ink` | text on accent chips | dark if the accent is light |
-| `captions` | `style`, `size`, `y`, `font`, `active` (palette slot) | `stroke` `box` `karaoke` `tape` `stack` `cc` `ransom` `dymo` `arcade` `lowerthird` `bubble` `typewriter` `sticker` `dimension` `dispatch` `tiles` |
-| `hud` | the top bar | `bar` `tape` `case` `ticker` `minimal` `arcade` `scorebug` `mp3` `filmstrip` `postage` `titleblock` `bodycam` `marquee` |
-| `finish` | full-frame overlays, in order | `vignette` `scanlines` `grain` `vhs` `halftone` `paper` `lightleak` `dust` `crt` `bloom` `grid` `lens` `spotlight` |
+| `captions` | `style`, `size`, `y`, `font`, `active` (palette slot) | `stroke` `box` `karaoke` `tape` `stack` `cc` `ransom` `dymo` `arcade` `lowerthird` `bubble` `typewriter` `sticker` `dimension` `dispatch` `tiles` `spray` |
+| `hud` | the top bar | `bar` `tape` `case` `ticker` `minimal` `arcade` `scorebug` `mp3` `filmstrip` `postage` `titleblock` `bodycam` `marquee` `tag` |
+| `finish` | full-frame overlays, in order | `vignette` `scanlines` `grain` `vhs` `halftone` `paper` `lightleak` `dust` `crt` `bloom` `grid` `lens` `spotlight` `wall` |
 | `grade` | the gameplay's colour: `filter`, `tint`+`blend`+`amount`, `duotone` | CSS |
-| `cut` | an overlay on every cut between scenes | `none` `flash` `shutter` `whip` `glitch` `iris` `ink` `tracking` `pageturn` `marker` `pixels` `stinger` `sparkle` `burn` `postcard` `plotter` `siren` `curtain` |
+| `cut` | an overlay on every cut between scenes | `none` `flash` `shutter` `whip` `glitch` `iris` `ink` `tracking` `pageturn` `marker` `pixels` `stinger` `sparkle` `burn` `postcard` `plotter` `siren` `curtain` `spray` |
 | `enter` | how a scene's content arrives | `zoomblur` `slide` `rise` `snap` |
-| `title` | how big words are drawn | `glitch` `chrome` `outline` `neon` `print` |
+| `title` | how big words are drawn | `glitch` `chrome` `outline` `neon` `print` `drip` |
 | `series` | tweaks per format, e.g. `{"GTA 6 NEWS": {hud: {style: 'ticker'}}}` | any of the above |
 
 ## Fonts (all open licence, in `public/fonts`, registered in `src/fonts.ts`)

@@ -431,5 +431,48 @@ export const MarqueeHud: React.FC<HudProps> = ({series, episode}) => {
   );
 };
 
-export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud, filmstrip: FilmstripHud, postage: PostageHud, titleblock: TitleblockHud, bodycam: BodycamHud, marquee: MarqueeHud};
+// A graffiti piece on a strip of wall: GTA6FIED as a marker tag with a gold crown drawn over it,
+// the series stencilled on a sprayed stripe, the episode in a dripping throw-up circle, and a
+// sprayed line along the bottom that grows with the reel (a nozzle dot at its tip).
+export const TagHud: React.FC<HudProps> = ({series, episode}) => {
+  const {frame, enter, progress} = useEnter();
+  const crown = ease(frame, 10, 30);
+  const W = 1000;
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none'}}>
+      <div style={{position: 'absolute', left: 40, top: 92, width: W, height: 156, opacity: enter, transform: `translateX(${(1 - enter) * -60}px)`}}>
+        <div style={{position: 'absolute', inset: 0, borderRadius: 10, background: 'linear-gradient(180deg, rgba(36,36,42,0.92), rgba(20,20,26,0.92))',
+          boxShadow: '0 10px 26px rgba(0,0,0,0.45)', overflow: 'hidden'}}>
+          <div style={{position: 'absolute', inset: 0, backgroundImage: 'repeating-linear-gradient(0deg, rgba(255,255,255,0.05) 0 2px, transparent 2px 38px), repeating-linear-gradient(90deg, rgba(255,255,255,0.04) 0 2px, transparent 2px 84px)'}} />
+          <div style={{position: 'absolute', right: -40, top: -60, width: 300, height: 260, borderRadius: '50%', background: `radial-gradient(circle, ${C.pink}55 0%, rgba(0,0,0,0) 65%)`}} />
+        </div>
+        <svg width={150} height={60} viewBox="0 0 150 60" style={{position: 'absolute', left: 36, top: -26}}>
+          <path d="M10 50 L18 14 L44 36 L74 6 L104 36 L130 14 L138 50 Z" fill="none" stroke={C.gold} strokeWidth={7} strokeLinejoin="round" strokeLinecap="round"
+            strokeDasharray={420} strokeDashoffset={420 * (1 - crown)} style={{filter: `drop-shadow(0 0 8px ${C.gold})`}} />
+        </svg>
+        <div style={{position: 'absolute', left: 30, top: 10, fontFamily: "'Permanent Marker', cursive", fontSize: 66, lineHeight: 1.1, color: '#ffffff', whiteSpace: 'nowrap',
+          WebkitTextStroke: '7px #0b0b0f', paintOrder: 'stroke fill', textShadow: `5px 5px 0 ${C.pink}, 0 0 22px ${C.pink}88`, transform: 'rotate(-3deg)'}}>GTA6FIED</div>
+        <div style={{position: 'absolute', left: 34, top: 100, padding: '3px 14px 3px 12px', background: C.green, transform: 'rotate(-1deg)',
+          boxShadow: `0 0 14px ${C.green}88`, borderRadius: 3}}>
+          <span style={{fontFamily: "'Black Ops One', sans-serif", fontSize: 24, letterSpacing: 3, color: '#0b0b0f', whiteSpace: 'nowrap'}}>{series}</span>
+        </div>
+        <div style={{position: 'absolute', right: 26, top: 12, width: 132, height: 132}}>
+          <div style={{position: 'absolute', inset: 0, borderRadius: '50%', background: C.teal, border: '6px solid #0b0b0f', boxShadow: `0 0 18px ${C.teal}99`}} />
+          {[0.3, 0.62].map((x, k) => (
+            <div key={k} style={{position: 'absolute', left: `${x * 100}%`, top: 118, width: 9, height: 12 + k * 10 + 14 * ease(frame, 18, 40), background: C.teal,
+              borderRadius: '0 0 6px 6px', boxShadow: '0 0 0 3px #0b0b0f'}} />
+          ))}
+          <div style={{position: 'absolute', left: 0, right: 0, top: 18, textAlign: 'center', fontFamily: F.mono, fontSize: 18, letterSpacing: 3, color: '#0b0b0f'}}>EP</div>
+          <div style={{position: 'absolute', left: 0, right: 0, top: 38, textAlign: 'center', fontFamily: "'Black Ops One', sans-serif", fontSize: 56, lineHeight: 1, color: '#0b0b0f'}}>{num(episode)}</div>
+        </div>
+      </div>
+      <div style={{position: 'absolute', left: 52, top: 262, width: (W - 24) * progress, height: 9, borderRadius: 5, background: C.green, opacity: enter,
+        boxShadow: `0 0 10px ${C.green}, 0 0 22px ${C.green}77`}}>
+        <div style={{position: 'absolute', right: -8, top: -4, width: 17, height: 17, borderRadius: 9, background: '#fff', boxShadow: `0 0 16px ${C.green}`}} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud, filmstrip: FilmstripHud, postage: PostageHud, titleblock: TitleblockHud, bodycam: BodycamHud, marquee: MarqueeHud, tag: TagHud};
 export const lookHud = () => HUDS[look().hud.style];
