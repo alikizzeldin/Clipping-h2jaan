@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T15:11:32+00:00",
- "measured_clips": 48,
+ "updated_at": "2026-12-07T13:10:16+00:00",
+ "measured_clips": 50,
  "needed_clips": 8,
  "rules": [
   {
@@ -12,7 +12,7 @@
    "evidence": {
     "clips": 4,
     "avg_views": 10,
-    "baseline": 77
+    "baseline": 96
    },
    "created_at": "2026-11-26T13:10:38+00:00"
   },
@@ -23,7 +23,7 @@
    "factor": 1.6,
    "text": "Clips from gta6fied usually get more views than the rest",
    "evidence": {
-    "clips": 26,
+    "clips": 28,
     "avg_views": 1008,
     "baseline": 12
    },
@@ -49,11 +49,24 @@
    "factor": 1.6,
    "text": "Clips that are under 30s usually get more views",
    "evidence": {
-    "clips": 24,
+    "clips": 26,
     "avg_views": 1008,
     "baseline": 12
    },
    "created_at": "2026-11-26T13:10:38+00:00"
+  },
+  {
+   "id": "auto-language-english",
+   "kind": "language",
+   "target": "English",
+   "factor": 0.6,
+   "text": "Clips in English usually get fewer views",
+   "evidence": {
+    "clips": 6,
+    "avg_views": 42,
+    "baseline": 88
+   },
+   "created_at": "2026-12-07T13:10:16+00:00"
   },
   {
    "id": "auto-language-spanish",
@@ -64,7 +77,7 @@
    "evidence": {
     "clips": 3,
     "avg_views": 7,
-    "baseline": 72
+    "baseline": 94
    },
    "created_at": "2026-11-24T21:09:05+00:00"
   },
@@ -77,7 +90,7 @@
    "evidence": {
     "clips": 3,
     "avg_views": 7,
-    "baseline": 72
+    "baseline": 94
    },
    "created_at": "2026-11-24T21:09:05+00:00"
   },
@@ -90,7 +103,7 @@
    "evidence": {
     "clips": 7,
     "avg_views": 13,
-    "baseline": 82
+    "baseline": 173
    },
    "created_at": "2026-12-02T01:18:08+00:00"
   }

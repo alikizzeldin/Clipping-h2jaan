@@ -1,13 +1,14 @@
 {
- "updated_at": "2026-12-06T15:11:32+00:00",
- "reels": 57,
- "measured": 56,
+ "updated_at": "2026-12-07T13:10:16+00:00",
+ "fair": "narrated",
+ "reels": 60,
+ "measured": 60,
  "median": {
   "ig_views": 1300.0,
-  "ig_reach": 1118.0,
+  "ig_reach": 1099.0,
   "watched_pct": 34.0,
-  "actions_per_k": 34.5,
-  "yt_views": 1007.5
+  "actions_per_k": 33.0,
+  "yt_views": 1008.0
  },
  "weeks": [
   {
@@ -19,85 +20,131 @@
   {
    "week": "2026-W48",
    "reels": 27,
-   "ig_views": 1422,
+   "ig_views": 1423,
    "watched_pct": 35
   },
   {
    "week": "2026-W49",
-   "reels": 18,
-   "ig_views": 205.0,
-   "watched_pct": 27.5
+   "reels": 21,
+   "ig_views": 209,
+   "watched_pct": 29
+  },
+  {
+   "week": "2026-W50",
+   "reels": 1,
+   "ig_views": 1377,
+   "watched_pct": 43
   }
  ],
  "by": {
+  "voice": [
+   {
+    "group": "elevenlabs",
+    "reels": 45,
+    "median": 1407,
+    "vs_rest": 7.82
+   },
+   {
+    "group": "kokoro",
+    "reels": 14,
+    "median": 179.5,
+    "vs_rest": 0.13
+   },
+   {
+    "group": "chatterbox",
+    "reels": 1,
+    "median": 1599,
+    "vs_rest": 1.23
+   }
+  ],
+  "novelty": [
+   {
+    "group": "special (9–10)",
+    "reels": 7,
+    "median": 1541,
+    "vs_rest": 1.11
+   },
+   {
+    "group": "useful (7–8)",
+    "reels": 29,
+    "median": 1407,
+    "vs_rest": 1.0
+   },
+   {
+    "group": "common (≤6)",
+    "reels": 9,
+    "median": 1348,
+    "vs_rest": 0.95
+   }
+  ],
   "series": [
    {
     "group": "GTA 6 NEWS",
     "reels": 3,
     "median": 1706,
-    "vs_rest": 1.36
-   },
-   {
-    "group": "HIDDEN FEATURE",
-    "reels": 11,
-    "median": 1398,
-    "vs_rest": 1.14
-   },
-   {
-    "group": "MONEY FILE",
-    "reels": 7,
-    "median": 1305,
-    "vs_rest": 1.01
+    "vs_rest": 1.23
    },
    {
     "group": "EASTER EGG",
-    "reels": 10,
-    "median": 969.5,
-    "vs_rest": 0.75
+    "reels": 5,
+    "median": 1552,
+    "vs_rest": 1.13
    },
    {
-    "group": "SECRET FILE",
-    "reels": 18,
-    "median": 820.5,
-    "vs_rest": 0.6
+    "group": "HIDDEN FEATURE",
+    "reels": 10,
+    "median": 1412.0,
+    "vs_rest": 1.0
+   },
+   {
+    "group": "MONEY FILE",
+    "reels": 5,
+    "median": 1348,
+    "vs_rest": 0.95
    },
    {
     "group": "DON'T MISS",
-    "reels": 7,
-    "median": 765,
-    "vs_rest": 0.59
+    "reels": 6,
+    "median": 1071.5,
+    "vs_rest": 0.76
+   },
+   {
+    "group": "SECRET FILE",
+    "reels": 16,
+    "median": 1029.0,
+    "vs_rest": 0.7
    }
   ],
   "hook_shape": [
    {
+    "group": "hidden",
+    "reels": 13,
+    "median": 1512,
+    "vs_rest": 1.09
+   },
+   {
     "group": "money",
-    "reels": 11,
-    "median": 1405,
-    "vs_rest": 1.08
+    "reels": 10,
+    "median": 1416.5,
+    "vs_rest": 1.01
    },
    {
     "group": "warning",
-    "reels": 11,
-    "median": 1378,
-    "vs_rest": 1.06
-   },
-   {
-    "group": "hidden",
-    "reels": 16,
-    "median": 1375.0,
-    "vs_rest": 1.08
-   },
-   {
-    "group": "news",
-    "reels": 3,
-    "median": 1348,
-    "vs_rest": 1.08
+    "reels": 10,
+    "median": 1388.0,
+    "vs_rest": 0.98
    },
    {
     "group": "other",
-    "reels": 15,
-    "median": 583,
-    "vs_rest": 0.42
+    "reels": 10,
+    "median": 1262.5,
+    "vs_rest": 0.89
+   },
+   {
+    "group": "news",
+    "reels": 2,
+    "median": 1527.0,
+    "vs_rest": 1.09
    }
   ],
   "length": [
@@ -105,45 +152,45 @@
     "group": "over 30s",
     "reels": 4,
     "median": 1859.0,
-    "vs_rest": 1.46
+    "vs_rest": 1.33
    },
    {
     "group": "26–30s",
-    "reels": 46,
-    "median": 1340.5,
-    "vs_rest": 4.27
+    "reels": 38,
+    "median": 1412.5,
+    "vs_rest": 1.85
    },
    {
     "group": "20–25s",
-    "reels": 6,
-    "median": 173.5,
-    "vs_rest": 0.13
+    "reels": 3,
+    "median": 396,
+    "vs_rest": 0.28
    }
   ],
   "slot": [
    {
-    "group": "15–20 UTC",
-    "reels": 15,
-    "median": 1405,
-    "vs_rest": 1.12
+    "group": "07–11 UTC",
+    "reels": 11,
+    "median": 1552,
+    "vs_rest": 1.11
    },
    {
-    "group": "07–11 UTC",
+    "group": "15–20 UTC",
     "reels": 13,
-    "median": 1398,
-    "vs_rest": 1.16
+    "median": 1470,
+    "vs_rest": 1.06
    },
    {
     "group": "11–15 UTC",
-    "reels": 12,
-    "median": 1240.5,
-    "vs_rest": 0.94
+    "reels": 8,
+    "median": 1400.5,
+    "vs_rest": 1.0
    },
    {
     "group": "20–24 UTC",
-    "reels": 14,
-    "median": 790.0,
-    "vs_rest": 0.59
+    "reels": 11,
+    "median": 1208,
+    "vs_rest": 0.85
    },
    {
     "group": "03–07 UTC",
@@ -156,146 +203,180 @@
    {
     "group": "leonida-sports-night",
     "reels": 4,
-    "median": 1526.0,
-    "vs_rest": 1.23
+    "median": 1528.5,
+    "vs_rest": 1.11
    },
    {
     "group": "leonida-y2k",
     "reels": 4,
-    "median": 1520.0,
-    "vs_rest": 1.23
+    "median": 1521.5,
+    "vs_rest": 1.1
    },
    {
     "group": "leonida-arcade",
     "reels": 4,
     "median": 1463.0,
-    "vs_rest": 1.15
+    "vs_rest": 1.04
    },
    {
     "group": "?",
     "reels": 15,
-    "median": 1417,
-    "vs_rest": 1.15
+    "median": 1418,
+    "vs_rest": 1.01
    },
    {
     "group": "vice-tape",
     "reels": 4,
-    "median": 1399.0,
-    "vs_rest": 1.08
+    "median": 1400.0,
+    "vs_rest": 1.0
    },
    {
     "group": "evidence-locker",
     "reels": 4,
-    "median": 1338.5,
-    "vs_rest": 1.03
+    "median": 1339.0,
+    "vs_rest": 0.95
    },
    {
     "group": "leonida-sunset",
     "reels": 3,
     "median": 1295,
-    "vs_rest": 0.99
+    "vs_rest": 0.91
    },
    {
     "group": "leonida-herald",
     "reels": 4,
     "median": 910.0,
-    "vs_rest": 0.7
+    "vs_rest": 0.65
    },
    {
-    "group": "leonida-postcard",
-    "reels": 4,
-    "median": 381.5,
-    "vs_rest": 0.28
-   },
-   {
-    "group": "leonida-blueprint",
-    "reels": 4,
-    "median": 193.0,
-    "vs_rest": 0.14
+    "group": "leonida-graffiti",
+    "reels": 1,
+    "median": 1377,
+    "vs_rest": 0.97
    },
    {
     "group": "leonida-noir",
-    "reels": 4,
-    "median": 160.5,
-    "vs_rest": 0.12
+    "reels": 1,
+    "median": 546,
+    "vs_rest": 0.39
    },
    {
-    "group": "leonida-bodycam",
-    "reels": 2,
-    "median": 164.5,
-    "vs_rest": 0.12
+    "group": "leonida-prime-time",
+    "reels": 1,
+    "median": 154,
+    "vs_rest": 0.11
    }
   ]
  },
  "watch_by": {
+  "voice": [
+   {
+    "group": "elevenlabs",
+    "reels": 45,
+    "median": 38,
+    "vs_rest": 1.52
+   },
+   {
+    "group": "kokoro",
+    "reels": 14,
+    "median": 24.5,
+    "vs_rest": 0.63
+   },
+   {
+    "group": "chatterbox",
+    "reels": 1,
+    "median": 61,
+    "vs_rest": 1.79
+   }
+  ],
+  "novelty": [
+   {
+    "group": "special (9–10)",
+    "reels": 7,
+    "median": 47,
+    "vs_rest": 1.34
+   },
+   {
+    "group": "common (≤6)",
+    "reels": 9,
+    "median": 40,
+    "vs_rest": 1.1
+   },
+   {
+    "group": "useful (7–8)",
+    "reels": 29,
+    "median": 35,
+    "vs_rest": 0.83
+   }
+  ],
   "series": [
    {
     "group": "GTA 6 NEWS",
     "reels": 3,
     "median": 53,
-    "vs_rest": 1.56
-   },
-   {
-    "group": "HIDDEN FEATURE",
-    "reels": 11,
-    "median": 40,
-    "vs_rest": 1.18
-   },
-   {
-    "group": "MONEY FILE",
-    "reels": 7,
-    "median": 34,
-    "vs_rest": 1.0
-   },
-   {
-    "group": "SECRET FILE",
-    "reels": 18,
-    "median": 33.5,
-    "vs_rest": 0.96
+    "vs_rest": 1.51
    },
    {
     "group": "EASTER EGG",
+    "reels": 5,
+    "median": 45,
+    "vs_rest": 1.23
+   },
+   {
+    "group": "HIDDEN FEATURE",
     "reels": 10,
-    "median": 33.0,
-    "vs_rest": 0.96
+    "median": 42.5,
+    "vs_rest": 1.21
+   },
+   {
+    "group": "MONEY FILE",
+    "reels": 5,
+    "median": 35,
+    "vs_rest": 0.9
    },
    {
     "group": "DON'T MISS",
-    "reels": 7,
-    "median": 32,
-    "vs_rest": 0.94
+    "reels": 6,
+    "median": 34.5,
+    "vs_rest": 0.86
+   },
+   {
+    "group": "SECRET FILE",
+    "reels": 16,
+    "median": 34.0,
+    "vs_rest": 0.81
    }
   ],
   "hook_shape": [
    {
     "group": "warning",
-    "reels": 11,
-    "median": 44,
-    "vs_rest": 1.29
+    "reels": 10,
+    "median": 45.5,
+    "vs_rest": 1.3
    },
    {
     "group": "money",
-    "reels": 11,
-    "median": 35,
-    "vs_rest": 1.03
-   },
-   {
-    "group": "news",
-    "reels": 3,
-    "median": 35,
-    "vs_rest": 1.03
-   },
-   {
-    "group": "hidden",
-    "reels": 16,
-    "median": 34.0,
-    "vs_rest": 0.97
+    "reels": 10,
+    "median": 35.0,
+    "vs_rest": 0.83
    },
    {
     "group": "other",
-    "reels": 15,
-    "median": 30,
+    "reels": 10,
+    "median": 34.5,
     "vs_rest": 0.86
+   },
+   {
+    "group": "hidden",
+    "reels": 13,
+    "median": 34,
+    "vs_rest": 0.87
+   },
+   {
+    "group": "news",
+    "reels": 2,
+    "median": 44.0,
+    "vs_rest": 1.16
    }
   ],
   "length": [
@@ -303,52 +384,52 @@
     "group": "over 30s",
     "reels": 4,
     "median": 42.5,
-    "vs_rest": 1.25
+    "vs_rest": 1.21
    },
    {
     "group": "26–30s",
-    "reels": 46,
-    "median": 35.0,
-    "vs_rest": 1.09
+    "reels": 38,
+    "median": 40.0,
+    "vs_rest": 1.18
    },
    {
     "group": "20–25s",
-    "reels": 6,
-    "median": 29.0,
-    "vs_rest": 0.83
+    "reels": 3,
+    "median": 29,
+    "vs_rest": 0.72
    }
   ]
  },
  "yt_by": {
   "series": [
    {
-    "group": "DON'T MISS",
-    "reels": 4,
-    "median": 1025.5,
-    "vs_rest": 1.02
-   },
-   {
     "group": "EASTER EGG",
     "reels": 4,
-    "median": 1025.0,
+    "median": 1029.0,
     "vs_rest": 1.02
    },
    {
     "group": "SECRET FILE",
     "reels": 10,
-    "median": 1007.5,
-    "vs_rest": 1.0
+    "median": 1024.0,
+    "vs_rest": 1.03
+   },
+   {
+    "group": "DON'T MISS",
+    "reels": 5,
+    "median": 1018,
+    "vs_rest": 1.01
    },
    {
     "group": "MONEY FILE",
     "reels": 4,
-    "median": 570.0,
+    "median": 570.5,
     "vs_rest": 0.57
    },
    {
     "group": "HIDDEN FEATURE",
-    "reels": 3,
-    "median": 36,
+    "reels": 4,
+    "median": 40.0,
     "vs_rest": 0.04
    },
    {
@@ -360,15 +441,15 @@
   ],
   "hook_shape": [
    {
-    "group": "other",
-    "reels": 7,
-    "median": 1031,
-    "vs_rest": 1.02
-   },
-   {
     "group": "hidden",
     "reels": 6,
-    "median": 1010.5,
+    "median": 1037.5,
+    "vs_rest": 1.03
+   },
+   {
+    "group": "other",
+    "reels": 9,
+    "median": 1008,
     "vs_rest": 1.0
    },
    {
@@ -386,22 +467,22 @@
    {
     "group": "news",
     "reels": 2,
-    "median": 565.0,
+    "median": 567.5,
     "vs_rest": 0.56
    }
   ],
   "length": [
    {
     "group": "26–30s",
-    "reels": 24,
-    "median": 1007.5,
-    "vs_rest": 1.96
+    "reels": 25,
+    "median": 1008,
+    "vs_rest": 1.34
    },
    {
     "group": "20–25s",
-    "reels": 1,
-    "median": 1019,
-    "vs_rest": 1.01
+    "reels": 2,
+    "median": 884.0,
+    "vs_rest": 0.88
    },
    {
     "group": "over 30s",
@@ -413,21 +494,21 @@
   "slot": [
    {
     "group": "20–24 UTC",
-    "reels": 5,
-    "median": 1033,
+    "reels": 6,
+    "median": 1040.0,
     "vs_rest": 1.03
    },
    {
     "group": "11–15 UTC",
     "reels": 6,
-    "median": 1018.5,
-    "vs_rest": 1.01
+    "median": 1039.0,
+    "vs_rest": 1.03
    },
    {
     "group": "15–20 UTC",
-    "reels": 8,
-    "median": 994.0,
-    "vs_rest": 0.98
+    "reels": 9,
+    "median": 984,
+    "vs_rest": 0.97
    },
    {
     "group": "07–11 UTC",
@@ -437,7 +518,62 @@
    }
   ]
  },
- "experiments": [],
+ "experiments": [
+  {
+   "experiment": "ending",
+   "arm": "follow",
+   "reels": 1,
+   "measured": 1,
+   "ig_views": 154,
+   "watched_pct": 34,
+   "actions_per_k": 32.5
+  },
+  {
+   "experiment": "ending",
+   "arm": "loop",
+   "reels": 1,
+   "measured": 1,
+   "ig_views": 1377,
+   "watched_pct": 43,
+   "actions_per_k": 21.8
+  },
+  {
+   "experiment": "ending",
+   "arm": "question",
+   "reels": 1,
+   "measured": 1,
+   "ig_views": 1599,
+   "watched_pct": 61,
+   "actions_per_k": 16.3
+  },
+  {
+   "experiment": "structure",
+   "arm": "countdown",
+   "reels": 1,
+   "measured": 1,
+   "ig_views": 1377,
+   "watched_pct": 43,
+   "actions_per_k": 21.8
+  },
+  {
+   "experiment": "structure",
+   "arm": "payoff_first",
+   "reels": 1,
+   "measured": 1,
+   "ig_views": 1599,
+   "watched_pct": 61,
+   "actions_per_k": 16.3
+  },
+  {
+   "experiment": "structure",
+   "arm": "steps",
+   "reels": 1,
+   "measured": 1,
+   "ig_views": 154,
+   "watched_pct": 34,
+   "actions_per_k": 32.5
+  }
+ ],
  "top": [
   {
    "id": "reel_005",
@@ -448,6 +584,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "",
+   "novelty": "special (9–10)",
+   "voice": "elevenlabs",
    "hook": "[softly, nostalgic] Vice City… R1, R2, L1, R2. [warmly] San Andreas… HESOYAM. [wistful] GTA 4… Niko's phone. GTA 5… 1-999-BUZZOFF. [excited] And now… GTA 6 has 61 cheats. Pull out your phone, hold L1 and R1, and type the code on the D-pad. [serious] But they're locked until you beat the whole story… and using one switches off trophies and saving. [warmly] Some things never change… cheats just got harder to earn.",
    "hook_words": 72,
    "hook_shape": "warning",
@@ -461,7 +599,7 @@
    "yt_likes": 0,
    "ig_measured": true,
    "ig_views": 233485,
-   "ig_reach": 141,
+   "ig_reach": 142,
    "ig_likes": 1,
    "ig_comments": 0,
    "ig_shares": 0,
@@ -479,6 +617,8 @@
    "series": "HIDDEN FEATURE",
    "kind": "hidden-feature",
    "look": "",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 never tells you these 4 controls… and number one saves your car. Four: click the right stick while driving to yell at other drivers. Three: double-tap left on the D-pad to turn the radio off or on. Two: double-tap Triangle, or Y, to jump out with the engine still running. Perfect for getaways. And one: flipped your car? Don't leave it. Walk up and hold the prompt to push it back over. Follow for a new GTA 6 secret every day.",
    "hook_words": 83,
    "hook_shape": "warning",
@@ -510,6 +650,8 @@
    "series": "GTA 6 NEWS",
    "kind": "news",
    "look": "vice-tape",
+   "novelty": "special (9–10)",
+   "voice": "elevenlabs",
    "hook": "Someone escaped GTA 6's six-star wanted level.",
    "hook_words": 7,
    "hook_shape": "other",
@@ -541,6 +683,8 @@
    "series": "HIDDEN FEATURE",
    "kind": "feature",
    "look": "leonida-arcade",
+   "novelty": "common (≤6)",
+   "voice": "elevenlabs",
    "hook": "GTA 6's map has a hidden color code.",
    "hook_words": 8,
    "hook_shape": "hidden",
@@ -572,6 +716,8 @@
    "series": "GTA 6 NEWS",
    "kind": "news",
    "look": "leonida-y2k",
+   "novelty": "special (9–10)",
+   "voice": "elevenlabs",
    "hook": "BREAKING: Rockstar just patched GTA 6 again.",
    "hook_words": 7,
    "hook_shape": "news",
@@ -605,6 +751,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 has a hidden UFO… and it can take you. Go to the dirt road east of Port Gellhorn, near the Starlet Motel. Wait until after 2 AM, in-game time. A woman caught in a beam of light will ask you to get her car. Go get it… and the UFO comes back for you instead. You wake up three days later, with a secret trophy: The Truth Is Out There. Follow for a new GTA 6 secret every day.",
    "hook_words": 81,
    "hook_shape": "hidden",
@@ -636,6 +784,8 @@
    "series": "MONEY FILE",
    "kind": "news",
    "look": "leonida-bodycam",
+   "novelty": "special (9–10)",
+   "voice": "kokoro",
    "hook": "One GTA 6 palm tree pays $25,000.",
    "hook_words": 7,
    "hook_shape": "money",
@@ -648,13 +798,13 @@
    "yt_views": null,
    "yt_likes": null,
    "ig_measured": true,
-   "ig_views": 126,
-   "ig_reach": 114,
+   "ig_views": 128,
+   "ig_reach": 116,
    "ig_likes": 0,
    "ig_comments": 0,
    "ig_shares": 0,
    "ig_saves": 0,
-   "ig_avg_watch": 5.9,
+   "ig_avg_watch": 6.0,
    "watched_pct": 21,
    "actions_per_k": 0.0
   },
@@ -667,6 +817,8 @@
    "series": "HIDDEN FEATURE",
    "kind": "feature",
    "look": "leonida-postcard",
+   "novelty": "common (≤6)",
+   "voice": "kokoro",
    "hook": "Steal a passenger jet in GTA 6.",
    "hook_words": 7,
    "hook_shape": "other",
@@ -698,6 +850,8 @@
    "series": "EASTER EGG",
    "kind": "easter-egg",
    "look": "leonida-noir",
+   "novelty": "common (≤6)",
+   "voice": "kokoro",
    "hook": "Stephen King's killer car hides in GTA 6.",
    "hook_words": 8,
    "hook_shape": "other",
@@ -729,6 +883,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6's Bigfoot isn't what you think. Find the Skunk Ape flyer in a Hamlet bar, then call Kirk. He sends you into the swamp at night. Find three tree effigies, and they lead to Mister Mangrove. Now the twist: Mangrove was a man who went missing ten years ago, changed by the swamp. Shoot him for ten grand… or spare him. Follow for a new GTA 6 secret every day.",
    "hook_words": 71,
    "hook_shape": "hidden",
@@ -762,6 +918,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 hides a mission in a toilet. And the reward lasts forever. Find a QR code poster that warns you not to flush. Scan it with your phone, then reply \"truth\" to the text. Meet Doctor Merle at Frank's Waffles in Vice City. His plan: a tracker, a toilet, and a sewage plant. Finish it, and your max stamina goes up for good. Follow for a new GTA 6 secret every day.",
    "hook_words": 73,
    "hook_shape": "hidden",
@@ -774,15 +932,15 @@
    "yt_views": null,
    "yt_likes": null,
    "ig_measured": true,
-   "ig_views": 244,
+   "ig_views": 245,
    "ig_reach": 203,
    "ig_likes": 5,
    "ig_comments": 0,
    "ig_shares": 1,
    "ig_saves": 4,
-   "ig_avg_watch": 90.3,
-   "watched_pct": 336,
-   "actions_per_k": 41.0
+   "ig_avg_watch": 89.9,
+   "watched_pct": 334,
+   "actions_per_k": 40.8
   },
   {
    "id": "reel_034",
@@ -793,6 +951,8 @@
    "series": "DON'T MISS",
    "kind": "missable",
    "look": "leonida-arcade",
+   "novelty": "common (≤6)",
+   "voice": "elevenlabs",
    "hook": "Don't finish this GTA 6 side case too early.",
    "hook_words": 9,
    "hook_shape": "warning",
@@ -824,6 +984,8 @@
    "series": "GTA 6 NEWS",
    "kind": "news",
    "look": "vice-tape",
+   "novelty": "special (9–10)",
+   "voice": "elevenlabs",
    "hook": "Someone escaped GTA 6's six-star wanted level.",
    "hook_words": 7,
    "hook_shape": "other",
@@ -847,6 +1009,42 @@
    "actions_per_k": 40.9
   },
   {
+   "id": "reel_060",
+   "episode": 60,
+   "folder": "060-zero-kills",
+   "posted": "2026-12-06T23:04:14+00:00",
+   "title": "He beat GTA 6 without killing anyone 😇",
+   "series": "HIDDEN FEATURE",
+   "kind": "feature",
+   "look": "leonida-prime-time",
+   "novelty": "common (≤6)",
+   "voice": "chatterbox",
+   "hook": "This player beat GTA 6 with zero kills.",
+   "hook_words": 8,
+   "hook_shape": "other",
+   "words": 67,
+   "duration": 23.0,
+   "length": "20–25s",
+   "slot": "20–24 UTC",
+   "rating": 7.4,
+   "experiment": {
+    "ending": "question",
+    "structure": "payoff_first"
+   },
+   "yt_views": 751,
+   "yt_likes": 11,
+   "ig_measured": true,
+   "ig_views": 1599,
+   "ig_reach": 1371,
+   "ig_likes": 19,
+   "ig_comments": 0,
+   "ig_shares": 2,
+   "ig_saves": 5,
+   "ig_avg_watch": 14.0,
+   "watched_pct": 61,
+   "actions_per_k": 16.3
+  },
+  {
    "id": "reel_017",
    "episode": 17,
    "folder": "017-criminal-profile",
@@ -855,6 +1053,8 @@
    "series": "HIDDEN FEATURE",
    "kind": "feature",
    "look": "leonida-sunset",
+   "novelty": "common (≤6)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 is secretly judging how you play.",
    "hook_words": 8,
    "hook_shape": "other",
@@ -876,37 +1076,6 @@
    "ig_avg_watch": 15.4,
    "watched_pct": 53,
    "actions_per_k": 14.7
-  },
-  {
-   "id": "reel_041",
-   "episode": 41,
-   "folder": "041-patch-1003",
-   "posted": "2026-11-30T13:05:20+00:00",
-   "title": "GTA 6's new patch kills a glitch you'll miss 😬",
-   "series": "GTA 6 NEWS",
-   "kind": "news",
-   "look": "leonida-y2k",
-   "hook": "BREAKING: Rockstar just patched GTA 6 again.",
-   "hook_words": 7,
-   "hook_shape": "news",
-   "words": 65,
-   "duration": 29.0,
-   "length": "26–30s",
-   "slot": "11–15 UTC",
-   "rating": 7.8,
-   "experiment": {},
-   "yt_views": null,
-   "yt_likes": null,
-   "ig_measured": true,
-   "ig_views": 1706,
-   "ig_reach": 1493,
-   "ig_likes": 22,
-   "ig_comments": 2,
-   "ig_shares": 12,
-   "ig_saves": 3,
-   "ig_avg_watch": 15.3,
-   "watched_pct": 53,
-   "actions_per_k": 22.9
   }
  ],
  "rows": [
@@ -919,6 +1088,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 has a hidden UFO… and it can take you. Go to the dirt road east of Port Gellhorn, near the Starlet Motel. Wait until after 2 AM, in-game time. A woman caught in a beam of light will ask you to get her car. Go get it… and the UFO comes back for you instead. You wake up three days later, with a secret trophy: The Truth Is Out There. Follow for a new GTA 6 secret every day.",
    "hook_words": 81,
    "hook_shape": "hidden",
@@ -950,6 +1121,8 @@
    "series": "SECRET FILE",
    "kind": "money",
    "look": "",
+   "novelty": "special (9–10)",
+   "voice": "elevenlabs",
    "hook": "Your GTA 6 money is about to vanish. When Chapter 1 ends, the game wipes your cash… and the stash in Jason's house. Only your BuckMe Family Savings carries over. So before you start the mission Tourist Trap, move everything into Family Savings. Then in Chapter 2, rebuild fast: steal cars with no tracker, scan them on your phone first, and sell them to Moses for a thousand dollars or more each. Repeat. Follow for a new GTA 6 secret every day.",
    "hook_words": 82,
    "hook_shape": "warning",
@@ -981,6 +1154,8 @@
    "series": "HIDDEN FEATURE",
    "kind": "hidden-feature",
    "look": "",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 never tells you these 4 controls… and number one saves your car. Four: click the right stick while driving to yell at other drivers. Three: double-tap left on the D-pad to turn the radio off or on. Two: double-tap Triangle, or Y, to jump out with the engine still running. Perfect for getaways. And one: flipped your car? Don't leave it. Walk up and hold the prompt to push it back over. Follow for a new GTA 6 secret every day.",
    "hook_words": 83,
    "hook_shape": "warning",
@@ -1012,6 +1187,8 @@
    "series": "EASTER EGG",
    "kind": "easter-egg",
    "look": "",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 was hiding in a 2021 game. A UFO bar in the San Andreas remaster has a house photo. Players just found it in GTA 6, in Belville, and its garage hides something creepy. Inside are notes from someone who thinks they're trapped in a video game. They can't leave the state, so they're plotting to escape by boat. Only two people are immune: J and L. Sound familiar? Follow for a new GTA 6 secret every day.",
    "hook_words": 79,
    "hook_shape": "hidden",
@@ -1043,6 +1220,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "",
+   "novelty": "special (9–10)",
+   "voice": "elevenlabs",
    "hook": "[softly, nostalgic] Vice City… R1, R2, L1, R2. [warmly] San Andreas… HESOYAM. [wistful] GTA 4… Niko's phone. GTA 5… 1-999-BUZZOFF. [excited] And now… GTA 6 has 61 cheats. Pull out your phone, hold L1 and R1, and type the code on the D-pad. [serious] But they're locked until you beat the whole story… and using one switches off trophies and saving. [warmly] Some things never change… cheats just got harder to earn.",
    "hook_words": 72,
    "hook_shape": "warning",
@@ -1056,7 +1235,7 @@
    "yt_likes": 0,
    "ig_measured": true,
    "ig_views": 233485,
-   "ig_reach": 141,
+   "ig_reach": 142,
    "ig_likes": 1,
    "ig_comments": 0,
    "ig_shares": 0,
@@ -1074,6 +1253,8 @@
    "series": "HIDDEN FEATURE",
    "kind": "hidden-feature",
    "look": "",
+   "novelty": "special (9–10)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 is stuck at 30 FPS on every console… even the PS5 Pro. But there's a trick that makes it look like 60… and a free way at the end. Run your PS5 through a capture card into your PC, and switch off HDCP on the PS5. Then open Lossless Scaling, a seven-dollar app. Frame generation: LSFG, Fixed, times two. And thirty… becomes sixty. The catch? It still feels like 30 in your hands. Now the free way. This app is free and open source, has frame generation built in… and can even stream your PS5 over Remote Play, no capture card needed.",
    "hook_words": 104,
    "hook_shape": "money",
@@ -1105,6 +1286,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6's Bigfoot isn't what you think. Find the Skunk Ape flyer in a Hamlet bar, then call Kirk. He sends you into the swamp at night. Find three tree effigies, and they lead to Mister Mangrove. Now the twist: Mangrove was a man who went missing ten years ago, changed by the swamp. Shoot him for ten grand… or spare him. Follow for a new GTA 6 secret every day.",
    "hook_words": 71,
    "hook_shape": "hidden",
@@ -1136,6 +1319,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 has a secret jet ski dog. Get lost at sea, and he pays you. Take a boat into open water, jump off, and swim away. Wait a few minutes and listen for barking. A dog rides up on a jet ski. Climb on, and stay on until he fully stops. He takes you to an island full of dogs… then digs up a wallet: about twelve hundred dollars. Follow for a new GTA 6 secret every day.",
    "hook_words": 79,
    "hook_shape": "hidden",
@@ -1167,6 +1352,8 @@
    "series": "HIDDEN FEATURE",
    "kind": "feature",
    "look": "",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 has a secret radio station. It's not on your dial, and a Florida rap star hosts it. Head to Vice City and find four of its posters, across two neighborhoods. Scan each one with your phone. Scan all four, and the station unlocks on your radio. The host? Kodak Black. And a second secret station needs just one poster, inside a nightclub. Follow for a new GTA 6 secret every day.",
    "hook_words": 73,
    "hook_shape": "hidden",
@@ -1179,7 +1366,7 @@
    "yt_views": null,
    "yt_likes": null,
    "ig_measured": true,
-   "ig_views": 1575,
+   "ig_views": 1576,
    "ig_reach": 1279,
    "ig_likes": 52,
    "ig_comments": 0,
@@ -1198,6 +1385,8 @@
    "series": "MONEY FILE",
    "kind": "money",
    "look": "",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "This GTA 6 parrot knows a secret. Listen closely, it pays. Early in the story, head to Three Sheets Liquor in Key Lento. Clear out the fenced animal yard behind the store. Find the talking parrot and listen. His hint points to a generator. Check the vent right next to it. Inside: over thirteen hundred dollars in cash. Follow for a new GTA 6 secret every day.",
    "hook_words": 67,
    "hook_shape": "money",
@@ -1229,6 +1418,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 hides a mission in a toilet. And the reward lasts forever. Find a QR code poster that warns you not to flush. Scan it with your phone, then reply \"truth\" to the text. Meet Doctor Merle at Frank's Waffles in Vice City. His plan: a tracker, a toilet, and a sewage plant. Finish it, and your max stamina goes up for good. Follow for a new GTA 6 secret every day.",
    "hook_words": 73,
    "hook_shape": "hidden",
@@ -1241,15 +1432,15 @@
    "yt_views": null,
    "yt_likes": null,
    "ig_measured": true,
-   "ig_views": 244,
+   "ig_views": 245,
    "ig_reach": 203,
    "ig_likes": 5,
    "ig_comments": 0,
    "ig_shares": 1,
    "ig_saves": 4,
-   "ig_avg_watch": 90.3,
-   "watched_pct": 336,
-   "actions_per_k": 41.0
+   "ig_avg_watch": 89.9,
+   "watched_pct": 334,
+   "actions_per_k": 40.8
   },
   {
    "id": "reel_013",
@@ -1260,6 +1451,8 @@
    "series": "HIDDEN FEATURE",
    "kind": "feature",
    "look": "",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "Clear GTA 6's map fog in minutes. All you need is a free plane. After the mission Gone Fishing, find a small airstrip off Boundary Road, near Jason's house. A crop duster waits there. No license needed. Fly it from south to north, and every area you pass gets unfogged. Low on fuel? Land and grab another, or you'll go down. And save the Mile Zero military base for last. Follow for a new GTA 6 secret every day.",
    "hook_words": 79,
    "hook_shape": "money",
@@ -1291,6 +1484,8 @@
    "series": "HIDDEN FEATURE",
    "kind": "feature",
    "look": "",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "You can get fat in GTA 6… sort of. Eat fast food until your Fitness app shows a calorie surplus, then sleep. Repeat for a few days, skip your workouts, and Jason or Lucia gets heavier. Want to bulk up instead? Lift at the free weights behind Jason's house: Strength raises your max health. The catch? Even maxed out, they're nowhere near as big as CJ. Follow for a new GTA 6 secret every day.",
    "hook_words": 75,
    "hook_shape": "money",
@@ -1322,6 +1517,8 @@
    "series": "GTA 6 NEWS",
    "kind": "news",
    "look": "",
+   "novelty": "special (9–10)",
+   "voice": "elevenlabs",
    "hook": "BREAKING: Rockstar just patched GTA 6. The update landed today, November 23rd, on PS5 and Xbox, with seven fixes. Phone calls that never came and froze your story? Fixed. Crashes, broken autosaves, and stuck weather? Fixed. Can't lose your wanted level? Fixed. Even the gym's deadlift bar. Still stuck in the story? Update now. Follow for every day's GTA 6 news.",
    "hook_words": 61,
    "hook_shape": "warning",
@@ -1353,6 +1550,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 has a secret boss fight in Hell.",
    "hook_words": 9,
    "hook_shape": "hidden",
@@ -1365,13 +1564,13 @@
    "yt_views": null,
    "yt_likes": null,
    "ig_measured": true,
-   "ig_views": 1417,
+   "ig_views": 1418,
    "ig_reach": 1182,
    "ig_likes": 33,
    "ig_comments": 0,
    "ig_shares": 32,
    "ig_saves": 48,
-   "ig_avg_watch": 10.0,
+   "ig_avg_watch": 9.9,
    "watched_pct": 34,
    "actions_per_k": 79.7
   },
@@ -1384,6 +1583,8 @@
    "series": "HIDDEN FEATURE",
    "kind": "feature",
    "look": "leonida-sunset",
+   "novelty": "common (≤6)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 is secretly judging how you play.",
    "hook_words": 8,
    "hook_shape": "other",
@@ -1415,6 +1616,8 @@
    "series": "MONEY FILE",
    "kind": "money",
    "look": "leonida-sunset",
+   "novelty": "common (≤6)",
+   "voice": "elevenlabs",
    "hook": "Rockstar's first patch didn't fix GTA 6's money glitch.",
    "hook_words": 9,
    "hook_shape": "news",
@@ -1446,6 +1649,8 @@
    "series": "DON'T MISS",
    "kind": "missable",
    "look": "leonida-sunset",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "Don't burn Donnie's car yet.",
    "hook_words": 5,
    "hook_shape": "warning",
@@ -1477,6 +1682,8 @@
    "series": "GTA 6 NEWS",
    "kind": "news",
    "look": "vice-tape",
+   "novelty": "special (9–10)",
+   "voice": "elevenlabs",
    "hook": "Someone escaped GTA 6's six-star wanted level.",
    "hook_words": 7,
    "hook_shape": "other",
@@ -1508,6 +1715,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "vice-tape",
+   "novelty": "common (≤6)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 hides a tank behind three codes.",
    "hook_words": 8,
    "hook_shape": "other",
@@ -1539,6 +1748,8 @@
    "series": "MONEY FILE",
    "kind": "money",
    "look": "vice-tape",
+   "novelty": "common (≤6)",
+   "voice": "elevenlabs",
    "hook": "GTA 6's vaults only open for one van… and the payout is huge.",
    "hook_words": 13,
    "hook_shape": "money",
@@ -1548,18 +1759,18 @@
    "slot": "15–20 UTC",
    "rating": 7.8,
    "experiment": {},
-   "yt_views": 96,
+   "yt_views": 97,
    "yt_likes": 1,
    "ig_measured": true,
-   "ig_views": 1568,
-   "ig_reach": 1320,
+   "ig_views": 1570,
+   "ig_reach": 1322,
    "ig_likes": 62,
    "ig_comments": 0,
    "ig_shares": 25,
    "ig_saves": 37,
    "ig_avg_watch": 11.5,
    "watched_pct": 40,
-   "actions_per_k": 79.1
+   "actions_per_k": 79.0
   },
   {
    "id": "reel_023",
@@ -1570,6 +1781,8 @@
    "series": "HIDDEN FEATURE",
    "kind": "feature",
    "look": "vice-tape",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 lets you steal a whole ATM… and some are loaded.",
    "hook_words": 12,
    "hook_shape": "other",
@@ -1601,6 +1814,8 @@
    "series": "EASTER EGG",
    "kind": "easter-egg",
    "look": "leonida-herald",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "Rockstar hid Michael and Jimmy in GTA 6.",
    "hook_words": 8,
    "hook_shape": "hidden",
@@ -1632,6 +1847,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "leonida-herald",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 has hurricanes… but they're locked.",
    "hook_words": 7,
    "hook_shape": "other",
@@ -1663,6 +1880,8 @@
    "series": "DON'T MISS",
    "kind": "missable",
    "look": "leonida-herald",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "Do this before Power Play, or lose it forever.",
    "hook_words": 9,
    "hook_shape": "warning",
@@ -1694,6 +1913,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "leonida-herald",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 hides a free supercar behind five murals.",
    "hook_words": 9,
    "hook_shape": "money",
@@ -1725,6 +1946,8 @@
    "series": "EASTER EGG",
    "kind": "easter-egg",
    "look": "evidence-locker",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 has a secret hunt… and you're the prey.",
    "hook_words": 10,
    "hook_shape": "hidden",
@@ -1756,6 +1979,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "evidence-locker",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 hides a gun… inside a hanging couch.",
    "hook_words": 9,
    "hook_shape": "other",
@@ -1765,11 +1990,11 @@
    "slot": "11–15 UTC",
    "rating": 7.3,
    "experiment": {},
-   "yt_views": 1108,
+   "yt_views": 1111,
    "yt_likes": 33,
    "ig_measured": true,
-   "ig_views": 1469,
-   "ig_reach": 1303,
+   "ig_views": 1470,
+   "ig_reach": 1304,
    "ig_likes": 48,
    "ig_comments": 0,
    "ig_shares": 9,
@@ -1787,6 +2012,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "evidence-locker",
+   "novelty": "common (≤6)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 hides a free helicopter… near your house.",
    "hook_words": 9,
    "hook_shape": "money",
@@ -1799,8 +2026,8 @@
    "yt_views": 1007,
    "yt_likes": 14,
    "ig_measured": true,
-   "ig_views": 826,
-   "ig_reach": 725,
+   "ig_views": 828,
+   "ig_reach": 726,
    "ig_likes": 8,
    "ig_comments": 0,
    "ig_shares": 2,
@@ -1818,6 +2045,8 @@
    "series": "MONEY FILE",
    "kind": "money",
    "look": "evidence-locker",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6's most valuable animal hides here.",
    "hook_words": 7,
    "hook_shape": "other",
@@ -1849,6 +2078,8 @@
    "series": "HIDDEN FEATURE",
    "kind": "feature",
    "look": "leonida-arcade",
+   "novelty": "common (≤6)",
+   "voice": "elevenlabs",
    "hook": "GTA 6's map has a hidden color code.",
    "hook_words": 8,
    "hook_shape": "hidden",
@@ -1880,6 +2111,8 @@
    "series": "DON'T MISS",
    "kind": "missable",
    "look": "leonida-arcade",
+   "novelty": "common (≤6)",
+   "voice": "elevenlabs",
    "hook": "Stop jumping with armor on in GTA 6.",
    "hook_words": 8,
    "hook_shape": "warning",
@@ -1911,6 +2144,8 @@
    "series": "DON'T MISS",
    "kind": "missable",
    "look": "leonida-arcade",
+   "novelty": "common (≤6)",
+   "voice": "elevenlabs",
    "hook": "Don't finish this GTA 6 side case too early.",
    "hook_words": 9,
    "hook_shape": "warning",
@@ -1942,6 +2177,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "leonida-arcade",
+   "novelty": "common (≤6)",
+   "voice": "elevenlabs",
    "hook": "Two free unique guns, one boat trip.",
    "hook_words": 7,
    "hook_shape": "money",
@@ -1973,6 +2210,8 @@
    "series": "EASTER EGG",
    "kind": "easter-egg",
    "look": "leonida-sports-night",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "Rockstar hid a Scarface scene in GTA 6.",
    "hook_words": 8,
    "hook_shape": "hidden",
@@ -1985,7 +2224,7 @@
    "yt_views": null,
    "yt_likes": null,
    "ig_measured": true,
-   "ig_views": 1583,
+   "ig_views": 1587,
    "ig_reach": 1312,
    "ig_likes": 45,
    "ig_comments": 0,
@@ -1993,7 +2232,7 @@
    "ig_saves": 52,
    "ig_avg_watch": 10.1,
    "watched_pct": 34,
-   "actions_per_k": 81.5
+   "actions_per_k": 81.3
   },
   {
    "id": "reel_037",
@@ -2004,6 +2243,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "leonida-sports-night",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6 has an NPC you can't kill.",
    "hook_words": 8,
    "hook_shape": "other",
@@ -2013,16 +2254,16 @@
    "slot": "11–15 UTC",
    "rating": 7.4,
    "experiment": {},
-   "yt_views": 1134,
+   "yt_views": 1151,
    "yt_likes": 17,
    "ig_measured": true,
-   "ig_views": 1422,
+   "ig_views": 1423,
    "ig_reach": 1184,
    "ig_likes": 31,
    "ig_comments": 2,
    "ig_shares": 13,
    "ig_saves": 21,
-   "ig_avg_watch": 12.9,
+   "ig_avg_watch": 12.8,
    "watched_pct": 47,
    "actions_per_k": 47.1
   },
@@ -2035,6 +2276,8 @@
    "series": "EASTER EGG",
    "kind": "easter-egg",
    "look": "leonida-sports-night",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "Scan GTA 6's QR codes with your real phone.",
    "hook_words": 9,
    "hook_shape": "other",
@@ -2047,7 +2290,7 @@
    "yt_views": null,
    "yt_likes": null,
    "ig_measured": true,
-   "ig_views": 1469,
+   "ig_views": 1470,
    "ig_reach": 1216,
    "ig_likes": 28,
    "ig_comments": 0,
@@ -2066,6 +2309,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "leonida-sports-night",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "GTA 6's Capri cops hide a secret mission.",
    "hook_words": 8,
    "hook_shape": "hidden",
@@ -2075,18 +2320,18 @@
    "slot": "20–24 UTC",
    "rating": 7.5,
    "experiment": {},
-   "yt_views": 1057,
+   "yt_views": 1058,
    "yt_likes": 24,
    "ig_measured": true,
-   "ig_views": 1652,
-   "ig_reach": 1374,
+   "ig_views": 1665,
+   "ig_reach": 1386,
    "ig_likes": 24,
    "ig_comments": 0,
    "ig_shares": 21,
    "ig_saves": 48,
    "ig_avg_watch": 12.4,
    "watched_pct": 45,
-   "actions_per_k": 56.3
+   "actions_per_k": 55.9
   },
   {
    "id": "reel_040",
@@ -2097,6 +2342,8 @@
    "series": "HIDDEN FEATURE",
    "kind": "feature",
    "look": "leonida-y2k",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "Stop Googling GTA 6 safe codes.",
    "hook_words": 6,
    "hook_shape": "warning",
@@ -2128,6 +2375,8 @@
    "series": "GTA 6 NEWS",
    "kind": "news",
    "look": "leonida-y2k",
+   "novelty": "special (9–10)",
+   "voice": "elevenlabs",
    "hook": "BREAKING: Rockstar just patched GTA 6 again.",
    "hook_words": 7,
    "hook_shape": "news",
@@ -2159,6 +2408,8 @@
    "series": "MONEY FILE",
    "kind": "money",
    "look": "leonida-y2k",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "Your GTA 6 money isn't missing.",
    "hook_words": 6,
    "hook_shape": "money",
@@ -2171,13 +2422,13 @@
    "yt_views": 1044,
    "yt_likes": 5,
    "ig_measured": true,
-   "ig_views": 1405,
+   "ig_views": 1407,
    "ig_reach": 1173,
    "ig_likes": 20,
    "ig_comments": 0,
    "ig_shares": 7,
    "ig_saves": 8,
-   "ig_avg_watch": 14.0,
+   "ig_avg_watch": 13.9,
    "watched_pct": 47,
    "actions_per_k": 24.9
   },
@@ -2190,6 +2441,8 @@
    "series": "DON'T MISS",
    "kind": "missable",
    "look": "leonida-y2k",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
    "hook": "Your free GTA Plus month hides a car in GTA 6's story.",
    "hook_words": 12,
    "hook_shape": "money",
@@ -2199,10 +2452,10 @@
    "slot": "20–24 UTC",
    "rating": 7.4,
    "experiment": {},
-   "yt_views": 1039,
+   "yt_views": 1042,
    "yt_likes": 13,
    "ig_measured": true,
-   "ig_views": 1635,
+   "ig_views": 1636,
    "ig_reach": 1372,
    "ig_likes": 22,
    "ig_comments": 1,
@@ -2221,6 +2474,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "leonida-noir",
+   "novelty": "special (9–10)",
+   "voice": "elevenlabs",
    "hook": "This GTA 6 cabin hides a secret room.",
    "hook_words": 8,
    "hook_shape": "hidden",
@@ -2252,6 +2507,8 @@
    "series": "EASTER EGG",
    "kind": "easter-egg",
    "look": "leonida-noir",
+   "novelty": "useful (7–8)",
+   "voice": "kokoro",
    "hook": "Rockstar hid the Ninja Turtles in GTA 6.",
    "hook_words": 8,
    "hook_shape": "hidden",
@@ -2261,7 +2518,7 @@
    "slot": "11–15 UTC",
    "rating": 7.8,
    "experiment": {},
-   "yt_views": 1019,
+   "yt_views": 1017,
    "yt_likes": 10,
    "ig_measured": true,
    "ig_views": 167,
@@ -2283,6 +2540,8 @@
    "series": "EASTER EGG",
    "kind": "easter-egg",
    "look": "leonida-noir",
+   "novelty": "common (≤6)",
+   "voice": "kokoro",
    "hook": "Stephen King's killer car hides in GTA 6.",
    "hook_words": 8,
    "hook_shape": "other",
@@ -2314,6 +2573,8 @@
    "series": "DON'T MISS",
    "kind": "missable",
    "look": "leonida-noir",
+   "novelty": "useful (7–8)",
+   "voice": "kokoro",
    "hook": "Never take Tyrone's cut bag in GTA 6.",
    "hook_words": 8,
    "hook_shape": "warning",
@@ -2323,7 +2584,7 @@
    "slot": "20–24 UTC",
    "rating": 7.4,
    "experiment": {},
-   "yt_views": 1033,
+   "yt_views": 1039,
    "yt_likes": 10,
    "ig_measured": true,
    "ig_views": 154,
@@ -2345,6 +2606,8 @@
    "series": "MONEY FILE",
    "kind": "money",
    "look": "leonida-postcard",
+   "novelty": "useful (7–8)",
+   "voice": "kokoro",
    "hook": "GTA 6's newest patch missed this money glitch.",
    "hook_words": 8,
    "hook_shape": "news",
@@ -2354,7 +2617,7 @@
    "slot": "07–11 UTC",
    "rating": 8.7,
    "experiment": {},
-   "yt_views": 1048,
+   "yt_views": 1053,
    "yt_likes": 13,
    "ig_measured": true,
    "ig_views": 1305,
@@ -2376,6 +2639,8 @@
    "series": "EASTER EGG",
    "kind": "easter-egg",
    "look": "leonida-postcard",
+   "novelty": "special (9–10)",
+   "voice": "kokoro",
    "hook": "Never drive alone at night in Lummox County.",
    "hook_words": 8,
    "hook_shape": "warning",
@@ -2407,6 +2672,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "leonida-postcard",
+   "novelty": "useful (7–8)",
+   "voice": "kokoro",
    "hook": "Eat this in GTA 6 for permanent stamina.",
    "hook_words": 8,
    "hook_shape": "other",
@@ -2416,10 +2683,10 @@
    "slot": "15–20 UTC",
    "rating": 7.9,
    "experiment": {},
-   "yt_views": 1039,
+   "yt_views": 1040,
    "yt_likes": 12,
    "ig_measured": true,
-   "ig_views": 583,
+   "ig_views": 584,
    "ig_reach": 511,
    "ig_likes": 8,
    "ig_comments": 0,
@@ -2427,7 +2694,7 @@
    "ig_saves": 17,
    "ig_avg_watch": 7.2,
    "watched_pct": 25,
-   "actions_per_k": 54.9
+   "actions_per_k": 54.8
   },
   {
    "id": "reel_051",
@@ -2438,6 +2705,8 @@
    "series": "HIDDEN FEATURE",
    "kind": "feature",
    "look": "leonida-postcard",
+   "novelty": "common (≤6)",
+   "voice": "kokoro",
    "hook": "Steal a passenger jet in GTA 6.",
    "hook_words": 7,
    "hook_shape": "other",
@@ -2469,6 +2738,8 @@
    "series": "SECRET FILE",
    "kind": "feature",
    "look": "leonida-blueprint",
+   "novelty": "useful (7–8)",
+   "voice": "kokoro",
    "hook": "GTA 6's secret serial killer is a Karen.",
    "hook_words": 8,
    "hook_shape": "hidden",
@@ -2478,7 +2749,7 @@
    "slot": "07–11 UTC",
    "rating": 8.2,
    "experiment": {},
-   "yt_views": 1002,
+   "yt_views": 1003,
    "yt_likes": 9,
    "ig_measured": true,
    "ig_views": 153,
@@ -2500,6 +2771,8 @@
    "series": "DON'T MISS",
    "kind": "feature",
    "look": "leonida-blueprint",
+   "novelty": "common (≤6)",
+   "voice": "kokoro",
    "hook": "You hatch a real dodo in GTA 6.",
    "hook_words": 8,
    "hook_shape": "other",
@@ -2531,6 +2804,8 @@
    "series": "EASTER EGG",
    "kind": "feature",
    "look": "leonida-blueprint",
+   "novelty": "common (≤6)",
+   "voice": "kokoro",
    "hook": "This tunnel in GTA 6 is a trap.",
    "hook_words": 8,
    "hook_shape": "other",
@@ -2540,7 +2815,7 @@
    "slot": "15–20 UTC",
    "rating": 7.85,
    "experiment": {},
-   "yt_views": 1004,
+   "yt_views": 1008,
    "yt_likes": 13,
    "ig_measured": true,
    "ig_views": 470,
@@ -2562,6 +2837,8 @@
    "series": "EASTER EGG",
    "kind": "feature",
    "look": "leonida-blueprint",
+   "novelty": "special (9–10)",
+   "voice": "kokoro",
    "hook": "GTA 6 hides a Christmas house in Leonida.",
    "hook_words": 8,
    "hook_shape": "other",
@@ -2571,18 +2848,18 @@
    "slot": "20–24 UTC",
    "rating": 7.55,
    "experiment": {},
-   "yt_views": 1031,
-   "yt_likes": 15,
+   "yt_views": 1041,
+   "yt_likes": 16,
    "ig_measured": true,
-   "ig_views": 207,
-   "ig_reach": 190,
+   "ig_views": 209,
+   "ig_reach": 192,
    "ig_likes": 2,
    "ig_comments": 0,
    "ig_shares": 5,
    "ig_saves": 5,
    "ig_avg_watch": 6.6,
    "watched_pct": 23,
-   "actions_per_k": 58.0
+   "actions_per_k": 57.4
   },
   {
    "id": "reel_056",
@@ -2593,6 +2870,8 @@
    "series": "MONEY FILE",
    "kind": "news",
    "look": "leonida-bodycam",
+   "novelty": "special (9–10)",
+   "voice": "kokoro",
    "hook": "One GTA 6 palm tree pays $25,000.",
    "hook_words": 7,
    "hook_shape": "money",
@@ -2605,13 +2884,13 @@
    "yt_views": null,
    "yt_likes": null,
    "ig_measured": true,
-   "ig_views": 126,
-   "ig_reach": 114,
+   "ig_views": 128,
+   "ig_reach": 116,
    "ig_likes": 0,
    "ig_comments": 0,
    "ig_shares": 0,
    "ig_saves": 0,
-   "ig_avg_watch": 5.9,
+   "ig_avg_watch": 6.0,
    "watched_pct": 21,
    "actions_per_k": 0.0
   },
@@ -2624,6 +2903,8 @@
    "series": "HIDDEN FEATURE",
    "kind": "secret",
    "look": "leonida-bodycam",
+   "novelty": "useful (7–8)",
+   "voice": "kokoro",
    "hook": "This showroom hides a secret GTA 6 trophy.",
    "hook_words": 8,
    "hook_shape": "hidden",
@@ -2636,15 +2917,15 @@
    "yt_views": null,
    "yt_likes": null,
    "ig_measured": true,
-   "ig_views": 203,
-   "ig_reach": 179,
+   "ig_views": 205,
+   "ig_reach": 180,
    "ig_likes": 1,
    "ig_comments": 0,
    "ig_shares": 0,
    "ig_saves": 3,
    "ig_avg_watch": 6.7,
    "watched_pct": 24,
-   "actions_per_k": 19.7
+   "actions_per_k": 19.5
   },
   {
    "id": "reel_058",
@@ -2655,6 +2936,8 @@
    "series": "SECRET FILE",
    "kind": "secret",
    "look": "leonida-prime-time",
+   "novelty": "common (≤6)",
+   "voice": "kokoro",
    "hook": "GTA 6 hid Bonnie and Clyde's guns.",
    "hook_words": 7,
    "hook_shape": "hidden",
@@ -2664,18 +2947,126 @@
    "slot": "11–15 UTC",
    "rating": 8.25,
    "experiment": {},
-   "yt_views": 0,
-   "yt_likes": 0,
-   "ig_measured": false,
-   "ig_views": null,
-   "ig_reach": null,
-   "ig_likes": null,
-   "ig_comments": null,
-   "ig_shares": null,
-   "ig_saves": null,
-   "ig_avg_watch": null,
-   "watched_pct": null,
-   "actions_per_k": null
+   "yt_views": 1060,
+   "yt_likes": 24,
+   "ig_measured": true,
+   "ig_views": 602,
+   "ig_reach": 512,
+   "ig_likes": 7,
+   "ig_comments": 0,
+   "ig_shares": 4,
+   "ig_saves": 11,
+   "ig_avg_watch": 5.9,
+   "watched_pct": 20,
+   "actions_per_k": 36.5
+  },
+  {
+   "id": "reel_059",
+   "episode": 59,
+   "folder": "059-cartel-heist",
+   "posted": "2026-12-06T19:14:59+00:00",
+   "title": "Your GTA 6 heist decides if Nicole lives ⚠️",
+   "series": "DON'T MISS",
+   "kind": "missable",
+   "look": "leonida-prime-time",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
+   "hook": "Prep the Cartel Heist right, or Nicole dies.",
+   "hook_words": 8,
+   "hook_shape": "other",
+   "words": 72,
+   "duration": 27.6,
+   "length": "26–30s",
+   "slot": "15–20 UTC",
+   "rating": 7.65,
+   "experiment": {
+    "ending": "follow",
+    "structure": "steps"
+   },
+   "yt_views": 685,
+   "yt_likes": 7,
+   "ig_measured": true,
+   "ig_views": 154,
+   "ig_reach": 132,
+   "ig_likes": 3,
+   "ig_comments": 0,
+   "ig_shares": 2,
+   "ig_saves": 0,
+   "ig_avg_watch": 9.4,
+   "watched_pct": 34,
+   "actions_per_k": 32.5
+  },
+  {
+   "id": "reel_060",
+   "episode": 60,
+   "folder": "060-zero-kills",
+   "posted": "2026-12-06T23:04:14+00:00",
+   "title": "He beat GTA 6 without killing anyone 😇",
+   "series": "HIDDEN FEATURE",
+   "kind": "feature",
+   "look": "leonida-prime-time",
+   "novelty": "common (≤6)",
+   "voice": "chatterbox",
+   "hook": "This player beat GTA 6 with zero kills.",
+   "hook_words": 8,
+   "hook_shape": "other",
+   "words": 67,
+   "duration": 23.0,
+   "length": "20–25s",
+   "slot": "20–24 UTC",
+   "rating": 7.4,
+   "experiment": {
+    "ending": "question",
+    "structure": "payoff_first"
+   },
+   "yt_views": 751,
+   "yt_likes": 11,
+   "ig_measured": true,
+   "ig_views": 1599,
+   "ig_reach": 1371,
+   "ig_likes": 19,
+   "ig_comments": 0,
+   "ig_shares": 2,
+   "ig_saves": 5,
+   "ig_avg_watch": 14.0,
+   "watched_pct": 61,
+   "actions_per_k": 16.3
+  },
+  {
+   "id": "reel_061",
+   "episode": 61,
+   "folder": "061-car-tricks",
+   "posted": "2026-12-07T09:23:15+00:00",
+   "title": "GTA 6 never explains these 3 car tricks 🚗",
+   "series": "HIDDEN FEATURE",
+   "kind": "feature",
+   "look": "leonida-graffiti",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
+   "hook": "GTA 6 never explains these 3 car tricks.",
+   "hook_words": 8,
+   "hook_shape": "warning",
+   "words": 79,
+   "duration": 30.0,
+   "length": "26–30s",
+   "slot": "07–11 UTC",
+   "rating": 7.9,
+   "experiment": {
+    "ending": "loop",
+    "structure": "countdown"
+   },
+   "yt_views": null,
+   "yt_likes": null,
+   "ig_measured": true,
+   "ig_views": 1377,
+   "ig_reach": 1048,
+   "ig_likes": 12,
+   "ig_comments": 1,
+   "ig_shares": 0,
+   "ig_saves": 17,
+   "ig_avg_watch": 12.9,
+   "watched_pct": 43,
+   "actions_per_k": 21.8
   }
  ]
 }
