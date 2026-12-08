@@ -74,6 +74,7 @@ import {Cartrick} from './scenes/Cartrick';
 import {Tracker} from './scenes/Tracker';
 import {Cheatlist} from './scenes/Cheatlist';
 import {RadioMystery} from './scenes/Radio';
+import {Tvnod} from './scenes/Tvnod';
 import {Reel as ReelProps, Scene} from './types';
 import {FPS} from './theme';
 import {applyLook, look} from './looks/state';
@@ -171,6 +172,7 @@ const render = (s: Scene, words: ReelProps['words']) => {
     case 'tracker': return <Tracker s={s} />;
     case 'cheatlist': return <Cheatlist s={s} />;
     case 'radiomystery': return <RadioMystery s={s} />;
+    case 'tvnod': return <Tvnod s={s} />;
   }
 };
 
