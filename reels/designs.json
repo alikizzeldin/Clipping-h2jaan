@@ -1413,6 +1413,27 @@
    "scene": "tvnod",
    "variant": "truck: a cement mixer truck rolls in with a turning drum reading GREY MATTER / READY-MIX CEMENT, then GREY MATTER = WALTER'S OLD COMPANY",
    "new": true
+  },
+  {
+   "date": "2026-12-08",
+   "episode": "066-glitch-patched",
+   "scene": "headline",
+   "variant": "BREAKING headline card typing 'Today's GTA 6 update quietly broke the stash bag money glitch' (PLAYER REPORTS · VICE · INSIDER GAMING, DEC 8)",
+   "new": false
+  },
+  {
+   "date": "2026-12-08",
+   "episode": "066-glitch-patched",
+   "scene": "stash",
+   "variant": "loop with the value frozen: drop and pick up, the BAG VALUE tag stays at $10,000 (x1) under a red NO MORE DOUBLING chip",
+   "new": false
+  },
+  {
+   "date": "2026-12-08",
+   "episode": "066-glitch-patched",
+   "scene": "bugboard",
+   "variant": "board with five cards: FULLY CATERED, POWER PLAY, THE CARTEL HEIST, AUTOSAVES, WANTED LEVELS, flying from BUGS to FIXED",
+   "new": false
   }
  ]
 }

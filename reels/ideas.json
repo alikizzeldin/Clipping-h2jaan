@@ -7320,5 +7320,122 @@
     "sources": []
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "wake_up": "18:41 UTC",
+  "ideas": [
+   {
+    "format": "GTA 6 NEWS",
+    "source": "Rockstar patch notes (Dec 8) via GameRant, PlayStation LifeStyle, Vice; glitch: Vice + Insider Gaming",
+    "idea": "Dec 8 update: the stash bag money glitch no longer works (not in the notes); fixes Fully Catered, Power Play, The Cartel Heist's missing explosive bags, autosaves, wanted levels",
+    "demand": 9,
+    "edge": 8,
+    "payoff": 8,
+    "retention": 7,
+    "visual": 6,
+    "confidence": 7,
+    "score": 7.7,
+    "angle": "The part the patch-notes posts skip: the money glitch we showed in 048 is quietly gone, plus the three stuck-mission fixes that matter, in 20 seconds.",
+    "chosen": "066-glitch-patched",
+    "why_not": "",
+    "sources": [
+     "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/",
+     "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes",
+     "https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/",
+     "https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems"
+    ],
+    "note": "Left out the version number and download size (sources disagree) and the Thrax garage-clip fix (one source). The glitch is framed as player reports."
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "community (modded clips)",
+    "idea": "Myth bust: the snow clips are modded",
+    "demand": 9,
+    "edge": 8,
+    "payoff": 7,
+    "retention": 7,
+    "visual": 5,
+    "confidence": 7,
+    "score": 7.3,
+    "angle": "What is true about the snow clips.",
+    "chosen": false,
+    "why_not": "SECRET FILE -0.5 (x0.7): 6.8.",
+    "sources": [
+     "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
+     "https://pro-gamer.gg/gta-6-hidden-snow-weather-vice-city-leonida-clips/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "community (Dec 7 clip)",
+    "idea": "The alien bunker: shooting the creature is deadly; carrying it back to its own kind avoids that",
+    "demand": 8,
+    "edge": 7,
+    "payoff": 7,
+    "retention": 7,
+    "visual": 4,
+    "confidence": 5,
+    "score": 6.5,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Second source unread (ComingSoon blocked; Yahoo syndication of the same piece).",
+    "sources": [
+     "https://tech.yahoo.com/gaming/articles/gta-6-alien-easter-egg-210005342.html",
+     "https://www.comingsoon.net/games/news/2239633-gta-6-alien-easter-egg-secret-bunker"
+    ]
+   },
+   {
+    "format": "GTA 6 NEWS",
+    "source": "Dec 7 coverage",
+    "idea": "A Rockstar boss explains why GTA 6's NPCs are so aggressive",
+    "demand": 7,
+    "edge": 6,
+    "payoff": 5,
+    "retention": 6,
+    "visual": 5,
+    "confidence": 5,
+    "score": 5.7,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Not verified; weaker than the patch.",
+    "sources": []
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "guides (re-rated)",
+    "idea": "Kraken sculpture on a sunken ship southeast of Gloriana Key",
+    "demand": 7,
+    "edge": 6,
+    "payoff": 6,
+    "retention": 6,
+    "visual": 5,
+    "confidence": 8,
+    "score": 6.3,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Widely listed.",
+    "sources": [
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/kraken-easter-egg/",
+     "https://www.powerpyx.com/?p=380060"
+    ]
+   },
+   {
+    "format": "today's Kick clips",
+    "source": "Kick",
+    "idea": "Top clips of the day (titles uninformative)",
+    "demand": 5,
+    "edge": 5,
+    "payoff": 4,
+    "retention": 4,
+    "visual": 7,
+    "confidence": 3,
+    "score": 4.5,
+    "angle": "",
+    "chosen": false,
+    "why_not": "No find in titles.",
+    "sources": []
+   }
+  ]
  }
 ]

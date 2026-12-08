@@ -1,0 +1,348 @@
+{
+ "episode": 66,
+ "kind": "news",
+ "topic": "GTA 6 title update of December 8, 2026 (1.003.001 on PS5): players report the stash bag duplication money glitch no longer works (dropping and picking up a bag no longer doubles the loot); it is not in Rockstar's patch notes. The notes fix three mission blockers (Fully Catered appearing twice and crashing, Power Play not letting you photograph the items or flip the whiteboard, The Cartel Heist's explosive bags missing from the van after dying), plus autosaves and wanted levels not applied correctly",
+ "angle": "The part the patch-notes posts skip: the money glitch we showed in 048 is quietly gone, plus the three stuck-mission fixes that matter, in 20 seconds.",
+ "title": {
+  "en": "GTA 6's money glitch is dead after today's update 💸",
+  "ar": "تحديث اليوم قتل قلتش الفلوس 💸"
+ },
+ "summary": "Rockstar's December 8 update for GTA 6 quietly broke the stash bag money glitch: players say dropping and picking up a bag no longer doubles the loot, though it isn't in the patch notes. The notes do fix three stuck missions (Fully Catered, Power Play and The Cartel Heist's missing explosive bags), plus autosaves and wanted levels.",
+ "summary_ar": "تحديث GTA 6 اليوم (٨ ديسمبر) كسر قلتش شنطة الفلوس: اللاعبين يقولون إن رمي الشنطة وشيلها ما عاد يضاعف الغنيمة، مع إنه مو مكتوب في ملاحظات التحديث. والتحديث يصلح ثلاث مهمات معلّقة: Fully Catered و Power Play وشنط المتفجرات في The Cartel Heist، وكمان الحفظ التلقائي ومستوى المطلوبية.",
+ "keywords": [
+  "GTA6",
+  "GTA6Update",
+  "GTA6MoneyGlitch",
+  "GTA6News",
+  "GTA6Patch",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 9,
+  "edge": 8,
+  "payoff": 8,
+  "retention": 7,
+  "visual": 6,
+  "confidence": 7,
+  "score": 7.7,
+  "note": "GTA 6 NEWS (3 narrated reels, no adjustment). News: Dec 8 update (GameRant, PlayStation LifeStyle, Vice; GameRant and Vice link Rockstar's support notes). The glitch: Vice and Insider Gaming (not in the notes; hedged as player reports)."
+ },
+ "sources": [
+  "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/",
+  "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes",
+  "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/",
+  "https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/",
+  "https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems"
+ ],
+ "experiment": {
+  "ending": "question",
+  "structure": "payoff_first"
+ },
+ "caption_lines": [
+  "Follow for a new GTA 6 secret every day 🔥"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/35/clip_01M9BFA13AMNXS7ZM3MBWKPM8V/playlist.m3u8",
+     "channel": "mrorestico",
+     "start": 100.0,
+     "dur": 2.7,
+     "x": 800
+    }
+   ]
+  },
+  "news": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/f7/clip_01M9BEZC5G29VVHTB03RPM6XS8/playlist.m3u8",
+     "channel": "mrorestico",
+     "start": 158.0,
+     "dur": 2.45,
+     "x": 800
+    }
+   ]
+  },
+  "loop": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/1d/clip_01M9BF5Q5Q21P8RNH0NZWWRG2D/master.m3u8",
+     "channel": "hstikkytokky",
+     "start": 68.0,
+     "dur": 2.9,
+     "x": 800
+    },
+    {
+     "url": "https://clips.kick.com/clips/be/clip_01M9BEYVFYA7FA1RNA0CCNJZSC/playlist.m3u8",
+     "channel": "rasha_playz",
+     "start": 126.0,
+     "dur": 2.9,
+     "x": 700
+    }
+   ]
+  },
+  "board": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/f7/clip_01M9BEZC5G29VVHTB03RPM6XS8/playlist.m3u8",
+     "channel": "mrorestico",
+     "start": 94.0,
+     "dur": 4.35,
+     "x": 800
+    },
+    {
+     "url": "https://clips.kick.com/clips/35/clip_01M9BFA13AMNXS7ZM3MBWKPM8V/playlist.m3u8",
+     "channel": "mrorestico",
+     "start": 2.0,
+     "dur": 4.35,
+     "x": 900
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/be/clip_01M9BEYVFYA7FA1RNA0CCNJZSC/playlist.m3u8",
+     "channel": "rasha_playz",
+     "start": 100.0,
+     "dur": 3.2,
+     "x": 760
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "money",
+  "bpm": 104,
+  "seed": 621,
+  "drop": 2.6,
+  "break": 10.74,
+  "back": 17.04,
+  "outro": 19.38
+ },
+ "reel": {
+  "series": "GTA 6 NEWS",
+  "episode": 66,
+  "duration": 22.5,
+  "musicVolume": 0.4,
+  "style": "leonida-late-night-fm",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 2.6,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "night",
+     "dim": 0.4,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "UPDATE · DEC 8",
+    "kicker": "ROCKSTAR JUST PATCHED THE",
+    "title": [
+     "MONEY",
+     "GLITCH"
+    ],
+    "color": "red",
+    "ar": "روكستار سكّرت قلتش الفلوس"
+   },
+   {
+    "type": "headline",
+    "from": 2.6,
+    "to": 4.96,
+    "captions": true,
+    "broll": {
+     "src": "news",
+     "grade": "night",
+     "dim": 0.4,
+     "blur": 4
+    },
+    "tag": "BREAKING",
+    "source": "PLAYER REPORTS · VICE · INSIDER GAMING",
+    "date": "DEC 8, 2026",
+    "headline": "Today's GTA 6 update quietly broke the stash bag money glitch",
+    "typeAt": 0.2,
+    "ar": "تحديث اليوم كسر قلتش الشنطة"
+   },
+   {
+    "type": "stash",
+    "from": 4.96,
+    "to": 10.74,
+    "broll": {
+     "src": "loop",
+     "grade": "warm",
+     "dim": 0.45
+    },
+    "step": "!",
+    "label": "THE GLITCH",
+    "mode": "loop",
+    "crouchAt": 0,
+    "crouchText": "DROP · PICK UP",
+    "dropAt": 0.1,
+    "pickAt": 0.9,
+    "upAt": 1.6,
+    "stillAt": 2.24,
+    "stillText": "NO MORE DOUBLING",
+    "repeatAt": 5.4,
+    "capAt": 99,
+    "reps": 3,
+    "valueFrom": 10000,
+    "valueTo": 10000,
+    "ar": "ارمِ الشنطة وشيلها… والغنيمة ما تتضاعف"
+   },
+   {
+    "type": "bugboard",
+    "from": 10.74,
+    "to": 19.38,
+    "broll": {
+     "src": "board",
+     "grade": "night",
+     "dim": 0.45
+    },
+    "step": "01",
+    "label": "WHAT'S FIXED",
+    "mode": "board",
+    "title": "UPDATE · DEC 8",
+    "items": [
+     {
+      "text": "FULLY CATERED",
+      "sub": "LISTED TWICE · CRASHED",
+      "icon": "story",
+      "at": 2.0
+     },
+     {
+      "text": "POWER PLAY",
+      "sub": "COULDN'T PHOTOGRAPH THE ITEMS",
+      "icon": "story",
+      "at": 2.66
+     },
+     {
+      "text": "THE CARTEL HEIST",
+      "sub": "EXPLOSIVE BAGS MISSING",
+      "icon": "story",
+      "at": 3.78
+     },
+     {
+      "text": "AUTOSAVES",
+      "icon": "bug",
+      "at": 6.38
+     },
+     {
+      "text": "WANTED LEVELS",
+      "icon": "bug",
+      "at": 7.34
+     }
+    ],
+    "ar": "ثلاث مهمات معلّقة… والحفظ والمطلوبية"
+   },
+   {
+    "type": "cta",
+    "from": 19.38,
+    "to": 22.5,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "warm",
+     "dim": 0.3
+    },
+    "line1": "Did you cash out",
+    "line2": "in time?",
+    "button": "COMMENT YES OR NO",
+    "ar": "لحقت تصرف فلوسك؟",
+    "next": "@GTA6FIED"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "glitch.wav",
+    "at": 0.0,
+    "volume": 0.45
+   },
+   {
+    "src": "impact.wav",
+    "at": 1.6,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 2.54,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 2.9,
+    "volume": 0.3
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 4.9,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 5.06,
+    "volume": 0.3
+   },
+   {
+    "src": "tick.wav",
+    "at": 5.86,
+    "volume": 0.3
+   },
+   {
+    "src": "error.wav",
+    "at": 7.2,
+    "volume": 0.45
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 10.68,
+    "volume": 0.45
+   },
+   {
+    "src": "ping.wav",
+    "at": 12.74,
+    "volume": 0.35
+   },
+   {
+    "src": "ping.wav",
+    "at": 13.4,
+    "volume": 0.35
+   },
+   {
+    "src": "ping.wav",
+    "at": 14.52,
+    "volume": 0.35
+   },
+   {
+    "src": "ping.wav",
+    "at": 17.12,
+    "volume": 0.3
+   },
+   {
+    "src": "ping.wav",
+    "at": 18.08,
+    "volume": 0.3
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 19.32,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 19.4,
+    "volume": 0.45
+   }
+  ]
+ }
+}
