@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-07T13:10:16+00:00",
+ "updated_at": "2026-12-08T11:09:10+00:00",
  "fair": "narrated",
- "reels": 60,
- "measured": 60,
+ "reels": 63,
+ "measured": 61,
  "median": {
-  "ig_views": 1300.0,
-  "ig_reach": 1099.0,
-  "watched_pct": 34.0,
-  "actions_per_k": 33.0,
-  "yt_views": 1008.0
+  "ig_views": 1295,
+  "ig_reach": 1109,
+  "watched_pct": 34,
+  "actions_per_k": 32.5,
+  "yt_views": 1008.5
  },
  "weeks": [
   {
@@ -20,7 +20,7 @@
   {
    "week": "2026-W48",
    "reels": 27,
-   "ig_views": 1423,
+   "ig_views": 1424,
    "watched_pct": 35
   },
   {
@@ -31,9 +31,9 @@
   },
   {
    "week": "2026-W50",
-   "reels": 1,
-   "ig_views": 1377,
-   "watched_pct": 43
+   "reels": 2,
+   "ig_views": 1349.5,
+   "watched_pct": 47.0
   }
  ],
  "by": {
@@ -41,8 +41,8 @@
    {
     "group": "elevenlabs",
     "reels": 45,
-    "median": 1407,
-    "vs_rest": 7.82
+    "median": 1412,
+    "vs_rest": 7.34
    },
    {
     "group": "kokoro",
@@ -52,9 +52,9 @@
    },
    {
     "group": "chatterbox",
-    "reels": 1,
-    "median": 1599,
-    "vs_rest": 1.23
+    "reels": 2,
+    "median": 1446.0,
+    "vs_rest": 1.12
    }
   ],
   "novelty": [
@@ -62,13 +62,13 @@
     "group": "special (9–10)",
     "reels": 7,
     "median": 1541,
-    "vs_rest": 1.11
+    "vs_rest": 1.1
    },
    {
     "group": "useful (7–8)",
     "reels": 29,
-    "median": 1407,
-    "vs_rest": 1.0
+    "median": 1412,
+    "vs_rest": 1.01
    },
    {
     "group": "common (≤6)",
@@ -82,19 +82,19 @@
     "group": "GTA 6 NEWS",
     "reels": 3,
     "median": 1706,
-    "vs_rest": 1.23
+    "vs_rest": 1.22
    },
    {
     "group": "EASTER EGG",
     "reels": 5,
     "median": 1552,
-    "vs_rest": 1.13
+    "vs_rest": 1.12
    },
    {
     "group": "HIDDEN FEATURE",
     "reels": 10,
-    "median": 1412.0,
-    "vs_rest": 1.0
+    "median": 1419.0,
+    "vs_rest": 1.01
    },
    {
     "group": "MONEY FILE",
@@ -120,19 +120,19 @@
     "group": "hidden",
     "reels": 13,
     "median": 1512,
-    "vs_rest": 1.09
+    "vs_rest": 1.08
    },
    {
     "group": "money",
     "reels": 10,
-    "median": 1416.5,
-    "vs_rest": 1.01
+    "median": 1417.0,
+    "vs_rest": 1.0
    },
    {
     "group": "warning",
     "reels": 10,
-    "median": 1388.0,
-    "vs_rest": 0.98
+    "median": 1405.0,
+    "vs_rest": 0.99
    },
    {
     "group": "other",
@@ -144,7 +144,7 @@
     "group": "news",
     "reels": 2,
     "median": 1527.0,
-    "vs_rest": 1.09
+    "vs_rest": 1.08
    }
   ],
   "length": [
@@ -152,12 +152,12 @@
     "group": "over 30s",
     "reels": 4,
     "median": 1859.0,
-    "vs_rest": 1.33
+    "vs_rest": 1.32
    },
    {
     "group": "26–30s",
     "reels": 38,
-    "median": 1412.5,
+    "median": 1415.0,
     "vs_rest": 1.85
    },
    {
@@ -178,13 +178,13 @@
     "group": "15–20 UTC",
     "reels": 13,
     "median": 1470,
-    "vs_rest": 1.06
+    "vs_rest": 1.05
    },
    {
     "group": "11–15 UTC",
     "reels": 8,
-    "median": 1400.5,
-    "vs_rest": 1.0
+    "median": 1401.0,
+    "vs_rest": 0.99
    },
    {
     "group": "20–24 UTC",
@@ -204,13 +204,13 @@
     "group": "leonida-sports-night",
     "reels": 4,
     "median": 1528.5,
-    "vs_rest": 1.11
+    "vs_rest": 1.09
    },
    {
     "group": "leonida-y2k",
     "reels": 4,
-    "median": 1521.5,
-    "vs_rest": 1.1
+    "median": 1522.0,
+    "vs_rest": 1.08
    },
    {
     "group": "leonida-arcade",
@@ -228,7 +228,7 @@
     "group": "vice-tape",
     "reels": 4,
     "median": 1400.0,
-    "vs_rest": 1.0
+    "vs_rest": 0.99
    },
    {
     "group": "evidence-locker",
@@ -246,13 +246,13 @@
     "group": "leonida-herald",
     "reels": 4,
     "median": 910.0,
-    "vs_rest": 0.65
+    "vs_rest": 0.64
    },
    {
     "group": "leonida-graffiti",
     "reels": 1,
-    "median": 1377,
-    "vs_rest": 0.97
+    "median": 1412,
+    "vs_rest": 1.0
    },
    {
     "group": "leonida-noir",
@@ -274,19 +274,19 @@
     "group": "elevenlabs",
     "reels": 45,
     "median": 38,
-    "vs_rest": 1.52
+    "vs_rest": 1.49
    },
    {
     "group": "kokoro",
     "reels": 14,
     "median": 24.5,
-    "vs_rest": 0.63
+    "vs_rest": 0.61
    },
    {
     "group": "chatterbox",
-    "reels": 1,
-    "median": 61,
-    "vs_rest": 1.79
+    "reels": 2,
+    "median": 56.5,
+    "vs_rest": 1.66
    }
   ],
   "novelty": [
@@ -325,8 +325,8 @@
    {
     "group": "HIDDEN FEATURE",
     "reels": 10,
-    "median": 42.5,
-    "vs_rest": 1.21
+    "median": 42.0,
+    "vs_rest": 1.2
    },
    {
     "group": "MONEY FILE",
@@ -403,27 +403,27 @@
  "yt_by": {
   "series": [
    {
-    "group": "EASTER EGG",
-    "reels": 4,
-    "median": 1029.0,
-    "vs_rest": 1.02
-   },
-   {
     "group": "SECRET FILE",
     "reels": 10,
-    "median": 1024.0,
+    "median": 1024.5,
     "vs_rest": 1.03
    },
    {
-    "group": "DON'T MISS",
+    "group": "EASTER EGG",
     "reels": 5,
-    "median": 1018,
+    "median": 1017,
     "vs_rest": 1.01
+   },
+   {
+    "group": "DON'T MISS",
+    "reels": 6,
+    "median": 1001.0,
+    "vs_rest": 0.99
    },
    {
     "group": "MONEY FILE",
     "reels": 4,
-    "median": 570.5,
+    "median": 571.0,
     "vs_rest": 0.57
    },
    {
@@ -443,12 +443,12 @@
    {
     "group": "hidden",
     "reels": 6,
-    "median": 1037.5,
+    "median": 1038.0,
     "vs_rest": 1.03
    },
    {
     "group": "other",
-    "reels": 9,
+    "reels": 11,
     "median": 1008,
     "vs_rest": 1.0
    },
@@ -467,54 +467,54 @@
    {
     "group": "news",
     "reels": 2,
-    "median": 567.5,
+    "median": 568.5,
     "vs_rest": 0.56
    }
   ],
   "length": [
    {
     "group": "26–30s",
-    "reels": 25,
-    "median": 1008,
-    "vs_rest": 1.34
+    "reels": 26,
+    "median": 1008.5,
+    "vs_rest": 1.97
    },
    {
     "group": "20–25s",
     "reels": 2,
-    "median": 884.0,
-    "vs_rest": 0.88
+    "median": 1015.0,
+    "vs_rest": 1.01
    },
    {
     "group": "over 30s",
-    "reels": 1,
-    "median": 11,
+    "reels": 2,
+    "median": 5.5,
     "vs_rest": 0.01
    }
   ],
   "slot": [
    {
-    "group": "20–24 UTC",
-    "reels": 6,
-    "median": 1040.0,
-    "vs_rest": 1.03
-   },
-   {
     "group": "11–15 UTC",
     "reels": 6,
-    "median": 1039.0,
-    "vs_rest": 1.03
+    "median": 1047.0,
+    "vs_rest": 1.04
+   },
+   {
+    "group": "20–24 UTC",
+    "reels": 6,
+    "median": 1043.5,
+    "vs_rest": 1.05
    },
    {
     "group": "15–20 UTC",
-    "reels": 9,
-    "median": 984,
-    "vs_rest": 0.97
+    "reels": 10,
+    "median": 913.0,
+    "vs_rest": 0.9
    },
    {
     "group": "07–11 UTC",
-    "reels": 7,
-    "median": 36,
-    "vs_rest": 0.04
+    "reels": 8,
+    "median": 33.0,
+    "vs_rest": 0.03
    }
   ]
  },
@@ -522,56 +522,56 @@
   {
    "experiment": "ending",
    "arm": "follow",
-   "reels": 1,
-   "measured": 1,
-   "ig_views": 154,
-   "watched_pct": 34,
-   "actions_per_k": 32.5
+   "reels": 2,
+   "measured": 2,
+   "ig_views": 720.5,
+   "watched_pct": 43.0,
+   "actions_per_k": 30.2
   },
   {
    "experiment": "ending",
    "arm": "loop",
-   "reels": 1,
+   "reels": 2,
    "measured": 1,
-   "ig_views": 1377,
-   "watched_pct": 43,
-   "actions_per_k": 21.8
+   "ig_views": 1412,
+   "watched_pct": 42,
+   "actions_per_k": 26.9
   },
   {
    "experiment": "ending",
    "arm": "question",
-   "reels": 1,
+   "reels": 2,
    "measured": 1,
-   "ig_views": 1599,
+   "ig_views": 1605,
    "watched_pct": 61,
-   "actions_per_k": 16.3
+   "actions_per_k": 16.2
   },
   {
    "experiment": "structure",
    "arm": "countdown",
-   "reels": 1,
+   "reels": 2,
    "measured": 1,
-   "ig_views": 1377,
-   "watched_pct": 43,
-   "actions_per_k": 21.8
+   "ig_views": 1412,
+   "watched_pct": 42,
+   "actions_per_k": 26.9
   },
   {
    "experiment": "structure",
    "arm": "payoff_first",
-   "reels": 1,
+   "reels": 2,
    "measured": 1,
-   "ig_views": 1599,
+   "ig_views": 1605,
    "watched_pct": 61,
-   "actions_per_k": 16.3
+   "actions_per_k": 16.2
   },
   {
    "experiment": "structure",
    "arm": "steps",
-   "reels": 1,
-   "measured": 1,
-   "ig_views": 154,
-   "watched_pct": 34,
-   "actions_per_k": 32.5
+   "reels": 2,
+   "measured": 2,
+   "ig_views": 720.5,
+   "watched_pct": 43.0,
+   "actions_per_k": 30.2
   }
  ],
  "top": [
@@ -1031,18 +1031,18 @@
     "ending": "question",
     "structure": "payoff_first"
    },
-   "yt_views": 751,
-   "yt_likes": 11,
+   "yt_views": 1013,
+   "yt_likes": 10,
    "ig_measured": true,
-   "ig_views": 1599,
-   "ig_reach": 1371,
+   "ig_views": 1605,
+   "ig_reach": 1375,
    "ig_likes": 19,
    "ig_comments": 0,
    "ig_shares": 2,
    "ig_saves": 5,
-   "ig_avg_watch": 14.0,
+   "ig_avg_watch": 14.1,
    "watched_pct": 61,
-   "actions_per_k": 16.3
+   "actions_per_k": 16.2
   },
   {
    "id": "reel_017",
@@ -1498,7 +1498,7 @@
    "yt_views": 44,
    "yt_likes": 1,
    "ig_measured": true,
-   "ig_views": 1251,
+   "ig_views": 1252,
    "ig_reach": 1061,
    "ig_likes": 5,
    "ig_comments": 0,
@@ -1990,7 +1990,7 @@
    "slot": "11–15 UTC",
    "rating": 7.3,
    "experiment": {},
-   "yt_views": 1111,
+   "yt_views": 1112,
    "yt_likes": 33,
    "ig_measured": true,
    "ig_views": 1470,
@@ -2188,7 +2188,7 @@
    "slot": "20–24 UTC",
    "rating": 7.2,
    "experiment": {},
-   "yt_views": 1008,
+   "yt_views": 1009,
    "yt_likes": 17,
    "ig_measured": true,
    "ig_views": 815,
@@ -2254,10 +2254,10 @@
    "slot": "11–15 UTC",
    "rating": 7.4,
    "experiment": {},
-   "yt_views": 1151,
+   "yt_views": 1158,
    "yt_likes": 17,
    "ig_measured": true,
-   "ig_views": 1423,
+   "ig_views": 1424,
    "ig_reach": 1184,
    "ig_likes": 31,
    "ig_comments": 2,
@@ -2320,7 +2320,7 @@
    "slot": "20–24 UTC",
    "rating": 7.5,
    "experiment": {},
-   "yt_views": 1058,
+   "yt_views": 1059,
    "yt_likes": 24,
    "ig_measured": true,
    "ig_views": 1665,
@@ -2419,11 +2419,11 @@
    "slot": "15–20 UTC",
    "rating": 7.5,
    "experiment": {},
-   "yt_views": 1044,
+   "yt_views": 1045,
    "yt_likes": 5,
    "ig_measured": true,
-   "ig_views": 1407,
-   "ig_reach": 1173,
+   "ig_views": 1408,
+   "ig_reach": 1175,
    "ig_likes": 20,
    "ig_comments": 0,
    "ig_shares": 7,
@@ -2452,7 +2452,7 @@
    "slot": "20–24 UTC",
    "rating": 7.4,
    "experiment": {},
-   "yt_views": 1042,
+   "yt_views": 1044,
    "yt_likes": 13,
    "ig_measured": true,
    "ig_views": 1636,
@@ -2584,7 +2584,7 @@
    "slot": "20–24 UTC",
    "rating": 7.4,
    "experiment": {},
-   "yt_views": 1039,
+   "yt_views": 1043,
    "yt_likes": 10,
    "ig_measured": true,
    "ig_views": 154,
@@ -2617,7 +2617,7 @@
    "slot": "07–11 UTC",
    "rating": 8.7,
    "experiment": {},
-   "yt_views": 1053,
+   "yt_views": 1055,
    "yt_likes": 13,
    "ig_measured": true,
    "ig_views": 1305,
@@ -2749,7 +2749,7 @@
    "slot": "07–11 UTC",
    "rating": 8.2,
    "experiment": {},
-   "yt_views": 1003,
+   "yt_views": 1006,
    "yt_likes": 9,
    "ig_measured": true,
    "ig_views": 153,
@@ -2848,7 +2848,7 @@
    "slot": "20–24 UTC",
    "rating": 7.55,
    "experiment": {},
-   "yt_views": 1041,
+   "yt_views": 1044,
    "yt_likes": 16,
    "ig_measured": true,
    "ig_views": 209,
@@ -2947,18 +2947,18 @@
    "slot": "11–15 UTC",
    "rating": 8.25,
    "experiment": {},
-   "yt_views": 1060,
+   "yt_views": 1076,
    "yt_likes": 24,
    "ig_measured": true,
-   "ig_views": 602,
-   "ig_reach": 512,
-   "ig_likes": 7,
+   "ig_views": 619,
+   "ig_reach": 527,
+   "ig_likes": 8,
    "ig_comments": 0,
    "ig_shares": 4,
-   "ig_saves": 11,
+   "ig_saves": 12,
    "ig_avg_watch": 5.9,
-   "watched_pct": 20,
-   "actions_per_k": 36.5
+   "watched_pct": 21,
+   "actions_per_k": 38.8
   },
   {
    "id": "reel_059",
@@ -2983,8 +2983,8 @@
     "ending": "follow",
     "structure": "steps"
    },
-   "yt_views": 685,
-   "yt_likes": 7,
+   "yt_views": 842,
+   "yt_likes": 9,
    "ig_measured": true,
    "ig_views": 154,
    "ig_reach": 132,
@@ -3019,18 +3019,18 @@
     "ending": "question",
     "structure": "payoff_first"
    },
-   "yt_views": 751,
-   "yt_likes": 11,
+   "yt_views": 1013,
+   "yt_likes": 10,
    "ig_measured": true,
-   "ig_views": 1599,
-   "ig_reach": 1371,
+   "ig_views": 1605,
+   "ig_reach": 1375,
    "ig_likes": 19,
    "ig_comments": 0,
    "ig_shares": 2,
    "ig_saves": 5,
-   "ig_avg_watch": 14.0,
+   "ig_avg_watch": 14.1,
    "watched_pct": 61,
-   "actions_per_k": 16.3
+   "actions_per_k": 16.2
   },
   {
    "id": "reel_061",
@@ -3058,15 +3058,123 @@
    "yt_views": null,
    "yt_likes": null,
    "ig_measured": true,
-   "ig_views": 1377,
-   "ig_reach": 1048,
-   "ig_likes": 12,
+   "ig_views": 1412,
+   "ig_reach": 1128,
+   "ig_likes": 13,
    "ig_comments": 1,
-   "ig_shares": 0,
+   "ig_shares": 7,
    "ig_saves": 17,
-   "ig_avg_watch": 12.9,
-   "watched_pct": 43,
-   "actions_per_k": 21.8
+   "ig_avg_watch": 12.7,
+   "watched_pct": 42,
+   "actions_per_k": 26.9
+  },
+  {
+   "id": "reel_062",
+   "episode": 62,
+   "folder": "062-tracker-partner",
+   "posted": "2026-12-07T13:16:55+00:00",
+   "title": "Randy's car trackers have one blind spot 🚓",
+   "series": "MONEY FILE",
+   "kind": "money",
+   "look": "leonida-graffiti",
+   "novelty": "useful (7–8)",
+   "voice": "chatterbox",
+   "hook": "Randy's trackers have one blind spot: your partner.",
+   "hook_words": 8,
+   "hook_shape": "other",
+   "words": 80,
+   "duration": 23.0,
+   "length": "20–25s",
+   "slot": "11–15 UTC",
+   "rating": 7.5,
+   "experiment": {
+    "ending": "follow",
+    "structure": "steps"
+   },
+   "yt_views": null,
+   "yt_likes": null,
+   "ig_measured": true,
+   "ig_views": 1287,
+   "ig_reach": 1108,
+   "ig_likes": 23,
+   "ig_comments": 0,
+   "ig_shares": 7,
+   "ig_saves": 6,
+   "ig_avg_watch": 12.0,
+   "watched_pct": 52,
+   "actions_per_k": 28.0
+  },
+  {
+   "id": "reel_063",
+   "episode": 63,
+   "folder": "063-cheat-challenges",
+   "posted": "2026-12-07T19:08:19+00:00",
+   "title": "GTA 6's best cheats cost more than beating it 🎮",
+   "series": "DON'T MISS",
+   "kind": "warning",
+   "look": "leonida-graffiti",
+   "novelty": "useful (7–8)",
+   "voice": "chatterbox",
+   "hook": "Beating GTA 6 won't unlock most cheats.",
+   "hook_words": 7,
+   "hook_shape": "other",
+   "words": 73,
+   "duration": 29.5,
+   "length": "26–30s",
+   "slot": "15–20 UTC",
+   "rating": 8.1,
+   "experiment": {
+    "ending": "question",
+    "structure": "payoff_first"
+   },
+   "yt_views": 2,
+   "yt_likes": 1,
+   "ig_measured": false,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": null,
+   "ig_comments": null,
+   "ig_shares": null,
+   "ig_saves": null,
+   "ig_avg_watch": null,
+   "watched_pct": null,
+   "actions_per_k": null
+  },
+  {
+   "id": "reel_064",
+   "episode": 64,
+   "folder": "064-radio-voice",
+   "posted": "2026-12-08T09:03:44+00:00",
+   "title": "This GTA 6 radio song is hiding a voice 📻",
+   "series": "EASTER EGG",
+   "kind": "secret",
+   "look": "leonida-late-night-fm",
+   "novelty": "special (9–10)",
+   "voice": "elevenlabs",
+   "hook": "This GTA 6 song is hiding a voice.",
+   "hook_words": 8,
+   "hook_shape": "other",
+   "words": 77,
+   "duration": 31.3,
+   "length": "over 30s",
+   "slot": "07–11 UTC",
+   "rating": 8.1,
+   "experiment": {
+    "ending": "loop",
+    "structure": "countdown"
+   },
+   "yt_views": 0,
+   "yt_likes": 0,
+   "ig_measured": false,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": null,
+   "ig_comments": null,
+   "ig_shares": null,
+   "ig_saves": null,
+   "ig_avg_watch": null,
+   "watched_pct": null,
+   "actions_per_k": null
   }
  ]
 }
