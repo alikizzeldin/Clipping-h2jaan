@@ -1364,6 +1364,34 @@
    "scene": "cheatlist",
    "variant": "final: one big card: a jet inside a gold progress ring that fills to 100% (EVERY CHALLENGE · n%), then turns green with UNLOCKED",
    "new": true
+  },
+  {
+   "date": "2026-12-08",
+   "episode": "064-radio-voice",
+   "scene": "radiomystery",
+   "variant": "track: #3 THE SONG: a CIRCOLOCO RECORDS RADIO player with a spinning vinyl, RHYTHM OF THE NIGHT / MICHAEL BIBI, the progress bar jumps NEAR THE END, an amber beat waveform, then a red distorted waveform: A VOICE UNDER THE BEAT",
+   "new": true
+  },
+  {
+   "date": "2026-12-08",
+   "episode": "064-radio-voice",
+   "scene": "radiomystery",
+   "variant": "message: #2 THE MESSAGE: MUSIC and VOICE tracks; the music mutes, the voice isolates, a FAN TRANSCRIPTION · UNVERIFIED box types each line in LED letters on the word, then SIGNAL LOST",
+   "new": true
+  },
+  {
+   "date": "2026-12-08",
+   "episode": "064-radio-voice",
+   "scene": "radiomystery",
+   "variant": "destination: #1 WHERE IT LEADS: the edge of the map at night (land, a dashed map edge, the sea): a road with broken signs runs to a silhouetted town with a big ?, A TOWN THAT SHOULDN'T EXIST, and a lighthouse burning out at sea",
+   "new": true
+  },
+  {
+   "date": "2026-12-08",
+   "episode": "064-radio-voice",
+   "scene": "radiomystery",
+   "variant": "search: loop tail: a GRASSRIVERS marsh map where red ✕ search pins pop up, NOT FOUND YET, then LISTEN CLOSELY… that runs back into the hook",
+   "new": true
   }
  ]
 }

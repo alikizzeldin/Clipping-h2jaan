@@ -151,6 +151,18 @@
     "titles: drip (big words as flat spray paint with a heavy black outline, an overspray halo that flares when the word lands, and drips hanging from a few letters)",
     "fix (062): displayWidth measured at 0.7 for Black Ops One (big words were overflowing), spray captions size 110; the cta scene now fits its two big lines for display fonts wider than 0.6 em (narrower looks unchanged)"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "id": "leonida-late-night-fm",
+   "name": "Leonida Late Night FM",
+   "mood": "Every secret as a late-night radio broadcast: a car stereo tuning in up top, amber LED dot-matrix captions, static and a dial needle on every cut, and the dashboard glow of a night drive.",
+   "new_code": [
+    "captions: matrix (an amber LED dot-matrix display on a smoked panel: words not yet said wait as faint unlit dots, words said glow warm, the word being said burns bright)",
+    "hud: stereo (a car stereo head unit: the brand, the series and episode scrolling as RDS text, signal bars and STEREO, big LED digits that tune in to the episode's own FM frequency, preset buttons, a volume knob that turns with the reel, and a tuning scale whose red needle tracks progress)",
+    "cuts: tuning (the picture dissolves into radio static with rolling bars while a dial strip and a red needle sweep across the middle; the next scene locks on clean)",
+    "finish: dashglow (a warm amber dashboard glow from the bottom of the frame and two faint windshield reflections drifting across)"
+   ]
   }
  ],
  "ready": []

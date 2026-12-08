@@ -961,7 +961,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene | TunnelScene | XmasScene | PalmScene | ShowroomScene | OutlawScene | HeistScene | PacifistScene | CartrickScene | TrackerScene | CheatlistScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene | TunnelScene | XmasScene | PalmScene | ShowroomScene | OutlawScene | HeistScene | PacifistScene | CartrickScene | TrackerScene | CheatlistScene | RadioMysteryScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1546,6 +1546,35 @@ export type CheatlistScene = Base & {
   lockAt?: number;
   lockText?: string;
   items?: {name: string; cost: string; at: number; icon?: 'ammo' | 'infinite' | 'nitro' | 'armor' | 'tank' | 'jet'}[];
+  ar?: string;
+};
+
+export type RadioMysteryScene = Base & {
+  type: 'radiomystery';
+  mode: 'track' | 'message' | 'destination' | 'search';
+  rank?: string;
+  label?: string;
+  station?: string;
+  track?: string;
+  artist?: string;
+  endAt?: number;
+  endText?: string;
+  voiceAt?: number;
+  voiceText?: string;
+  isoAt?: number;
+  lines?: {text: string; at: number}[];
+  tagText?: string;
+  cutAt?: number;
+  cutText?: string;
+  townAt?: number;
+  townText?: string;
+  lightAt?: number;
+  lightText?: string;
+  edgeText?: string;
+  area?: string;
+  notFoundText?: string;
+  listenAt?: number;
+  listenText?: string;
   ar?: string;
 };
 

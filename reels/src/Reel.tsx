@@ -73,6 +73,7 @@ import {Pacifist} from './scenes/Pacifist';
 import {Cartrick} from './scenes/Cartrick';
 import {Tracker} from './scenes/Tracker';
 import {Cheatlist} from './scenes/Cheatlist';
+import {RadioMystery} from './scenes/Radio';
 import {Reel as ReelProps, Scene} from './types';
 import {FPS} from './theme';
 import {applyLook, look} from './looks/state';
@@ -169,6 +170,7 @@ const render = (s: Scene, words: ReelProps['words']) => {
     case 'cartrick': return <Cartrick s={s} />;
     case 'tracker': return <Tracker s={s} />;
     case 'cheatlist': return <Cheatlist s={s} />;
+    case 'radiomystery': return <RadioMystery s={s} />;
   }
 };
 

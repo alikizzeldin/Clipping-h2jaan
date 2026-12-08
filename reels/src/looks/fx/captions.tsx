@@ -568,3 +568,33 @@ export const SprayCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) => {
     </Row>
   );
 };
+
+// An LED dot-matrix display in a car stereo: the line sits on a dark smoked panel and every word
+// is drawn in glowing dots. Words not yet said wait as faint unlit dots, words already said glow
+// warm, and the word being said burns bright in the accent colour.
+export const MatrixCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) => {
+  const size = sizeOf(84);
+  const accent = accentOf();
+  const dot = Math.max(4, Math.round(size / 13));
+  const mask = `radial-gradient(circle, #000 ${(dot * 0.38).toFixed(1)}px, transparent ${(dot * 0.48).toFixed(1)}px)`;
+  return (
+    <div style={{position: 'absolute', top: y - 16, left: 60, right: 60, display: 'flex', justifyContent: 'center',
+      opacity: Math.min(1, enter * 1.4), transform: `scale(${0.92 + 0.08 * enter})`}}>
+      <div style={{background: 'linear-gradient(180deg, rgba(14,11,6,0.9), rgba(6,5,3,0.92))', border: '4px solid #2c2618', borderRadius: 14, padding: '14px 26px',
+        boxShadow: 'inset 0 0 28px rgba(0,0,0,0.85), 0 10px 26px rgba(0,0,0,0.5)', display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '4px 28px', maxWidth: 960}}>
+        {words.map((w, i) => {
+          const txt = clean(w).toUpperCase();
+          const on = isActive(w, t);
+          const said = t >= w.start - 0.03;
+          const col = on ? accent : said ? '#ffe2b0' : 'rgba(255,176,0,0.2)';
+          return (
+            <span key={i} style={{display: 'inline-block', filter: on ? `drop-shadow(0 0 8px ${accent}) drop-shadow(0 0 18px ${accent}aa)` : said ? 'drop-shadow(0 0 6px rgba(255,200,120,0.5))' : undefined}}>
+              <span style={{display: 'inline-block', fontFamily: "'VT323', monospace", fontSize: size, lineHeight: 0.95, color: col, letterSpacing: 2,
+                WebkitMaskImage: mask, WebkitMaskSize: `${dot}px ${dot}px`, whiteSpace: 'nowrap'}}>{txt}</span>
+            </span>
+          );
+        })}
+      </div>
+    </div>
+  );
+};

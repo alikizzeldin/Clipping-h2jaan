@@ -474,5 +474,54 @@ export const TagHud: React.FC<HudProps> = ({series, episode}) => {
   );
 };
 
-export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud, filmstrip: FilmstripHud, postage: PostageHud, titleblock: TitleblockHud, bodycam: BodycamHud, marquee: MarqueeHud, tag: TagHud};
+// A car stereo head unit at night: the brand, the series scrolling as RDS text, signal bars and
+// STEREO on the left; the display tunes in to this episode's frequency in big amber LED digits;
+// a volume knob turns with the reel, and a tuning scale below runs a red needle along it.
+export const StereoHud: React.FC<HudProps> = ({series, episode}) => {
+  const {frame, enter, progress} = useEnter();
+  const target = 88.1 + ((episode * 37) % 196) / 10;
+  const tune = ease(frame, 4, 30);
+  const freq = (87.5 + (target - 87.5) * tune).toFixed(1);
+  const rdsText = `${series} · EP ${num(episode)} · ON AIR · `;
+  const step = Math.floor(frame / 5) % rdsText.length;
+  const rds = (rdsText + rdsText).slice(step, step + 20);
+  const bars = 1 + Math.round(tune * 3);
+  const amber = C.green;
+  const led: React.CSSProperties = {fontFamily: "'VT323', monospace", color: amber, textShadow: `0 0 10px ${amber}, 0 0 22px ${amber}88`};
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none'}}>
+      <div style={{position: 'absolute', left: 40, top: 92, width: 1000, height: 150, opacity: enter, transform: `translateY(${(1 - enter) * -30}px)`}}>
+        <div style={{position: 'absolute', inset: 0, borderRadius: 18, background: 'linear-gradient(180deg, #23252b 0%, #0c0d10 55%, #16171b 100%)', border: '3px solid #3a3d45',
+          boxShadow: '0 12px 28px rgba(0,0,0,0.55), inset 0 2px 0 rgba(255,255,255,0.12)'}} />
+        <div style={{position: 'absolute', left: 22, top: 18, width: 640, height: 114, borderRadius: 10, background: '#090805', boxShadow: 'inset 0 0 22px rgba(0,0,0,0.9)', border: '2px solid #2c2618'}} />
+        <div style={{position: 'absolute', left: 40, top: 22, fontFamily: "'Righteous', sans-serif", fontSize: 38, lineHeight: 1.1, color: '#fff', whiteSpace: 'nowrap'}}>GTA6FIED</div>
+        <div style={{...led, position: 'absolute', left: 42, top: 66, fontSize: 30, whiteSpace: 'pre'}}>{rds}</div>
+        <div style={{position: 'absolute', left: 42, top: 104, display: 'flex', alignItems: 'flex-end', gap: 4}}>
+          {[0, 1, 2, 3].map((k) => <div key={k} style={{width: 7, height: 6 + k * 5, background: k < bars ? amber : 'rgba(255,176,0,0.2)'}} />)}
+          <span style={{...led, fontSize: 20, marginLeft: 10, letterSpacing: 3}}>STEREO</span>
+        </div>
+        <div style={{position: 'absolute', left: 360, top: 18, display: 'flex', alignItems: 'baseline', gap: 10}}>
+          <span style={{...led, fontSize: 30}}>FM</span>
+          <span style={{...led, fontSize: 108, lineHeight: 1}}>{freq}</span>
+        </div>
+        <div style={{position: 'absolute', right: 34, top: 20, width: 110, height: 110, borderRadius: '50%', background: 'radial-gradient(circle at 35% 30%, #4a4d56, #121318 70%)',
+          border: '3px solid #55585f', transform: `rotate(${-130 + progress * 260}deg)`}}>
+          <div style={{position: 'absolute', left: 52, top: 8, width: 6, height: 26, borderRadius: 3, background: amber, boxShadow: `0 0 8px ${amber}`}} />
+        </div>
+        <div style={{position: 'absolute', right: 160, top: 30, display: 'grid', gridTemplateColumns: 'repeat(3, 44px)', gap: 8}}>
+          {[1, 2, 3, 4, 5, 6].map((k) => (
+            <div key={k} style={{height: 40, borderRadius: 6, background: k === (episode % 6) + 1 ? '#3a2a08' : '#1a1b20', border: `2px solid ${k === (episode % 6) + 1 ? amber : '#3a3d45'}`,
+              fontFamily: "'VT323', monospace", fontSize: 26, color: k === (episode % 6) + 1 ? amber : '#777', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{k}</div>
+          ))}
+        </div>
+      </div>
+      <div style={{position: 'absolute', left: 60, top: 256, width: 960, height: 18, opacity: enter * 0.9,
+        backgroundImage: `repeating-linear-gradient(90deg, rgba(255,255,255,0.55) 0 2px, transparent 2px 24px)`, backgroundSize: '24px 10px', backgroundRepeat: 'repeat-x', backgroundPosition: '0 8px'}}>
+        <div style={{position: 'absolute', left: progress * 960 - 2, top: -2, width: 4, height: 22, background: C.red, boxShadow: `0 0 10px ${C.red}`}} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud, filmstrip: FilmstripHud, postage: PostageHud, titleblock: TitleblockHud, bodycam: BodycamHud, marquee: MarqueeHud, tag: TagHud, stereo: StereoHud};
 export const lookHud = () => HUDS[look().hud.style];

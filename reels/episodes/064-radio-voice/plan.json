@@ -1,0 +1,323 @@
+{
+ "episode": 64,
+ "kind": "secret",
+ "topic": "Fans say a distorted voice near the end of Michael Bibi's 'Rhythm of the Night' on GTA 6's CircoLoco Records radio station gives directions: drive beyond the marshes to the edge of the map, past broken signs, until the radio cuts out; the fan who isolated it says it leads to a town that shouldn't exist and a burning lighthouse at sea. Players searching Grassrivers have found nothing yet; Rockstar has not commented (Dec 7-8)",
+ "angle": "A find from Dec 7, barely covered yet: the message clue by clue in a countdown, framed honestly as a fan transcription, and where the hunt stands now.",
+ "title": {
+  "en": "This GTA 6 radio song is hiding a voice 📻",
+  "ar": "أغنية في راديو GTA 6 فيها صوت مخفي 📻"
+ },
+ "summary": "Fans found a distorted voice near the end of Michael Bibi's Rhythm of the Night on GTA 6's CircoLoco radio. A fan who isolated it says it tells you to drive beyond the marshes, past broken signs, until the radio cuts out, and that it leads to a town that shouldn't exist and a burning lighthouse at sea. Nobody has found it yet, and Rockstar hasn't commented.",
+ "summary_ar": "المعجبين لقوا صوت مشوّه قرب نهاية أغنية Rhythm of the Night لـ Michael Bibi في راديو CircoLoco. واحد عزل الصوت ويقول إنه يقول: اطلع ورا المستنقعات، عدّ اللوحات المكسورة، لين ينقطع الراديو… ويقود لبلدة ما المفروض توجد ومنارة تحترق في البحر. ولا أحد لقاها للحين.",
+ "keywords": [
+  "GTA6",
+  "GTA6Mystery",
+  "GTA6Secrets",
+  "GTA6Radio",
+  "CircoLoco",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 9,
+  "edge": 10,
+  "payoff": 7,
+  "retention": 8,
+  "visual": 6,
+  "confidence": 7,
+  "score": 8.1,
+  "note": "EASTER EGG x1.12 (narrated): neutral. SPECIAL: a community find from Dec 7, confirmed by four outlets (JokingJoystick, GamersExtra, ENMNEWS, TheGTA6News citing IGN)."
+ },
+ "sources": [
+  "https://jokingjoystick.com/news/gta-vi/gta-vi-players-are-following-a-distorted-radio-message-toward-leonida-s-marshes/",
+  "https://gamersextra.com/news/gta-6-players-are-chasing-a-disturbing-radio-message-through-leonida-s-marshes/",
+  "https://enmnews.com/2026/12/07/gta-6-song-sparks-hunt-hidden-marshland-clue",
+  "https://thegta6news.com/news/gta-6-radio-song-hidden-message"
+ ],
+ "experiment": {
+  "ending": "loop",
+  "structure": "countdown"
+ },
+ "caption_lines": [
+  "Follow for a new GTA 6 secret every day 🔥"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/8e/clip_01M94K9Q5AQE8WVARNTQTXGQFE/playlist.m3u8",
+     "channel": "diecastleaue",
+     "start": 64.0,
+     "dur": 3.4,
+     "x": 700
+    }
+   ]
+  },
+  "track": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/11/clip_01M988BBN3MJSB9MNWQC2VRN82/playlist.m3u8",
+     "channel": "vychcijux",
+     "start": 30.0,
+     "dur": 4.4,
+     "x": 600
+    },
+    {
+     "url": "https://clips.kick.com/clips/23/clip_01M8NQ1ERZ64MRZSH8AMPG863H/playlist.m3u8",
+     "channel": "pavan-khambhala",
+     "start": 100.0,
+     "dur": 4.4,
+     "x": 640
+    }
+   ]
+  },
+  "message": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/8e/clip_01M94K9Q5AQE8WVARNTQTXGQFE/playlist.m3u8",
+     "channel": "diecastleaue",
+     "start": 48.0,
+     "dur": 4.5,
+     "x": 700
+    },
+    {
+     "url": "https://clips.kick.com/clips/23/clip_01M8NQ1ERZ64MRZSH8AMPG863H/playlist.m3u8",
+     "channel": "pavan-khambhala",
+     "start": 86.0,
+     "dur": 4.5,
+     "x": 640
+    }
+   ]
+  },
+  "destination": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/da/clip_01M97TEP5J1CV4XWQB73H8QW8W/playlist.m3u8",
+     "channel": "luismexican0",
+     "start": 42.0,
+     "dur": 6.6,
+     "x": 1000
+    }
+   ]
+  },
+  "search": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/11/clip_01M988BBN3MJSB9MNWQC2VRN82/playlist.m3u8",
+     "channel": "vychcijux",
+     "start": 8.0,
+     "dur": 3.9,
+     "x": 600
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "mystery",
+  "bpm": 90,
+  "seed": 601,
+  "drop": 3.28,
+  "break": 12.0,
+  "back": 20.92,
+  "outro": 27.44
+ },
+ "reel": {
+  "series": "EASTER EGG",
+  "episode": 64,
+  "duration": 31.3,
+  "musicVolume": 0.38,
+  "style": "leonida-late-night-fm",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 3.28,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "night",
+     "dim": 0.4,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "UNSOLVED",
+    "kicker": "THIS GTA 6 SONG IS",
+    "title": [
+     "HIDING",
+     "A VOICE"
+    ],
+    "color": "green",
+    "ar": "أغنية في GTA 6 فيها صوت مخفي"
+   },
+   {
+    "type": "radiomystery",
+    "from": 3.28,
+    "to": 12.0,
+    "broll": {
+     "src": "track",
+     "grade": "night",
+     "dim": 0.5
+    },
+    "mode": "track",
+    "rank": "3",
+    "label": "THE SONG",
+    "endAt": 5.2,
+    "voiceAt": 6.4,
+    "ar": "صوت مشوّه قرب نهاية الأغنية"
+   },
+   {
+    "type": "radiomystery",
+    "from": 12.0,
+    "to": 20.92,
+    "broll": {
+     "src": "message",
+     "grade": "night",
+     "dim": 0.5
+    },
+    "mode": "message",
+    "rank": "2",
+    "label": "THE MESSAGE",
+    "isoAt": 1.76,
+    "cutAt": 7.88,
+    "lines": [
+     {
+      "text": "DRIVE BEYOND THE MARSHES",
+      "at": 3.76
+     },
+     {
+      "text": "PAST BROKEN SIGNS",
+      "at": 5.44
+     },
+     {
+      "text": "UNTIL THE RADIO CUTS OUT",
+      "at": 7.12
+     }
+    ],
+    "ar": "يقول: اطلع ورا المستنقعات"
+   },
+   {
+    "type": "radiomystery",
+    "from": 20.92,
+    "to": 27.44,
+    "broll": {
+     "src": "destination",
+     "grade": "night",
+     "dim": 0.55
+    },
+    "mode": "destination",
+    "rank": "1",
+    "label": "WHERE IT LEADS",
+    "townAt": 2.76,
+    "lightAt": 4.6,
+    "ar": "بلدة ما لها وجود… ومنارة تحترق"
+   },
+   {
+    "type": "radiomystery",
+    "from": 27.44,
+    "to": 31.3,
+    "captions": false,
+    "broll": {
+     "src": "search",
+     "grade": "night",
+     "dim": 0.5
+    },
+    "mode": "search",
+    "listenAt": 1.68,
+    "ar": "ولا أحد لقاها للحين"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "glitch.wav",
+    "at": 0.0,
+    "volume": 0.45
+   },
+   {
+    "src": "impact.wav",
+    "at": 1.84,
+    "volume": 0.55
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 3.22,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 4.48,
+    "volume": 0.3
+   },
+   {
+    "src": "riser.wav",
+    "at": 8.48,
+    "volume": 0.3
+   },
+   {
+    "src": "glitch.wav",
+    "at": 9.68,
+    "volume": 0.5
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 11.94,
+    "volume": 0.45
+   },
+   {
+    "src": "scan.wav",
+    "at": 13.76,
+    "volume": 0.35
+   },
+   {
+    "src": "tick.wav",
+    "at": 15.76,
+    "volume": 0.3
+   },
+   {
+    "src": "tick.wav",
+    "at": 17.44,
+    "volume": 0.3
+   },
+   {
+    "src": "glitch.wav",
+    "at": 19.88,
+    "volume": 0.55
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 20.86,
+    "volume": 0.45
+   },
+   {
+    "src": "impact.wav",
+    "at": 23.68,
+    "volume": 0.55
+   },
+   {
+    "src": "impact.wav",
+    "at": 25.52,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 27.38,
+    "volume": 0.45
+   },
+   {
+    "src": "error.wav",
+    "at": 27.9,
+    "volume": 0.3
+   },
+   {
+    "src": "ping.wav",
+    "at": 29.12,
+    "volume": 0.35
+   }
+  ]
+ }
+}

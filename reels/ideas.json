@@ -7083,5 +7083,123 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "wake_up": "08:41 UTC",
+  "note": "Special quota (none of the last three was special): special sources first. Found one: the radio voice (edge 10).",
+  "ideas": [
+   {
+    "format": "EASTER EGG",
+    "source": "community find (X @ViceAndCinema, Dec 7; four outlets incl. IGN via TheGTA6News)",
+    "idea": "A distorted voice near the end of Michael Bibi's Rhythm of the Night on CircoLoco radio: 'drive beyond the marshes', past broken signs, until the radio cuts out; the fan says it leads to a town that shouldn't exist and a burning lighthouse at sea; nobody has found it yet",
+    "demand": 9,
+    "edge": 10,
+    "payoff": 7,
+    "retention": 8,
+    "visual": 6,
+    "confidence": 7,
+    "score": 8.1,
+    "angle": "A find from Dec 7, barely covered yet: the message clue by clue in a countdown, framed honestly as a fan transcription, and where the hunt stands now.",
+    "chosen": "064-radio-voice",
+    "why_not": "",
+    "sources": [
+     "https://jokingjoystick.com/news/gta-vi/gta-vi-players-are-following-a-distorted-radio-message-toward-leonida-s-marshes/",
+     "https://gamersextra.com/news/gta-6-players-are-chasing-a-disturbing-radio-message-through-leonida-s-marshes/",
+     "https://enmnews.com/2026/12/07/gta-6-song-sparks-hunt-hidden-marshland-clue",
+     "https://thegta6news.com/news/gta-6-radio-song-hidden-message"
+    ],
+    "note": "SPECIAL (edge 10). Said only what the four pages agree on; framed as the fan's reading. Left out: the exact timestamp (one source), the follow-up radio voice, any link to the marsh bunker side quest (unconfirmed)."
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "Kotaku interview via SlashGear (Nov 19)",
+    "idea": "Rockstar's design VP: a few map areas are kept 'for the future'; the big casinos can't be entered",
+    "demand": 8,
+    "edge": 6,
+    "payoff": 6,
+    "retention": 6,
+    "visual": 6,
+    "confidence": 6,
+    "score": 6.3,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Only one readable source (TweakTown blocked); covered since Nov 19.",
+    "sources": [
+     "https://www.slashgear.com/2322165/gta-6-map-has-room-for-future-expansion-says-rockstar-games/"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "community (modded clips, Dec 5-6)",
+    "idea": "Myth bust: the GTA 6 snow clips are modded; Rockstar has announced no snow",
+    "demand": 9,
+    "edge": 8,
+    "payoff": 7,
+    "retention": 7,
+    "visual": 5,
+    "confidence": 7,
+    "score": 7.3,
+    "angle": "What is actually true about the snow clips.",
+    "chosen": false,
+    "why_not": "Scores 7.3 vs the special 8.1.",
+    "sources": [
+     "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
+     "https://pro-gamer.gg/gta-6-hidden-snow-weather-vice-city-leonida-clips/"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "community (X trending)",
+    "idea": "A safe inside a beached, flipped yacht on Belpoint holds a watch",
+    "demand": 7,
+    "edge": 7,
+    "payoff": 6,
+    "retention": 6,
+    "visual": 5,
+    "confidence": 4,
+    "score": 6.0,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Only an X trending page; the watch's value varies between reports.",
+    "sources": [
+     "https://x.com/i/trending/2129020360523686061"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "today's Kick clip (deeu2fly)",
+    "idea": "'Traveling back in time to Malibu Club in Vice City'",
+    "demand": 8,
+    "edge": 3,
+    "payoff": 8,
+    "retention": 7,
+    "visual": 8,
+    "confidence": 8,
+    "score": 6.6,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Already made as m126 (the Vice City portal).",
+    "sources": []
+   },
+   {
+    "format": "GTA 6 NEWS",
+    "source": "patch tracker",
+    "idea": "No new patch since 01.003.000 (Nov 30); December update speculation",
+    "demand": 7,
+    "edge": 4,
+    "payoff": 4,
+    "retention": 5,
+    "visual": 4,
+    "confidence": 6,
+    "score": 4.9,
+    "angle": "",
+    "chosen": false,
+    "why_not": "No news: nothing from Rockstar in the last 48 hours.",
+    "sources": [
+     "https://www.forbes.com/sites/brianmazique/2026/12/01/rockstars-new-gta-6-update-doesnt-add-anything-it-tries-to-unstick-the-story-the-weather-and-the-crashes/"
+    ]
+   }
+  ]
  }
 ]

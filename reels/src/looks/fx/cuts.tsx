@@ -379,7 +379,33 @@ const Spray: React.FC<{f: number; n?: number}> = ({f, n = 0}) => {
   );
 };
 
-const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle, burn: Burn, postcard: Postcard, plotter: Plotter, siren: Siren, curtain: Curtain, spray: Spray};
+// Tuning the dial: the picture dissolves into radio static, a dial strip with a red needle sweeps
+// across the middle of the frame, and the next scene comes in clean as the station locks on.
+const Tuning: React.FC<{f: number; n?: number}> = ({f, n = 0}) => {
+  if (f < -LEAD || f > 9) return null;
+  const k = f <= 0 ? interpolate(f, [-LEAD, 0], [0, 1], clamp) : interpolate(f, [1, 9], [1, 0], clamp);
+  const needle = interpolate(f, [-LEAD, 9], [60, 1020], clamp);
+  return (
+    <AbsoluteFill>
+      <svg width="1080" height="1920" style={{position: 'absolute', opacity: k * 0.85}}>
+        <filter id={`tune${n}`}>
+          <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="1" seed={(f + 30) * 7 + n} />
+          <feColorMatrix type="saturate" values="0" />
+        </filter>
+        <rect width="1080" height="1920" filter={`url(#tune${n})`} />
+      </svg>
+      {[0, 1, 2].map((b) => (
+        <div key={b} style={{position: 'absolute', left: 0, right: 0, top: ((random(`tb${n}${b}${f}`) * 1920) | 0), height: 30 + b * 20, background: 'rgba(255,255,255,0.25)', opacity: k}} />
+      ))}
+      <div style={{position: 'absolute', left: 0, right: 0, top: 880, height: 160, background: 'rgba(10,8,4,0.9)', opacity: k, borderTop: `3px solid ${C.green}`, borderBottom: `3px solid ${C.green}`}}>
+        <div style={{position: 'absolute', left: 0, right: 0, top: 40, height: 80, backgroundImage: `repeating-linear-gradient(90deg, ${C.green} 0 3px, transparent 3px 36px)`, opacity: 0.7}} />
+        <div style={{position: 'absolute', left: needle, top: 10, width: 6, height: 140, background: C.red, boxShadow: `0 0 14px ${C.red}`}} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle, burn: Burn, postcard: Postcard, plotter: Plotter, siren: Siren, curtain: Curtain, spray: Spray, tuning: Tuning};
 
 export const CutFx: React.FC<{kind: CutStyle; n?: number}> = ({kind, n}) => {
   const frame = useCurrentFrame();

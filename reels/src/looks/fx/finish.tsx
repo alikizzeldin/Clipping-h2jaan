@@ -220,6 +220,22 @@ export const Wall: React.FC = () => (
   </AbsoluteFill>
 );
 
+// Driving at night: a warm amber glow rising from the dashboard at the bottom of the frame and
+// two faint windshield reflections drifting slowly across the top.
+export const Dashglow: React.FC = () => {
+  const frame = useCurrentFrame();
+  const drift = (frame * 0.6) % 1600;
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{mixBlendMode: 'screen', background: 'linear-gradient(0deg, rgba(255,150,30,0.20) 0%, rgba(255,150,30,0.06) 18%, rgba(0,0,0,0) 34%)'}} />
+      {[0, 1].map((k) => (
+        <div key={k} style={{position: 'absolute', top: -200, left: -500 + ((drift + k * 800) % 1600), width: 160 + k * 90, height: 1200, transform: 'rotate(24deg)',
+          background: 'linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,0.07), rgba(255,255,255,0))', mixBlendMode: 'screen'}} />
+      ))}
+    </AbsoluteFill>
+  );
+};
+
 const PARTS: Record<FinishFx, React.FC> = {
   vignette: () => <Vignette />,
   scanlines: Scanlines,
@@ -235,6 +251,7 @@ const PARTS: Record<FinishFx, React.FC> = {
   lens: Lens,
   spotlight: Spotlight,
   wall: Wall,
+  dashglow: Dashglow,
 };
 
 export const FinishStack: React.FC<{fx: FinishFx[]}> = ({fx}) => (
