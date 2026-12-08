@@ -3655,7 +3655,7 @@
   "reel_066": {
    "video_id": "6b18564592559be292957bfb",
    "via": "buffer",
-   "link": "",
+   "link": "https://www.youtube.com/shorts/_8UAGyU06n0",
    "title": "GTA 6's money glitch is dead after today's update 💸 | تحديث اليوم قتل قلتش الفلوس 💸 #shorts",
    "channel": "gta6fied",
    "source": "reel",
@@ -3671,7 +3671,10 @@
    "hook": "reel",
    "instagram": "6b18564cad2fbbd1dcca80f3",
    "instagram_at": "2026-12-08T19:11:15+00:00",
-   "instagram_title": "GTA 6's money glitch is dead after today's update 💸"
+   "instagram_title": "GTA 6's money glitch is dead after today's update 💸",
+   "status": "sent",
+   "instagram_status": "error",
+   "instagram_error": "It looks like Buffer has lost the authorization to post to Facebook. No need to worry, though!"
   }
  },
  "skipped": {
