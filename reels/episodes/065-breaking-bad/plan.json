@@ -1,0 +1,309 @@
+{
+ "episode": 65,
+ "kind": "easter-egg",
+ "topic": "Breaking Bad nods in GTA 6: a pizza on the left side of a green house's roof in Ambrosia (west of the gun store), a house under a green-and-yellow fumigation tent with a Leonida Pest Control sign in Capri (east of the stadium) whose fumes drain your health if you go in from the back, and Grey Matter Ready-Mix Cement trucks, a nod to Walter White's old company Gray Matter. Available after the prologue; no reward",
+ "angle": "Every confirmed Breaking Bad nod in one reel, including the two most coverage skips: the tent's fumes drain your health, and the Grey Matter cement trucks.",
+ "title": {
+  "en": "Walter White left his mark on GTA 6 🧪",
+  "ar": "والتر وايت ترك أثره في GTA 6 🧪"
+ },
+ "summary": "Walter White left his mark on GTA 6. In Ambrosia, go west past the gun store: a green house there has a pizza on its roof. In Capri, east of the stadium, a house hides under a fumigation tent; go in from the back and the fumes drain your health. And watch the cement trucks: Grey Matter Ready-Mix, a nod to Walter's old company.",
+ "summary_ar": "والتر وايت ترك أثره في GTA 6. في Ambrosia روح غرب محل السلاح: بيت أخضر فوق سطحه بيتزا. في Capri شرق الملعب بيت تحت خيمة تعقيم؛ ادخل من ورا والدخان ينقص صحتك. وانتبه لشاحنات الإسمنت: Grey Matter… إشارة لشركة والتر القديمة.",
+ "keywords": [
+  "GTA6",
+  "BreakingBad",
+  "WalterWhite",
+  "GTA6EasterEggs",
+  "Heisenberg",
+  "GTAVI",
+  "Rockstar",
+  "PS5",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 8,
+  "edge": 8,
+  "payoff": 7,
+  "retention": 7,
+  "visual": 6,
+  "confidence": 8,
+  "score": 7.5,
+  "note": "EASTER EGG x1.12 (narrated): neutral. Left out W. Blanco's Cuban Foods (one source, unconfirmed)."
+ },
+ "sources": [
+  "https://www.noobfeed.com/articles/gta-6-breaking-bad-easter-egg",
+  "https://www.gamingdeputy.com/france/gta-6-easter-eggs-breaking-bad-2/",
+  "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/"
+ ],
+ "experiment": {
+  "ending": "follow",
+  "structure": "steps"
+ },
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/cd/clip_01M9ATBSZMJVBW6XCXKPPMBQZC/playlist.m3u8",
+     "channel": "eonzun",
+     "start": 4.0,
+     "dur": 2.6,
+     "x": 760
+    }
+   ]
+  },
+  "roof": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/d3/clip_01M9AT5B56ASX1RJE5N5TY4WD0/playlist.m3u8",
+     "channel": "elw3ro",
+     "start": 50.0,
+     "dur": 3.0,
+     "x": 700
+    },
+    {
+     "url": "https://clips.kick.com/clips/07/clip_01M97WBRVQCZKEHAS4Q8WCZA5S/master.m3u8",
+     "channel": "lordkebun",
+     "start": 6.0,
+     "dur": 3.1,
+     "x": 400
+    }
+   ]
+  },
+  "tent": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/d3/clip_01M9AT5B56ASX1RJE5N5TY4WD0/playlist.m3u8",
+     "channel": "elw3ro",
+     "start": 44.0,
+     "dur": 3.7,
+     "x": 900
+    },
+    {
+     "url": "https://clips.kick.com/clips/f5/clip_01M96QQKF15SRTA9BFR13EY3Y9/playlist.m3u8",
+     "channel": "srmanji",
+     "start": 36.0,
+     "dur": 3.75,
+     "x": 660
+    }
+   ]
+  },
+  "truck": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/cd/clip_01M9ATBSZMJVBW6XCXKPPMBQZC/playlist.m3u8",
+     "channel": "eonzun",
+     "start": 30.0,
+     "dur": 5.45,
+     "x": 1000
+    }
+   ]
+  },
+  "outro": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/07/clip_01M97WBRVQCZKEHAS4Q8WCZA5S/master.m3u8",
+     "channel": "lordkebun",
+     "start": 26.0,
+     "dur": 4.1,
+     "x": 300
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "mystery",
+  "bpm": 92,
+  "seed": 613,
+  "drop": 2.52,
+  "break": 8.6,
+  "back": 16.02,
+  "outro": 21.42
+ },
+ "reel": {
+  "series": "EASTER EGG",
+  "episode": 65,
+  "duration": 25.5,
+  "musicVolume": 0.4,
+  "style": "leonida-late-night-fm",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 2.52,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "warm",
+     "dim": 0.4,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "BREAKING BAD",
+    "kicker": "WALTER WHITE LEFT HIS MARK ON",
+    "title": [
+     "GTA 6"
+    ],
+    "color": "green",
+    "ar": "والتر وايت ترك أثره في GTA 6"
+   },
+   {
+    "type": "tvnod",
+    "from": 2.52,
+    "to": 8.6,
+    "broll": {
+     "src": "roof",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "mode": "roof",
+    "step": "01",
+    "label": "THE PIZZA",
+    "place": "AMBROSIA",
+    "landAt": 4.6,
+    "chipText": "WEST OF THE GUN STORE",
+    "chipAt": 1.8,
+    "ar": "بيت أخضر… فوق سطحه بيتزا"
+   },
+   {
+    "type": "tvnod",
+    "from": 8.6,
+    "to": 16.02,
+    "broll": {
+     "src": "tent",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "mode": "tent",
+    "step": "02",
+    "label": "THE TENT",
+    "place": "CAPRI · EAST OF THE STADIUM",
+    "enterAt": 4.66,
+    "signText": "LEONIDA PEST CONTROL",
+    "chipText": "FUMES DRAIN HEALTH",
+    "chipAt": 5.9,
+    "ar": "خيمة تعقيم… ودخانها ينقص صحتك"
+   },
+   {
+    "type": "tvnod",
+    "from": 16.02,
+    "to": 21.42,
+    "broll": {
+     "src": "truck",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "mode": "truck",
+    "step": "03",
+    "label": "THE TRUCKS",
+    "truckAt": 1.18,
+    "brand": "GREY MATTER",
+    "brandSub": "READY-MIX CEMENT",
+    "linkAt": 3.76,
+    "linkText": "WALTER'S OLD COMPANY",
+    "ar": "شاحنات Grey Matter… شركة والتر القديمة"
+   },
+   {
+    "type": "cta",
+    "from": 21.42,
+    "to": 25.5,
+    "captions": false,
+    "broll": {
+     "src": "outro",
+     "grade": "warm",
+     "dim": 0.3
+    },
+    "line1": "A new GTA 6 secret",
+    "line2": "every day",
+    "button": "FOLLOW @GTA6FIED",
+    "ar": "تابعنا… كل يوم سر جديد في GTA 6",
+    "next": "NEXT SECRET · TOMORROW"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "impact.wav",
+    "at": 0.0,
+    "volume": 0.5
+   },
+   {
+    "src": "glitch.wav",
+    "at": 0.1,
+    "volume": 0.3
+   },
+   {
+    "src": "impact.wav",
+    "at": 1.3,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 2.46,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 4.28,
+    "volume": 0.3
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 6.5,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 7.12,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 8.54,
+    "volume": 0.45
+   },
+   {
+    "src": "ping.wav",
+    "at": 9.88,
+    "volume": 0.35
+   },
+   {
+    "src": "tick.wav",
+    "at": 13.26,
+    "volume": 0.3
+   },
+   {
+    "src": "error.wav",
+    "at": 14.5,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 15.96,
+    "volume": 0.45
+   },
+   {
+    "src": "riser.wav",
+    "at": 17.2,
+    "volume": 0.3
+   },
+   {
+    "src": "impact.wav",
+    "at": 19.78,
+    "volume": 0.55
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 21.36,
+    "volume": 0.5
+   },
+   {
+    "src": "impact.wav",
+    "at": 21.44,
+    "volume": 0.45
+   }
+  ]
+ }
+}

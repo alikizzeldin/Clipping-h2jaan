@@ -8,7 +8,7 @@ import {TvnodScene} from '../types';
 
 // Nods to a TV show hidden around the map (times in seconds into the scene).
 //   roof:  a street of houses; a pizza flies in a spinning arc and lands flat on the roof of the
-//          green one (`landAt`); a place tag (`place`) and a caption chip (`chipText`).
+//          green one (`landAt`); a place tag (`place`) and a caption chip (`chipText`, at `chipAt`).
 //   tent:  a house wrapped in a striped fumigation tent with a pest-control sign (`signText`); a
 //          player marker slips in from the back (`enterAt`) and a health bar drains.
 //   truck: a cement mixer rolls in (`truckAt`) carrying a company name (`brand`, `brandSub`);
@@ -91,7 +91,7 @@ const Roof: React.FC<{s: TvnodScene; frame: number}> = ({s, frame}) => {
         {landed ? <div style={{position: 'absolute', left: 470, top: 250, fontFamily: F.display, fontSize: 60, color: '#fff', WebkitTextStroke: '6px #0b0b0f', paintOrder: 'stroke fill',
           transform: `scale(${thud}) rotate(-8deg)`}}>THWACK!</div> : null}
       </Panel>
-      {s.chipText ? <Chip text={s.chipText} at={landAt + 10} frame={frame} top={1160} color={C.green} /> : null}
+      {s.chipText ? <Chip text={s.chipText} at={s.chipAt !== undefined ? sec(s.chipAt) : landAt + 10} frame={frame} top={1160} color={C.green} /> : null}
       <Flash at={landAt} length={4} color="#ffffff" strength={0.25} />
     </>
   );
@@ -135,7 +135,7 @@ const Tent: React.FC<{s: TvnodScene; frame: number}> = ({s, frame}) => {
           </div>
         ) : null}
       </Panel>
-      {s.chipText ? <Chip text={s.chipText} at={enterAt + 20} frame={frame} top={1160} color={C.red} /> : null}
+      {s.chipText ? <Chip text={s.chipText} at={s.chipAt !== undefined ? sec(s.chipAt) : enterAt + 20} frame={frame} top={1160} color={C.red} /> : null}
     </>
   );
 };
@@ -177,10 +177,10 @@ const Truck: React.FC<{s: TvnodScene; frame: number}> = ({s, frame}) => {
           </div>
         </div>
         {frame >= linkAt ? (
-          <div style={{position: 'absolute', left: 60, right: 60, top: 660, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 22, transform: `scale(${link})`}}>
-            <div style={{fontFamily: F.display, fontSize: 50, color: '#fff'}}>GREY MATTER</div>
-            <div style={{fontFamily: F.display, fontSize: 60, color: C.green}}>=</div>
-            <div style={{fontFamily: F.display, fontSize: 50, color: '#0b0b0f', background: C.green, padding: '6px 16px', borderRadius: 8}}>{s.linkText ?? "WALTER'S OLD COMPANY"}</div>
+          <div style={{position: 'absolute', left: 20, right: 20, top: 660, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 18, transform: `scale(${link})`}}>
+            <div style={{fontFamily: F.display, fontSize: 44, color: '#fff', whiteSpace: 'nowrap'}}>{s.brand ?? 'GREY MATTER'}</div>
+            <div style={{fontFamily: F.display, fontSize: 54, color: C.green}}>=</div>
+            <div style={{fontFamily: F.display, fontSize: 44, color: '#0b0b0f', background: C.green, padding: '6px 16px', borderRadius: 8, whiteSpace: 'nowrap'}}>{s.linkText ?? "WALTER'S OLD COMPANY"}</div>
           </div>
         ) : null}
       </Panel>

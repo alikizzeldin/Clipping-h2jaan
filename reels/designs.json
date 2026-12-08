@@ -1392,6 +1392,27 @@
    "scene": "radiomystery",
    "variant": "search: loop tail: a GRASSRIVERS marsh map where red ✕ search pins pop up, NOT FOUND YET, then LISTEN CLOSELY… that runs back into the hook",
    "new": true
+  },
+  {
+   "date": "2026-12-08",
+   "episode": "065-breaking-bad",
+   "scene": "tvnod",
+   "variant": "roof: a sunset street of three houses (AMBROSIA tag); a pizza spins in an arc and lands flat on the green house's roof with THWACK!; WEST OF THE GUN STORE chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-08",
+   "episode": "065-breaking-bad",
+   "scene": "tvnod",
+   "variant": "tent: a house wrapped in a swaying green-and-yellow striped fumigation tent with a LEONIDA PEST CONTROL sign; a player dot slips in from the back and a HEALTH bar drains to red; FUMES DRAIN HEALTH chip",
+   "new": true
+  },
+  {
+   "date": "2026-12-08",
+   "episode": "065-breaking-bad",
+   "scene": "tvnod",
+   "variant": "truck: a cement mixer truck rolls in with a turning drum reading GREY MATTER / READY-MIX CEMENT, then GREY MATTER = WALTER'S OLD COMPANY",
+   "new": true
   }
  ]
 }

@@ -7201,5 +7201,124 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "wake_up": "12:41 UTC",
+  "ideas": [
+   {
+    "format": "EASTER EGG",
+    "source": "guides + our own set (re-rated from Dec 1-3)",
+    "idea": "Every confirmed Breaking Bad nod: a pizza on a green house's roof in Ambrosia, a fumigation-tent house in Capri whose fumes drain health from the back, and Grey Matter Ready-Mix Cement trucks (Gray Matter)",
+    "demand": 8,
+    "edge": 8,
+    "payoff": 7,
+    "retention": 7,
+    "visual": 6,
+    "confidence": 8,
+    "score": 7.5,
+    "angle": "Every confirmed Breaking Bad nod in one reel, including the two most coverage skips: the tent's fumes drain your health, and the Grey Matter cement trucks.",
+    "chosen": "065-breaking-bad",
+    "why_not": "",
+    "sources": [
+     "https://www.noobfeed.com/articles/gta-6-breaking-bad-easter-egg",
+     "https://www.gamingdeputy.com/france/gta-6-easter-eggs-breaking-bad-2/",
+     "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/"
+    ],
+    "note": "Left out W. Blanco's Cuban Foods (one source, unconfirmed) and the episode numbers (one source)."
+   },
+   {
+    "format": "MONEY FILE",
+    "source": "guides",
+    "idea": "Marked money: dye packs burst if you carry the bills too far; the Dye Pack Jammer comes from Credit Check; Yasmani in Little Cuba pays the most, Brian, Donnie and Dunk the least",
+    "demand": 8,
+    "edge": 6,
+    "payoff": 8,
+    "retention": 7,
+    "visual": 6,
+    "confidence": 8,
+    "score": 7.2,
+    "angle": "",
+    "chosen": false,
+    "why_not": "The game teaches it: the jammer comes from a story mission and fence rates show on screen when you hover a fence (never-make rule).",
+    "sources": [
+     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-stash-bags-where-to-sell-avoid-dye-packs/",
+     "https://www.ofzenandcomputing.com/what-is-marked-money-in-gta-6/"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "community (modded clips)",
+    "idea": "Myth bust: the GTA 6 snow clips are modded; the snow sits inactive in the files; GTA Online gets snow every December",
+    "demand": 9,
+    "edge": 8,
+    "payoff": 7,
+    "retention": 7,
+    "visual": 5,
+    "confidence": 7,
+    "score": 7.3,
+    "angle": "What is actually true about the snow clips.",
+    "chosen": false,
+    "why_not": "SECRET FILE trails (x0.7 narrated): 7.3 - 0.5 = 6.8, under the gate.",
+    "sources": [
+     "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
+     "https://pro-gamer.gg/gta-6-hidden-snow-weather-vice-city-leonida-clips/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "guides (re-rated)",
+    "idea": "Kraken sculpture coiled around a sunken ship southeast of Gloriana Key",
+    "demand": 7,
+    "edge": 6,
+    "payoff": 6,
+    "retention": 6,
+    "visual": 5,
+    "confidence": 8,
+    "score": 6.3,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Widely listed; no footage of the seabed.",
+    "sources": [
+     "https://www.dexerto.com/wikis/gta-6/easter-eggs/kraken-easter-egg/",
+     "https://www.powerpyx.com/?p=380060"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "guides (re-rated)",
+    "idea": "Tenebrae Lux, a horror puzzle game on Jason's JoySystem, has a secret second ending",
+    "demand": 7,
+    "edge": 6,
+    "payoff": 7,
+    "retention": 7,
+    "visual": 4,
+    "confidence": 7,
+    "score": 6.5,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Covered by Push Square and GameRant; nothing to add.",
+    "sources": [
+     "https://www.pushsquare.com/guides/gta-6-tenebrae-lux-walkthrough-and-puzzle-solutions",
+     "https://gamerant.com/gta-6-tenebrae-lux-note-locations-secret-ending/"
+    ]
+   },
+   {
+    "format": "today's Kick clips",
+    "source": "Kick",
+    "idea": "Top clips of the day (titles only: 'MESSING WITH CARTEL', 'No...no...no', 'club')",
+    "demand": 5,
+    "edge": 5,
+    "payoff": 4,
+    "retention": 4,
+    "visual": 7,
+    "confidence": 3,
+    "score": 4.5,
+    "angle": "",
+    "chosen": false,
+    "why_not": "No find visible in titles or sheets.",
+    "sources": []
+   }
+  ]
  }
 ]

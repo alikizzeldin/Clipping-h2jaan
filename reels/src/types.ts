@@ -1593,6 +1593,7 @@ export type TvnodScene = Base & {
   linkAt?: number;
   linkText?: string;
   chipText?: string;
+  chipAt?: number;
   ar?: string;
 };
 
