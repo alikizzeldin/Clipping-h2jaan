@@ -3715,7 +3715,7 @@
   "reel_067": {
    "video_id": "6b191cdf3df816a45e53fef5",
    "via": "buffer",
-   "link": "",
+   "link": "https://www.youtube.com/shorts/jcDIjkIWnF0",
    "title": "RDR2's spider mystery might be in GTA 6 🕷️ | لغز عنكبوت RDR2 ممكن يكون في GTA 6 🕷️ #shorts",
    "channel": "gta6fied",
    "source": "reel",
@@ -3731,7 +3731,10 @@
    "hook": "reel",
    "instagram": "6b191ce196abc2fa6e861375",
    "instagram_at": "2026-12-09T09:18:27+00:00",
-   "instagram_title": "RDR2's spider mystery might be in GTA 6 🕷️"
+   "instagram_title": "RDR2's spider mystery might be in GTA 6 🕷️",
+   "status": "sent",
+   "instagram_status": "error",
+   "instagram_error": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
   }
  },
  "skipped": {
