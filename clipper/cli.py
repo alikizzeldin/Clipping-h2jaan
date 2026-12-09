@@ -281,8 +281,9 @@ def cmd_run(settings: Settings, args: argparse.Namespace) -> int:
 
     publisher = None
     if live:
-        if pub.paused:
-            _summary(["Paused from the dashboard: nothing was published."])
+        pause = settings.pause_note(now)
+        if pause:
+            _summary([f"{pause}: nothing was published."])
             return 0
         if start and now < start:
             _summary([f"Not started yet: publishing begins at {pub.start_at}."])
@@ -670,8 +671,9 @@ def cmd_reel(settings: Settings, args: argparse.Namespace) -> int:
             _summary([f"{rid} is on Instagram and waits for YouTube: the next upload fits after {free:%H:%M} UTC."])
             return 0
         youtube_only = True
-    if live and pub.paused:
-        _summary(["Paused from the dashboard: the reel was not published."])
+    pause = settings.pause_note(now) if live else ""
+    if pause:
+        _summary([f"{pause}: the reel was not published."])
         return 0
     publisher = None
     if live:

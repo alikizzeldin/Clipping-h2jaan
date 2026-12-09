@@ -141,3 +141,15 @@ def test_the_dashboard_can_change_instagrams_daily_share(tmp_path):
     assert settings.publish.instagram_per_day == 24
     apply_overrides(settings, {"instagram_per_day": "lots"})
     assert settings.publish.instagram_per_day == 24
+
+
+def test_a_timed_pause_lifts_on_its_own():
+    settings = load_settings(REPO / "config.yaml")
+    settings.publish.paused_until = ""
+    now = datetime(2026, 12, 10, 12, 59, tzinfo=timezone.utc)
+    assert settings.pause_note(now) == ""
+    settings.publish.paused_until = "2026-12-10T15:00:00+02:00"  # 13:00 UTC
+    assert settings.pause_note(now) == "Paused until 2026-12-10T15:00:00+02:00"
+    assert settings.pause_note(now.replace(hour=13, minute=0)) == ""
+    settings.publish.paused = True
+    assert settings.pause_note(now.replace(hour=14)) == "Paused from the dashboard"

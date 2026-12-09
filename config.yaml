@@ -95,6 +95,9 @@ publish:
   # used. 13:00 on 18 Nov in Palestine is midnight 19 Nov in New Zealand, the
   # first place GTA 6 unlocks.
   start_at: "2026-11-18T13:00:00+02:00"
+  # A timed pause: no clip or reel is published before this (the owner, Dec 9:
+  # "pause until tomorrow 3PM"). Publishing resumes on its own; clear it to resume early.
+  paused_until: "2026-12-10T15:00:00+02:00"
   privacy: public            # private | unlisted | public
   max_per_run: 1             # the schedule runs every 2 hours
   max_per_day: 2             # clips per 24 hours: only the 2 best (plus 2 reels a day, see reels/)

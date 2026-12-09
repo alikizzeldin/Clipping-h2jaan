@@ -102,6 +102,8 @@ class Publish:
     buffer_channel_id: str = ""  # the Buffer channel to post to; see `python -m clipper channels`
     buffer_organization_id: str = ""  # for reading view counts; looked up when left empty
     paused: bool = False  # publish nothing (the dashboard's pause switch)
+    paused_until: str = ""  # e.g. "2026-12-10T15:00:00+02:00": a timed pause, publish nothing
+    #                         (clips or reels) before this; unlike start_at it changes nothing else
     start_at: str = ""  # e.g. "2026-11-18T13:00:00+02:00": publish nothing before this,
     #                     and only clips made after it
     media_prefix: str = "media"  # branch prefix for clips hosted for Buffer to fetch
@@ -172,6 +174,19 @@ class Settings:
     def start_time(self) -> datetime | None:
         """`publish.start_at` as an aware datetime, or None when unset."""
         return parse_start(self.publish.start_at)
+
+    @property
+    def paused_until(self) -> datetime | None:
+        return parse_start(self.publish.paused_until, "publish.paused_until")
+
+    def pause_note(self, now: datetime) -> str:
+        """Why nothing may be published now ("" when publishing is on)."""
+        if self.publish.paused:
+            return "Paused from the dashboard"
+        until = self.paused_until
+        if until and now < until:
+            return f"Paused until {self.publish.paused_until}"
+        return ""
 
     @property
     def burst_until(self) -> datetime | None:
@@ -351,6 +366,7 @@ def load_settings(path: str | Path = "config.yaml", profile: str | None = None) 
     if settings.publish.via == "buffer" and settings.render.layout != "shorts":
         raise ConfigError("Buffer only publishes vertical YouTube Shorts: use render.layout: shorts")
     parse_start(settings.publish.start_at)
+    parse_start(settings.publish.paused_until, "publish.paused_until")
     if not isinstance(settings.selection.channel_start, dict):
         raise ConfigError("selection.channel_start must map channel names to start times")
     settings.channel_starts  # reports any start time that can't be read
