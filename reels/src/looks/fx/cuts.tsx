@@ -405,7 +405,65 @@ const Tuning: React.FC<{f: number; n?: number}> = ({f, n = 0}) => {
   );
 };
 
-const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle, burn: Burn, postcard: Postcard, plotter: Plotter, siren: Siren, curtain: Curtain, spray: Spray, tuning: Tuning};
+// A spider web spun across the cut: the frame dims, silk threads shoot out from a point near the
+// middle, the spiral is spun ring by ring while a spider drops in on its line, and the next scene
+// shows through as the web stretches outward and fades.
+const Web: React.FC<{f: number; n?: number}> = ({f, n = 0}) => {
+  if (f < -LEAD || f > 10) return null;
+  const cx = 540 + (random(`webx${n}`) - 0.5) * 280;
+  const cy = 940 + (random(`weby${n}`) - 0.5) * 360;
+  const spokes = 12;
+  const angles = Array.from({length: spokes}, (_, i) => (i / spokes) * Math.PI * 2 + (random(`weba${n}${i}`) - 0.5) * 0.28);
+  const spin = interpolate(f, [-LEAD, -1], [0, 1], clamp);
+  const rings = interpolate(f, [-4, 4], [0, 8], clamp);
+  const dim = f <= 0 ? interpolate(f, [-LEAD, 0], [0, 0.78], clamp) : interpolate(f, [1, 7], [0.78, 0], clamp);
+  const fade = interpolate(f, [3, 10], [1, 0], clamp);
+  const grow = interpolate(f, [1, 10], [1, 1.3], clamp);
+  const at = (a: number, r: number) => `${(cx + Math.cos(a) * r).toFixed(1)} ${(cy + Math.sin(a) * r).toFixed(1)}`;
+  const ring = (j: number) => {
+    const r = 64 + j * 112;
+    let d = `M ${at(angles[0], r)}`;
+    for (let i = 1; i <= spokes; i++) {
+      const a0 = angles[i - 1];
+      const a1 = i === spokes ? angles[0] + Math.PI * 2 : angles[i];
+      d += ` Q ${at((a0 + a1) / 2, r * 0.88)} ${at(a1, r)}`;
+    }
+    return d;
+  };
+  const drop = interpolate(f, [-LEAD, 1], [-120, cy - 70], clamp);
+  const silk = '#f1e8d4';
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{background: '#0a0704', opacity: dim}} />
+      <svg width="1080" height="1920" style={{position: 'absolute', opacity: fade, transform: `scale(${grow})`, transformOrigin: `${cx}px ${cy}px`,
+        filter: 'drop-shadow(0 0 6px rgba(255,240,210,0.55))'}}>
+        {angles.map((a, i) => (
+          <path key={`s${i}`} d={`M ${at(a, 0)} L ${at(a, 1500)}`} pathLength={1} stroke={silk} strokeWidth={3} fill="none"
+            strokeDasharray="1" strokeDashoffset={1 - spin} />
+        ))}
+        {Array.from({length: 8}, (_, j) => {
+          const p = Math.max(0, Math.min(1, rings - j));
+          if (p <= 0) return null;
+          return <path key={`r${j}`} d={ring(j)} pathLength={1} stroke={silk} strokeWidth={2.4} fill="none" strokeDasharray="1" strokeDashoffset={1 - p} />;
+        })}
+        <line x1={cx} y1={-40} x2={cx} y2={drop} stroke={silk} strokeWidth={2} />
+        <g transform={`translate(${cx} ${drop})`}>
+          {[-1, 1].map((side) =>
+            [0, 1, 2, 3].map((l) => (
+              <path key={`${side}${l}`} d={`M 0 ${4 + l * 7} Q ${side * 30} ${-14 + l * 12} ${side * (40 + (l % 2) * 6)} ${10 + l * 14}`}
+                stroke="#120c07" strokeWidth={5} fill="none" strokeLinecap="round" />
+            )),
+          )}
+          <ellipse cx={0} cy={0} rx={13} ry={11} fill="#120c07" stroke={silk} strokeWidth={2} />
+          <ellipse cx={0} cy={30} rx={20} ry={26} fill="#120c07" stroke={silk} strokeWidth={2} />
+          <path d="M -7 24 L 0 34 L 7 24 L 0 44 Z" fill={C.red} />
+        </g>
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
+const CUTS: Record<Exclude<CutStyle, 'none'>, React.FC<{f: number; n?: number}>> = {shutter: Shutter, whip: Whip, glitch: Glitch, iris: Iris, ink: Ink, flash: Flash, tracking: Tracking, pageturn: Pageturn, marker: Marker, pixels: Pixels, stinger: Stinger, sparkle: Sparkle, burn: Burn, postcard: Postcard, plotter: Plotter, siren: Siren, curtain: Curtain, spray: Spray, tuning: Tuning, web: Web};
 
 export const CutFx: React.FC<{kind: CutStyle; n?: number}> = ({kind, n}) => {
   const frame = useCurrentFrame();

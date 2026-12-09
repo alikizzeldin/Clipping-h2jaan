@@ -1434,6 +1434,34 @@
    "scene": "bugboard",
    "variant": "board with five cards: FULLY CATERED, POWER PLAY, THE CARTEL HEIST, AUTOSAVES, WANTED LEVELS, flying from BUGS to FIXED",
    "new": false
+  },
+  {
+   "date": "2026-12-09",
+   "episode": "067-spider-mystery",
+   "scene": "spiderclue",
+   "variant": "sign: #3 BRIAN'S LOCKUP: a cinder-block back-room wall; an enamel NOTICE sign pops in (THE SPIDER INFESTATION PROBLEM IS MOSTLY RESOLVED.) with a little spider crawling onto its corner, a red Permanent Marker 'B.S.!' scrawls itself under it, and an EMPTY GUITAR HOLDER fades in below",
+   "new": true
+  },
+  {
+   "date": "2026-12-09",
+   "episode": "067-spider-mystery",
+   "scene": "spiderclue",
+   "variant": "hedge: #2 THE HEDGES: a sunny garden with a mansion (GTA 6 · A HOUSE IN CAPRI) where a giant question mark grows bush by bush out of hedges, then an RDR2 card slides up: a desert mountain with a question mark carved in it",
+   "new": true
+  },
+  {
+   "date": "2026-12-09",
+   "episode": "067-spider-mystery",
+   "scene": "spiderclue",
+   "variant": "pole: #1 THE GUITAR: the same yard; a guitar lying in the grass points at a telephone pole, a red dashed line runs from its head to the pole (POINTS AT THE POLE →), then the RDR2 card: a wooden telegraph pole with a spider carved into it",
+   "new": true
+  },
+  {
+   "date": "2026-12-09",
+   "episode": "067-spider-mystery",
+   "scene": "spiderclue",
+   "variant": "noreply: loop tail: a TELEGRAM to ROCKSTAR GAMES (IS THE SPIDER MYSTERY IN GTA 6? STOP), a red NO REPLY stamp slams down, then SO FOR NOW… that runs back into the hook",
+   "new": true
   }
  ]
 }

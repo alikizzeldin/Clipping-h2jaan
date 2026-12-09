@@ -598,3 +598,37 @@ export const MatrixCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) => 
     </div>
   );
 };
+
+// A frontier telegram: every word is printed on its own strip of yellowed telegraph tape and
+// pasted onto the form, each strip a little crooked. Words not yet said wait as blank tape with a
+// faint ghost of the letters, said words are printed in dark ink, and the word being said is
+// struck in red ink as its strip presses down.
+export const TelegramCaptions: React.FC<CaptionProps> = ({words, t, enter, y}) => {
+  const size = sizeOf(70);
+  const ink = '#1c140b';
+  const red = '#a3200f';
+  return (
+    <Row y={y} enter={enter} gap="16px 12px">
+      {words.map((w, i) => {
+        const on = isActive(w, t);
+        const said = t >= w.end + 0.08;
+        const press = on ? interpolate(t - w.start, [-0.03, 0.1], [1.12, 1], clamp) : 1;
+        const tilt = (random(`tg-tilt-${w.start}`) - 0.5) * 3;
+        return (
+          <span key={i} style={{position: 'relative', display: 'inline-block', padding: '8px 18px 6px',
+            background: 'linear-gradient(180deg, #f6eac6 0%, #eadbae 100%)', borderRadius: 2,
+            transform: `rotate(${tilt}deg) scale(${press})`,
+            boxShadow: on ? '0 12px 22px rgba(0,0,0,0.6), inset 0 0 18px rgba(140,100,40,0.3)' : '0 8px 16px rgba(0,0,0,0.5), inset 0 0 18px rgba(140,100,40,0.3)'}}>
+            <span style={{position: 'absolute', left: 0, right: 0, top: 3, borderTop: '2px dotted rgba(120,90,40,0.35)'}} />
+            <span style={{position: 'absolute', left: 0, right: 0, bottom: 3, borderTop: '2px dotted rgba(120,90,40,0.35)'}} />
+            <span style={{fontFamily: "'Special Elite', 'Courier New', monospace", fontSize: size, lineHeight: 1.05, letterSpacing: '0.03em',
+              textTransform: 'uppercase', color: on ? red : ink, opacity: on || said ? 1 : 0.16,
+              textShadow: on || said ? '0.8px 0.8px 0 rgba(0,0,0,0.3)' : 'none'}}>
+              {clean(w)}
+            </span>
+          </span>
+        );
+      })}
+    </Row>
+  );
+};

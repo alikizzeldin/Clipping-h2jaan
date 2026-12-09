@@ -163,6 +163,18 @@
     "cuts: tuning (the picture dissolves into radio static with rolling bars while a dial strip and a red needle sweep across the middle; the next scene locks on clean)",
     "finish: dashglow (a warm amber dashboard glow from the bottom of the frame and two faint windshield reflections drifting across)"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "id": "leonida-frontier-wire",
+   "name": "Leonida Frontier Wire",
+   "mood": "Every secret as a frontier telegram: sepia gameplay, a telegraph office up top tapping Morse onto paper tape, captions pasted in strips of telegraph tape, western woodtype, and a spider web spun across every cut.",
+   "new_code": [
+    "captions: telegram (every word on its own crooked strip of yellowed telegraph tape; unsaid words wait as blank tape with a faint ghost of the letters, said words print in dark ink, the word being said is struck in red as its strip presses down)",
+    "hud: telegraph (LEONIDA TELEGRAPH CO. and the wire number in western woodtype, a ruled RECEIVED line with the series, and a strip of paper tape running under a brass print head that taps GTA6FIED in Morse all through the reel, with a sounder key and lamp clicking on every dot and dash)",
+    "cuts: web (the frame dims, silk threads shoot out from near the middle, the spiral is spun ring by ring while a spider drops in on its line, then the web stretches outward and fades as the next scene shows through)",
+    "font: Rye (western woodtype, OFL, displayWidth 0.73)"
+   ]
   }
  ],
  "ready": []

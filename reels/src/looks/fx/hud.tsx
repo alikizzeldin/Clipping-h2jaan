@@ -523,5 +523,71 @@ export const StereoHud: React.FC<HudProps> = ({series, episode}) => {
   );
 };
 
-export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud, filmstrip: FilmstripHud, postage: PostageHud, titleblock: TitleblockHud, bodycam: BodycamHud, marquee: MarqueeHud, tag: TagHud, stereo: StereoHud};
+// A frontier telegraph office: "LEONIDA TELEGRAPH CO." and the wire number in western woodtype,
+// a ruled telegram form line with the series, and a strip of paper tape running under a brass
+// print head that taps GTA6FIED out in Morse code all through the reel, a sounder key clicking
+// down on every dot and dash.
+const MORSE: Record<string, string> = {G: '--.', T: '-', A: '.-', '6': '-....', F: '..-.', I: '..', E: '.', D: '-..'};
+const MORSE_UNITS: boolean[] = (() => {
+  const out: boolean[] = [];
+  for (const ch of 'GTA6FIED') {
+    MORSE[ch].split('').forEach((s, k) => {
+      if (k > 0) out.push(false);
+      for (let u = 0; u < (s === '-' ? 3 : 1); u++) out.push(true);
+    });
+    out.push(false, false, false);
+  }
+  out.push(false, false, false, false);
+  return out;
+})();
+export const TelegraphHud: React.FC<HudProps> = ({series, episode}) => {
+  const {frame, enter} = useEnter();
+  const UNIT = 4; // frames per Morse unit
+  const W = 14; // px of tape per unit
+  const u = Math.floor(frame / UNIT);
+  const frac = (frame % UNIT) / UNIT;
+  const head = 1080 - 44 - 70;
+  const isOn = (k: number) => k >= 0 && MORSE_UNITS[k % MORSE_UNITS.length];
+  const down = isOn(u);
+  const bars: {x: number; w: number}[] = [];
+  for (let k = u; k > u - 70 && k >= 0; k--) {
+    if (!isOn(k)) continue;
+    const x = head - (u - k + frac) * W;
+    const last = bars[bars.length - 1];
+    if (last && Math.abs(last.x - (x + W)) < 0.5) {
+      last.x = x;
+      last.w += W;
+    } else bars.push({x, w: W});
+  }
+  const cream = '#F3E6C4';
+  const wood: React.CSSProperties = {fontFamily: "Rye, 'Black Ops One', serif", whiteSpace: 'nowrap', textShadow: '0 3px 0 rgba(0,0,0,0.55)'};
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none', opacity: enter}}>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 300, background: 'linear-gradient(180deg, rgba(14,9,4,0.82) 0%, rgba(14,9,4,0.55) 62%, rgba(14,9,4,0) 100%)'}} />
+      <div style={{...wood, position: 'absolute', left: 44, top: 86, fontSize: 40, color: cream, letterSpacing: 1}}>LEONIDA TELEGRAPH CO.</div>
+      <div style={{...wood, position: 'absolute', right: 44, top: 86, fontSize: 40, color: C.green}}>{`Nº ${num(episode)}`}</div>
+      <div style={{position: 'absolute', left: 44, right: 44, top: 140, height: 9, borderTop: `3px solid ${cream}`, borderBottom: `1px solid ${cream}`, opacity: 0.75}} />
+      <div style={{position: 'absolute', left: 44, top: 156, fontFamily: "'Special Elite', monospace", fontSize: 27, letterSpacing: 3, color: cream, whiteSpace: 'nowrap', textShadow: '0 2px 4px rgba(0,0,0,0.8)'}}>
+        {`RECEIVED · ${series.toUpperCase()}`}
+      </div>
+      <div style={{position: 'absolute', right: 52, top: 152, width: 86, height: 38}}>
+        <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 10, borderRadius: 3, background: '#5a3b1c', boxShadow: '0 3px 6px rgba(0,0,0,0.6)'}} />
+        <div style={{position: 'absolute', left: 6, width: 64, top: 12, height: 8, borderRadius: 4, background: `linear-gradient(180deg, ${C.gold}, ${C.green})`,
+          transformOrigin: '8% 50%', transform: `rotate(${down ? 9 : 0}deg)`}} />
+        <div style={{position: 'absolute', left: 58, top: down ? 14 : 4, width: 22, height: 14, borderRadius: 7, background: '#2a1a0c', border: `2px solid ${C.gold}`}} />
+        <div style={{position: 'absolute', left: -26, top: 10, width: 14, height: 14, borderRadius: 7, background: down ? C.red : '#4a1a12', boxShadow: down ? `0 0 14px ${C.red}` : 'none'}} />
+      </div>
+      <div style={{position: 'absolute', left: 44, right: 44, top: 204, height: 36, overflow: 'hidden', borderRadius: 2,
+        background: 'linear-gradient(180deg, #efe0b4 0%, #e2cf98 100%)', boxShadow: '0 6px 14px rgba(0,0,0,0.55), inset 0 0 14px rgba(120,80,30,0.35)'}}>
+        {bars.map((b, i) => (
+          <div key={i} style={{position: 'absolute', left: b.x - 44, width: b.w - 4, top: 14, height: 8, borderRadius: 4, background: '#2a1a0c'}} />
+        ))}
+      </div>
+      <div style={{position: 'absolute', left: head, top: 196, width: 30, height: 52, borderRadius: 4, background: `linear-gradient(90deg, ${C.green}, ${C.gold} 50%, ${C.green})`,
+        boxShadow: '0 4px 10px rgba(0,0,0,0.6)', transform: `translateY(${down ? 3 : 0}px)`}} />
+    </AbsoluteFill>
+  );
+};
+
+export const HUDS: Record<string, React.FC<HudProps>> = {tape: TapeHud, case: CaseHud, ticker: TickerHud, minimal: MinimalHud, arcade: ArcadeHud, scorebug: ScorebugHud, mp3: Mp3Hud, filmstrip: FilmstripHud, postage: PostageHud, titleblock: TitleblockHud, bodycam: BodycamHud, marquee: MarqueeHud, tag: TagHud, stereo: StereoHud, telegraph: TelegraphHud};
 export const lookHud = () => HUDS[look().hud.style];

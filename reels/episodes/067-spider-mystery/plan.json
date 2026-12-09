@@ -1,0 +1,293 @@
+{
+ "episode": 67,
+ "kind": "secret",
+ "topic": "Clues that RDR2's unsolved Spider Dream mystery may continue in GTA 6: a sign in the back room of Brian's lockup (where Jason drops off cars) reads 'The spider infestation problem is mostly resolved.' with 'Bullshit!' scrawled under it, below an empty guitar holder; a house in Capri (xGarbett, Dec 6) has a giant question mark shaped out of hedges, and in its yard a guitar points toward a telephone pole. RDR2's trail started with a spider carved into a telegraph pole and includes a question mark etched into a mountain. Rockstar hasn't confirmed any link.",
+ "angle": "Each GTA 6 clue set side by side with the RDR2 clue it mirrors (the spider sign, the question mark, the guitar aimed at a pole), counted down, and framed honestly as unconfirmed.",
+ "title": {
+  "en": "RDR2's spider mystery might be in GTA 6 🕷️",
+  "ar": "لغز عنكبوت RDR2 ممكن يكون في GTA 6 🕷️"
+ },
+ "summary": "RDR2's unsolved spider mystery might continue in GTA 6. In Brian's lockup a sign says the spider infestation problem is mostly resolved, with a rude reply scrawled under it. A house in Capri has a giant question mark cut into its hedges, like the one carved into a mountain in RDR2. And in that yard a guitar points at a telephone pole, the way RDR2's trail began with a spider carved into a pole. Rockstar hasn't said a word.",
+ "summary_ar": "لغز العنكبوت اللي ما انحلّ في RDR2 ممكن يكمل في GTA 6. في كراج براين لوحة تقول إن مشكلة العناكب انحلّت تقريباً، وأحد كاتب تحتها رد وقح. وبيت في كابري فيه علامة استفهام عملاقة من الشجيرات، مثل اللي محفورة في جبل في RDR2. وفي نفس الحوش قيتار يأشّر على عمود هاتف، مثل أول دليل في RDR2: عنكبوت محفور في عمود. وروكستار ما علّقت.",
+ "keywords": [
+  "GTA6",
+  "GTA6Secrets",
+  "GTA6EasterEggs",
+  "RDR2",
+  "SpiderDreamMystery",
+  "GTAVI",
+  "RedDeadRedemption2",
+  "Rockstar",
+  "قراند6",
+  "جي_تي_اي_6"
+ ],
+ "rating": {
+  "demand": 8,
+  "edge": 8,
+  "payoff": 7,
+  "retention": 8,
+  "visual": 6,
+  "confidence": 7,
+  "score": 7.5,
+  "note": "EASTER EGG x1.1 (narrated): neutral. Special sources researched first (today's Kick clips, finds under 48 h, own ranking, part 2s): none passed at 9-10. This is a Dec 6 find (xGarbett) plus a Reddit find, covered by Dexerto, LibertyCity, VGTimes and KOCPC; our edge is the clue-by-clue match with RDR2."
+ },
+ "sources": [
+  "https://www.dexerto.com/gta/red-dead-redemption-2s-biggest-mystery-continues-in-gta-6-as-new-clues-discovered-3434473/",
+  "https://libertycity.net/news/gta-6/10802-possible-references-to-red-dead.html",
+  "https://vgtimes.com/gaming-news/177139-gta-6-clues-may-continue-red-dead-redemption-2s-spider-mystery.html",
+  "https://en.kocpc.com.tw/archives/28999"
+ ],
+ "experiment": {
+  "ending": "loop",
+  "structure": "countdown"
+ },
+ "caption_lines": [
+  "Follow for a new GTA 6 secret every day 🔥"
+ ],
+ "footage": {
+  "hook": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/2b/clip_01M983R34CC57D8V0KMS17E874/master.m3u8",
+     "channel": "gattouz0",
+     "start": 88.0,
+     "dur": 4.7,
+     "x": 1300
+    }
+   ]
+  },
+  "sign": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/7c/clip_01M99FTAVT29K7APKT81YS2C5D/master.m3u8",
+     "channel": "paulinholokobr",
+     "start": 30.0,
+     "dur": 8.3,
+     "x": 1250
+    }
+   ]
+  },
+  "hedge": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/b2/clip_01M9BF59AFXK6Z9CTATW8D8N6F/master.m3u8",
+     "channel": "paulinholokobr",
+     "start": 54.0,
+     "dur": 8.3,
+     "x": 1100
+    }
+   ]
+  },
+  "pole": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/09/clip_01M8MB0ZJ21R19F02H9XT7CX8B/playlist.m3u8",
+     "channel": "pepy2701",
+     "start": 103.0,
+     "dur": 4.0,
+     "x": 1250
+    },
+    {
+     "url": "https://clips.kick.com/clips/2b/clip_01M983R34CC57D8V0KMS17E874/master.m3u8",
+     "channel": "gattouz0",
+     "start": 94.0,
+     "dur": 4.2,
+     "x": 1300
+    }
+   ]
+  },
+  "noreply": {
+   "parts": [
+    {
+     "url": "https://clips.kick.com/clips/c5/clip_01M9AVG0HBTQ941862TZEWXZD7/playlist.m3u8",
+     "channel": "ogyonlinee",
+     "start": 17.0,
+     "dur": 3.2,
+     "x": 1300
+    }
+   ]
+  }
+ },
+ "stills": {},
+ "music": {
+  "style": "mystery",
+  "bpm": 88,
+  "seed": 667,
+  "drop": 4.56,
+  "break": 12.64,
+  "back": 20.72,
+  "outro": 28.72
+ },
+ "reel": {
+  "series": "EASTER EGG",
+  "episode": 67,
+  "duration": 31.6,
+  "musicVolume": 0.38,
+  "style": "leonida-frontier-wire",
+  "scenes": [
+   {
+    "type": "hook",
+    "from": 0,
+    "to": 4.56,
+    "captions": false,
+    "broll": {
+     "src": "hook",
+     "grade": "warm",
+     "dim": 0.45,
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    "stamp": "UNSOLVED",
+    "kicker": "RDR2'S SPIDER MYSTERY",
+    "title": [
+     "MIGHT BE",
+     "IN GTA 6"
+    ],
+    "color": "green",
+    "ar": "لغز العنكبوت من RDR2 ممكن يكمل في GTA 6"
+   },
+   {
+    "type": "spiderclue",
+    "from": 4.56,
+    "to": 12.64,
+    "broll": {
+     "src": "sign",
+     "grade": "night",
+     "dim": 0.5
+    },
+    "mode": "sign",
+    "rank": "3",
+    "label": "BRIAN'S LOCKUP",
+    "signAt": 2.64,
+    "scrawlAt": 6.5,
+    "ar": "لوحة: مشكلة العناكب انحلّت تقريباً"
+   },
+   {
+    "type": "spiderclue",
+    "from": 12.64,
+    "to": 20.72,
+    "broll": {
+     "src": "hedge",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "mode": "hedge",
+    "rank": "2",
+    "label": "THE HEDGES",
+    "qAt": 2.6,
+    "rdrAt": 5.36,
+    "ar": "علامة استفهام عملاقة من الشجيرات"
+   },
+   {
+    "type": "spiderclue",
+    "from": 20.72,
+    "to": 28.72,
+    "broll": {
+     "src": "pole",
+     "grade": "warm",
+     "dim": 0.5
+    },
+    "mode": "pole",
+    "rank": "1",
+    "label": "THE GUITAR",
+    "pointAt": 2.72,
+    "rdrAt": 4.72,
+    "ar": "قيتار يأشّر على عمود"
+   },
+   {
+    "type": "spiderclue",
+    "from": 28.72,
+    "to": 31.6,
+    "captions": false,
+    "broll": {
+     "src": "noreply",
+     "grade": "night",
+     "dim": 0.55
+    },
+    "mode": "noreply",
+    "stampAt": 0.88,
+    "nowAt": 1.68,
+    "ar": "روكستار ما علّقت… للحين"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "glitch.wav",
+    "at": 0.0,
+    "volume": 0.45
+   },
+   {
+    "src": "impact.wav",
+    "at": 1.9,
+    "volume": 0.55
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 4.5,
+    "volume": 0.45
+   },
+   {
+    "src": "impact.wav",
+    "at": 7.2,
+    "volume": 0.5
+   },
+   {
+    "src": "scan.wav",
+    "at": 11.05,
+    "volume": 0.4
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 12.58,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 15.24,
+    "volume": 0.3
+   },
+   {
+    "src": "riser.wav",
+    "at": 16.2,
+    "volume": 0.3
+   },
+   {
+    "src": "impact.wav",
+    "at": 18.0,
+    "volume": 0.55
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 20.66,
+    "volume": 0.45
+   },
+   {
+    "src": "tick.wav",
+    "at": 23.44,
+    "volume": 0.3
+   },
+   {
+    "src": "ping.wav",
+    "at": 24.3,
+    "volume": 0.35
+   },
+   {
+    "src": "impact.wav",
+    "at": 25.44,
+    "volume": 0.6
+   },
+   {
+    "src": "whoosh.wav",
+    "at": 28.66,
+    "volume": 0.45
+   },
+   {
+    "src": "error.wav",
+    "at": 29.6,
+    "volume": 0.35
+   }
+  ]
+ }
+}

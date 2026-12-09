@@ -30,6 +30,7 @@ const faces: {family: string; url: string; weight?: string}[] = [
   {family: 'Oswald Bold', url: 'fonts/Oswald-VF.ttf', weight: '700'},
   {family: 'Syne ExtraBold', url: 'fonts/Syne-VF.ttf', weight: '800'},
   {family: 'Space Grotesk Bold', url: 'fonts/SpaceGrotesk-VF.ttf', weight: '700'},
+  {family: 'Rye', url: 'fonts/Rye-Regular.ttf'},
   // mono / typewriter / pixel
   {family: 'VT323', url: 'fonts/VT323-Regular.ttf'},
   {family: 'Special Elite', url: 'fonts/SpecialElite-Regular.ttf'},

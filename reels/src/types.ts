@@ -961,7 +961,7 @@ export type Scene =
   | ListScene | PhoneScene | ScanScene | CashScene | ControlScene
   | EraScene | DialScene | StatScene | ComboScene | MenuScene
   | SettingScene | CodeScene | RevealScene | ProofScene | ChatScene | CompareScene | SavesScene | RadarScene | HeadlineScene | HeatScene
-  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene | TunnelScene | XmasScene | PalmScene | ShowroomScene | OutlawScene | HeistScene | PacifistScene | CartrickScene | TrackerScene | CheatlistScene | RadioMysteryScene | TvnodScene;
+  | ComicScene | HealthScene | MailboxScene | ProfileScene | CreditsScene | RadioScene | LoopScene | EvidenceScene | ReceiptScene | TrunkScene | RedactedScene | ElevatorScene | PortalScene | SleepScene | VaultScene | WinchScene | HallwayScene | PosterScene | MedalsScene | StormScene | ChoiceScene | SnapScene | GarageScene | ScopeScene | HangScene | HelipadScene | QualityScene | CitymapScene | LoadoutScene | SwitchwheelScene | LootScene | MotelScene | TowerScene | QrscanScene | CageScene | SafeScene | BugboardScene | BankappScene | CaseboardScene | DrainScene | StashScene | HauntScene | TripScene | AirportScene | HoaScene | DodoScene | TunnelScene | XmasScene | PalmScene | ShowroomScene | OutlawScene | HeistScene | PacifistScene | CartrickScene | TrackerScene | CheatlistScene | RadioMysteryScene | TvnodScene | SpiderClueScene;
 
 // A cage in a dark room, seen through its bars (times in seconds into the scene). locked: waking
 // from black (`wakeAt`), the bars slam down with a padlock and a stamp (`slamAt`). free: a key ring
@@ -1595,6 +1595,26 @@ export type TvnodScene = Base & {
   chipText?: string;
   chipAt?: number;
   ar?: string;
+};
+
+export type SpiderClueScene = Base & {
+  type: 'spiderclue';
+  mode: 'sign' | 'hedge' | 'pole' | 'noreply';
+  rank?: string;
+  label?: string;
+  ar?: string;
+  signText?: string;
+  signAt?: number;
+  scrawl?: string;
+  scrawlAt?: number;
+  qAt?: number;
+  pointAt?: number;
+  rdrAt?: number;
+  rdrText?: string;
+  question?: string;
+  stampAt?: number;
+  nowAt?: number;
+  nowText?: string;
 };
 
 export type Sfx = {src: string; at: number; volume?: number};

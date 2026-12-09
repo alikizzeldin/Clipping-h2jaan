@@ -7443,5 +7443,144 @@
   "wake_up": "22:41 UTC",
   "note": "No reel: today's narrator quota (1) went to 064 and the Chatterbox trial's 2 a day to 065 and 066, so no voice is allowed (step 5). Nothing unpublished. Backup ideas for Dec 9: the snow myth bust (needs a non-SECRET FILE angle or fresh news), the alien bunker 'carry it home' ending (needs a second readable source).",
   "ideas": []
+ },
+ {
+  "date": "2026-12-09",
+  "wake_up": "08:41 UTC",
+  "ideas": [
+   {
+    "format": "EASTER EGG",
+    "source": "community (xGarbett on X, Dec 6; r/reddeadmysteries) + Dexerto, LibertyCity, VGTimes, KOCPC",
+    "idea": "RDR2's Spider Dream mystery may continue in GTA 6: the 'spider infestation mostly resolved' sign in Brian's lockup (B.S. scrawled under it, empty guitar holder), the Capri house's hedge question mark, and a guitar in its yard pointing at a telephone pole",
+    "demand": 8,
+    "edge": 8,
+    "payoff": 7,
+    "retention": 8,
+    "visual": 6,
+    "confidence": 7,
+    "score": 7.5,
+    "angle": "Each GTA 6 clue set side by side with the RDR2 clue it mirrors (the spider sign, the question mark, the guitar aimed at a pole), counted down, and framed honestly as unconfirmed.",
+    "chosen": "067-spider-mystery",
+    "why_not": "",
+    "sources": [
+     "https://www.dexerto.com/gta/red-dead-redemption-2s-biggest-mystery-continues-in-gta-6-as-new-clues-discovered-3434473/",
+     "https://libertycity.net/news/gta-6/10802-possible-references-to-red-dead.html",
+     "https://vgtimes.com/gaming-news/177139-gta-6-clues-may-continue-red-dead-redemption-2s-spider-mystery.html",
+     "https://en.kocpc.com.tw/archives/28999"
+    ],
+    "note": "Not special: the find is 3 days old and the connection is already published; edge 8 for the clue-by-clue RDR2 match. Left out 'Chapter 1' (one source), the Takio waterfall theory and the UFO party (kept the script short)."
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "special: fresh community finds (radio message follow-up)",
+    "idea": "Part 2 of 064: has anyone found where the CircoLoco radio voice leads?",
+    "demand": 8,
+    "edge": 0,
+    "payoff": 0,
+    "retention": 0,
+    "visual": 0,
+    "confidence": 0,
+    "score": 0,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Still unsolved (GamesRadar, Dexerto wiki, Notebookcheck): nothing new to add.",
+    "sources": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-horror-game-now-that-its-spookiest-unsolved-mystery-is-beaming-through-car-radios/"
+    ]
+   },
+   {
+    "format": "MONEY FILE",
+    "source": "special: own synthesis",
+    "idea": "Which GTA 6 business pays itself back first (cost / daily income)",
+    "demand": 8,
+    "edge": 9,
+    "payoff": 8,
+    "retention": 7,
+    "visual": 6,
+    "confidence": 2,
+    "score": 7.0,
+    "angle": "Our own payback ranking.",
+    "chosen": false,
+    "why_not": "No reliable GTA 6 numbers: the guides found are forecasts or GTA Online data.",
+    "sources": [
+     "https://degenlobby.com/articles/gta-6-best-businesses-ranked",
+     "https://www.gta6central.gg/economy/"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "special: part 2 of 020 (top reel)",
+    "idea": "A second six-star escape: the hidden tank bunker that clears stars",
+    "demand": 8,
+    "edge": 8,
+    "payoff": 8,
+    "retention": 7,
+    "visual": 5,
+    "confidence": 4,
+    "score": 7.0,
+    "angle": "",
+    "chosen": false,
+    "why_not": "One source (ofzenandcomputing), untested; SECRET FILE -0.5.",
+    "sources": [
+     "https://www.ofzenandcomputing.com/gta-6-players-abuse-vice-city-easter-egg-escape/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "community (Speclizer datamine, Dec 3)",
+    "idea": "The Zombie Buster 3 arcade minigame's map is Liberty City",
+    "demand": 7,
+    "edge": 7,
+    "payoff": 6,
+    "retention": 6,
+    "visual": 4,
+    "confidence": 5,
+    "score": 6.0,
+    "angle": "",
+    "chosen": false,
+    "why_not": "KOCPC names the minigame three ways; second readable source missing.",
+    "sources": [
+     "https://en.kocpc.com.tw/archives/28999",
+     "https://www.archynewsy.com/speclizer-shared-gta-6-minigame-map-discovery-on-december-3-2026/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "guides (Nov 29)",
+    "idea": "Ayauhtéotl painting with the Undead Nightmare jade mask in a Rialto Islands garage",
+    "demand": 6,
+    "edge": 6,
+    "payoff": 6,
+    "retention": 6,
+    "visual": 4,
+    "confidence": 5,
+    "score": 5.7,
+    "angle": "",
+    "chosen": false,
+    "why_not": "One source (KeenGamer); edge 6.",
+    "sources": [
+     "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "guides (Nov 20)",
+    "idea": "Mount Chiliad callback: NPCs at the bar near Donnie's meeting talk about a bunker with jetpacks and eggs",
+    "demand": 7,
+    "edge": 6,
+    "payoff": 6,
+    "retention": 6,
+    "visual": 4,
+    "confidence": 7,
+    "score": 6.1,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Edge 6: widely covered since launch week.",
+    "sources": [
+     "https://www.gamingbible.com/news/gta-6-gta-5-mount-chiliad-mystery-easter-egg-802897-20261120",
+     "https://gta6bugs.com/easter-eggs/mount-chiliad-bar-talk"
+    ]
+   }
+  ]
  }
 ]

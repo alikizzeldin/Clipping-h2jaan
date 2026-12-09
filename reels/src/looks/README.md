@@ -13,11 +13,11 @@ manual studio's reels and every older episode use it).
 | `fonts` | `display` (big words, captions), `brand` (kickers, top bar, card names), `mono` (labels, chips), `arabic` | the table below |
 | `displayWidth` | letter width of the display font; big words shrink to fit | the table below |
 | `ink` | text on accent chips | dark if the accent is light |
-| `captions` | `style`, `size`, `y`, `font`, `active` (palette slot) | `stroke` `box` `karaoke` `tape` `stack` `cc` `ransom` `dymo` `arcade` `lowerthird` `bubble` `typewriter` `sticker` `dimension` `dispatch` `tiles` `spray` `matrix` |
-| `hud` | the top bar | `bar` `tape` `case` `ticker` `minimal` `arcade` `scorebug` `mp3` `filmstrip` `postage` `titleblock` `bodycam` `marquee` `tag` `stereo` |
+| `captions` | `style`, `size`, `y`, `font`, `active` (palette slot) | `stroke` `box` `karaoke` `tape` `stack` `cc` `ransom` `dymo` `arcade` `lowerthird` `bubble` `typewriter` `sticker` `dimension` `dispatch` `tiles` `spray` `matrix` `telegram` |
+| `hud` | the top bar | `bar` `tape` `case` `ticker` `minimal` `arcade` `scorebug` `mp3` `filmstrip` `postage` `titleblock` `bodycam` `marquee` `tag` `stereo` `telegraph` |
 | `finish` | full-frame overlays, in order | `vignette` `scanlines` `grain` `vhs` `halftone` `paper` `lightleak` `dust` `crt` `bloom` `grid` `lens` `spotlight` `wall` `dashglow` |
 | `grade` | the gameplay's colour: `filter`, `tint`+`blend`+`amount`, `duotone` | CSS |
-| `cut` | an overlay on every cut between scenes | `none` `flash` `shutter` `whip` `glitch` `iris` `ink` `tracking` `pageturn` `marker` `pixels` `stinger` `sparkle` `burn` `postcard` `plotter` `siren` `curtain` `spray` `tuning` |
+| `cut` | an overlay on every cut between scenes | `none` `flash` `shutter` `whip` `glitch` `iris` `ink` `tracking` `pageturn` `marker` `pixels` `stinger` `sparkle` `burn` `postcard` `plotter` `siren` `curtain` `spray` `tuning` `web` |
 | `enter` | how a scene's content arrives | `zoomblur` `slide` `rise` `snap` |
 | `title` | how big words are drawn | `glitch` `chrome` `outline` `neon` `print` `drip` |
 | `series` | tweaks per format, e.g. `{"GTA 6 NEWS": {hud: {style: 'ticker'}}}` | any of the above |
@@ -38,6 +38,7 @@ Display faces, with the `displayWidth` to use (Anton = 0.47; wider fonts make bi
 | `'Russo One'` | 0.69 | racing |
 | `'Playfair Display Black'` | 0.70 | serif masthead |
 | `Bungee` / `'Black Ops One'` | 0.71 | signage / stencil |
+| `Rye` | 0.73 | western woodtype |
 | `'Archivo Black'` | 0.77 | heavy grotesk |
 | `'Rubik Mono One'` | 0.96 | wide, blocky (accents only) |
 | `Monoton`, `Pacifico` | — | neon outline / script: short accents only, never captions |
