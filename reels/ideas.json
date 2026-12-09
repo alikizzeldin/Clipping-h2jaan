@@ -7582,5 +7582,127 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "wake_up": "12:41 UTC",
+  "ideas": [
+   {
+    "format": "MONEY FILE",
+    "source": "special: fresh community find (OiAvogadro on X, Dec 9) via PlayDay",
+    "idea": "God mode at a Top Fun drone van (push the tablet NPC, start the race as he hits back), then rob businesses for unlimited money",
+    "demand": 10,
+    "edge": 10,
+    "payoff": 9,
+    "retention": 8,
+    "visual": 4,
+    "confidence": 4,
+    "score": 8.0,
+    "angle": "Fresh today: the glitch that replaced the patched stash bag trick.",
+    "chosen": false,
+    "why_not": "Confidence 4: one outlet (PlayDay, two articles that disagree on how to switch it off); its own god-mode page says reports conflict on whether it works after the Dec 8 update; YouTube clips unreadable; GTA Vice Guides found no god mode.",
+    "sources": [
+     "https://playday.one/2026/12/09/gta-6-new-infinite-money-glitch-december-9/",
+     "https://playday.one/2026/12/09/gta-6-god-mode-invincibility-glitch/"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "special: part 2 of 064 (r/GTA6_playbook, u/Utnapishtom) via Notebookcheck, Dec 9",
+    "idea": "A player following the Kalaga Tower 'Grasslands' postcard found broken signs and sandbanks leading past the swamps to the sea, a road and a shipwreck: maybe where the radio voice leads",
+    "demand": 8,
+    "edge": 10,
+    "payoff": 6,
+    "retention": 8,
+    "visual": 4,
+    "confidence": 4,
+    "score": 7.1,
+    "angle": "Part 2 of 064: the first real lead on where the radio voice points.",
+    "chosen": false,
+    "why_not": "One source (Notebookcheck citing one Reddit post); the player had only just reached the area; nothing confirmed.",
+    "sources": [
+     "https://www.notebookcheck.net/GTA-6-hidden-city-Player-finds-promising-clue-and-calls-on-others-to-join.1472707.0.html"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "community (xGarbett clip, Dec 7) via ComingSoon syndication",
+    "idea": "Shoot the alien in the secret facility: alarms, an evacuation protocol, nerve gas, and a UFO kills whoever shot it",
+    "demand": 8,
+    "edge": 8,
+    "payoff": 7,
+    "retention": 8,
+    "visual": 4,
+    "confidence": 5,
+    "score": 7.0,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Still one original source (ComingSoon; GameBastion and Yahoo are reprints); Paradrew and Rare Thief cover only the rescue path. SECRET FILE -0.5.",
+    "sources": [
+     "https://gamebastion.com/n/gta-6-s-alien-easter-egg-takes-a-horrifying/526200",
+     "https://rarethief.com/gta-vi-alien-abduction-guide/"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "guides (re-rated, trending Dec 8)",
+    "idea": "The Gliding Man: note 'Shed 69185' at the top of the Stone Hills fire tower opens the shed at its foot; a logbook and a drawing of a tall dark figure ('I see the gliding man')",
+    "demand": 8,
+    "edge": 7,
+    "payoff": 7,
+    "retention": 8,
+    "visual": 5,
+    "confidence": 7,
+    "score": 7.1,
+    "angle": "The three steps in 20 seconds, with the code location the guides disagree on settled by the two that match.",
+    "chosen": false,
+    "why_not": "7.1 - 0.5 (SECRET FILE x0.71) = 6.6.",
+    "sources": [
+     "https://gtascoop.com/guides/gta-6-gliding-man/",
+     "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg",
+     "https://gameta.gg/gta6/guides/gliding-man/",
+     "https://enmnews.com/2026/12/08/gta-6-players-chase-bizarre-tower-mystery"
+    ]
+   },
+   {
+    "format": "SECRET FILE",
+    "source": "guides (re-rated)",
+    "idea": "UFO questline ending: the base south of Hamlet off the Shoeless Keys road, the dream code, milk into the machine, carry the alien out for permanent Health, Stamina and Focus",
+    "demand": 8,
+    "edge": 6,
+    "payoff": 9,
+    "retention": 8,
+    "visual": 5,
+    "confidence": 7,
+    "score": 7.2,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Edge 6: every guide covers it the same way (rated edge 6 on Dec 7 too); SECRET FILE -0.5.",
+    "sources": [
+     "https://conquestcapped.com/guides/gta-6/ufo-alien/",
+     "https://gamertagmythras.com/blog/gta-6/gta-6-easter-eggs-secrets"
+    ]
+   },
+   {
+    "format": "EASTER EGG",
+    "source": "guides (re-rated)",
+    "idea": "Mount Kalaga: take a hiker's flag to the summit eagle spot for fireworks",
+    "demand": 6,
+    "edge": 6,
+    "payoff": 6,
+    "retention": 7,
+    "visual": 5,
+    "confidence": 7,
+    "score": 6.2,
+    "angle": "",
+    "chosen": false,
+    "why_not": "Edge 6, score under 7.",
+    "sources": [
+     "https://gamerpillar.com/gta-6-how-to-get-secret-fireworks-easter-egg/",
+     "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-secret-fireworks-easter-egg-mount-kalaga/"
+    ]
+   }
+  ],
+  "note": "No reel: nothing passed the gate. Special sources researched first (today's Kick clips: nothing usable; finds under 48 h: the god-mode glitch and the radio-voice lead each have one source). Arms waiting: ending=follow, structure=steps. Voice: Chatterbox (trial slot unused)."
  }
 ]
