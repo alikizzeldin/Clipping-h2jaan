@@ -1,6 +1,6 @@
 {
  "version": 1,
- "metrics_checked_at": "2026-12-09T07:09:24+00:00",
+ "metrics_checked_at": "2026-12-10T20:45:29+00:00",
  "published": {
   "auto_138529992_1794999955": {
    "video_id": "6afd8ac727a97c2bc6371f9c",
@@ -1079,7 +1079,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/Df70dRIHKjV/",
-   "views": 13,
+   "views": 14,
    "likes": 1,
    "comments": 0,
    "ig": {
@@ -1313,7 +1313,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/Df-m8qHDlxC/",
-   "views": 8,
+   "views": 9,
    "likes": 1,
    "comments": 0,
    "ig": {
@@ -2088,7 +2088,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgLPxZ2zVp1/",
-   "views": 97,
+   "views": 99,
    "likes": 1,
    "comments": 0,
    "ig": {
@@ -2383,7 +2383,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgQZx-dAQUY/",
-   "views": 1007,
+   "views": 1008,
    "likes": 14,
    "comments": 0,
    "ig": {
@@ -2567,7 +2567,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgTY-6Thda6/",
-   "views": 1009,
+   "views": 1011,
    "likes": 17,
    "comments": 0,
    "ig": {
@@ -3009,7 +3009,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgbGKXGxSZY/",
-   "views": 1044,
+   "views": 1046,
    "likes": 10,
    "comments": 0,
    "ig": {
@@ -3413,7 +3413,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgnFBLYPgM-/",
-   "views": 1081,
+   "views": 1083,
    "likes": 24,
    "comments": 0,
    "ig": {
@@ -3451,7 +3451,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/DgnlNyxOLly/",
-   "views": 988,
+   "views": 992,
    "likes": 11,
    "comments": 0,
    "ig": {
@@ -3489,7 +3489,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/Dgn_q_AB9EC/",
-   "views": 1018,
+   "views": 1022,
    "likes": 10,
    "comments": 0,
    "ig": {
@@ -3635,7 +3635,7 @@
    "status": "sent",
    "instagram_status": "sent",
    "instagram_link": "https://www.instagram.com/reel/Dgro5VMhnOe/",
-   "views": 907,
+   "views": 910,
    "likes": 10,
    "comments": 1,
    "ig": {
@@ -3708,7 +3708,7 @@
    "status": "sent",
    "instagram_status": "error",
    "instagram_error": "It looks like Buffer has lost the authorization to post to Facebook. No need to worry, though!",
-   "views": 39,
+   "views": 72,
    "likes": 0,
    "comments": 0
   },
@@ -3734,7 +3734,10 @@
    "instagram_title": "RDR2's spider mystery might be in GTA 6 🕷️",
    "status": "sent",
    "instagram_status": "error",
-   "instagram_error": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
+   "instagram_error": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.",
+   "views": 1107,
+   "likes": 11,
+   "comments": 0
   }
  },
  "skipped": {

@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-09T07:09:24+00:00",
+ "updated_at": "2026-12-10T20:45:29+00:00",
  "fair": "narrated",
- "reels": 65,
+ "reels": 66,
  "measured": 64,
  "median": {
   "ig_views": 1273.5,
   "ig_reach": 1099.0,
   "watched_pct": 35.0,
   "actions_per_k": 32.6,
-  "yt_views": 1008
+  "yt_views": 1009.5
  },
  "weeks": [
   {
@@ -409,27 +409,27 @@
  "yt_by": {
   "series": [
    {
-    "group": "SECRET FILE",
-    "reels": 10,
-    "median": 1024.5,
-    "vs_rest": 1.04
+    "group": "EASTER EGG",
+    "reels": 6,
+    "median": 1030.5,
+    "vs_rest": 1.02
    },
    {
-    "group": "EASTER EGG",
-    "reels": 5,
-    "median": 1017,
-    "vs_rest": 1.01
+    "group": "SECRET FILE",
+    "reels": 10,
+    "median": 1025.5,
+    "vs_rest": 1.03
    },
    {
     "group": "DON'T MISS",
     "reels": 6,
-    "median": 1003.0,
+    "median": 1005.0,
     "vs_rest": 1.0
    },
    {
     "group": "MONEY FILE",
     "reels": 4,
-    "median": 571.0,
+    "median": 572.0,
     "vs_rest": 0.57
    },
    {
@@ -441,8 +441,8 @@
    {
     "group": "GTA 6 NEWS",
     "reels": 2,
-    "median": 28.0,
-    "vs_rest": 0.03
+    "median": 44.5,
+    "vs_rest": 0.04
    }
   ],
   "hook_shape": [
@@ -454,14 +454,14 @@
    },
    {
     "group": "other",
-    "reels": 11,
-    "median": 1008,
-    "vs_rest": 1.0
+    "reels": 12,
+    "median": 1015.0,
+    "vs_rest": 1.01
    },
    {
     "group": "money",
     "reels": 7,
-    "median": 1007,
+    "median": 1008,
     "vs_rest": 0.99
    },
    {
@@ -487,40 +487,40 @@
    {
     "group": "26–30s",
     "reels": 26,
-    "median": 1008.5,
-    "vs_rest": 1.11
+    "median": 1009.5,
+    "vs_rest": 1.05
    },
    {
     "group": "over 30s",
-    "reels": 2,
-    "median": 459.0,
-    "vs_rest": 0.45
+    "reels": 3,
+    "median": 910,
+    "vs_rest": 0.9
    }
   ],
   "slot": [
    {
     "group": "11–15 UTC",
     "reels": 6,
-    "median": 1049.5,
+    "median": 1050.5,
     "vs_rest": 1.04
    },
    {
     "group": "20–24 UTC",
     "reels": 6,
     "median": 1044.0,
-    "vs_rest": 1.06
+    "vs_rest": 1.04
    },
    {
     "group": "15–20 UTC",
     "reels": 11,
     "median": 984,
-    "vs_rest": 0.97
+    "vs_rest": 0.96
    },
    {
     "group": "07–11 UTC",
-    "reels": 8,
-    "median": 471.5,
-    "vs_rest": 0.46
+    "reels": 9,
+    "median": 910,
+    "vs_rest": 0.89
    }
   ]
  },
@@ -537,7 +537,7 @@
   {
    "experiment": "ending",
    "arm": "loop",
-   "reels": 2,
+   "reels": 3,
    "measured": 2,
    "ig_views": 786.0,
    "watched_pct": 40.5,
@@ -555,7 +555,7 @@
   {
    "experiment": "structure",
    "arm": "countdown",
-   "reels": 2,
+   "reels": 3,
    "measured": 2,
    "ig_views": 786.0,
    "watched_pct": 40.5,
@@ -873,7 +873,7 @@
     "ending": "loop",
     "structure": "countdown"
    },
-   "yt_views": 907,
+   "yt_views": 910,
    "yt_likes": 10,
    "ig_measured": true,
    "ig_views": 146,
@@ -1043,7 +1043,7 @@
     "ending": "question",
     "structure": "payoff_first"
    },
-   "yt_views": 1018,
+   "yt_views": 1022,
    "yt_likes": 10,
    "ig_measured": true,
    "ig_views": 1608,
@@ -1771,7 +1771,7 @@
    "slot": "15–20 UTC",
    "rating": 7.8,
    "experiment": {},
-   "yt_views": 97,
+   "yt_views": 99,
    "yt_likes": 1,
    "ig_measured": true,
    "ig_views": 1572,
@@ -2035,7 +2035,7 @@
    "slot": "15–20 UTC",
    "rating": 7.8,
    "experiment": {},
-   "yt_views": 1007,
+   "yt_views": 1008,
    "yt_likes": 14,
    "ig_measured": true,
    "ig_views": 828,
@@ -2200,7 +2200,7 @@
    "slot": "20–24 UTC",
    "rating": 7.2,
    "experiment": {},
-   "yt_views": 1009,
+   "yt_views": 1011,
    "yt_likes": 17,
    "ig_measured": true,
    "ig_views": 816,
@@ -2596,7 +2596,7 @@
    "slot": "20–24 UTC",
    "rating": 7.4,
    "experiment": {},
-   "yt_views": 1044,
+   "yt_views": 1046,
    "yt_likes": 10,
    "ig_measured": true,
    "ig_views": 154,
@@ -2959,7 +2959,7 @@
    "slot": "11–15 UTC",
    "rating": 8.25,
    "experiment": {},
-   "yt_views": 1081,
+   "yt_views": 1083,
    "yt_likes": 24,
    "ig_measured": true,
    "ig_views": 625,
@@ -2995,7 +2995,7 @@
     "ending": "follow",
     "structure": "steps"
    },
-   "yt_views": 988,
+   "yt_views": 992,
    "yt_likes": 11,
    "ig_measured": true,
    "ig_views": 157,
@@ -3031,7 +3031,7 @@
     "ending": "question",
     "structure": "payoff_first"
    },
-   "yt_views": 1018,
+   "yt_views": 1022,
    "yt_likes": 10,
    "ig_measured": true,
    "ig_views": 1608,
@@ -3175,7 +3175,7 @@
     "ending": "loop",
     "structure": "countdown"
    },
-   "yt_views": 907,
+   "yt_views": 910,
    "yt_likes": 10,
    "ig_measured": true,
    "ig_views": 146,
@@ -3247,8 +3247,44 @@
     "ending": "question",
     "structure": "payoff_first"
    },
-   "yt_views": 39,
+   "yt_views": 72,
    "yt_likes": 0,
+   "ig_measured": false,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": null,
+   "ig_comments": null,
+   "ig_shares": null,
+   "ig_saves": null,
+   "ig_avg_watch": null,
+   "watched_pct": null,
+   "actions_per_k": null
+  },
+  {
+   "id": "reel_067",
+   "episode": 67,
+   "folder": "067-spider-mystery",
+   "posted": "2026-12-09T09:18:27+00:00",
+   "title": "RDR2's spider mystery might be in GTA 6 🕷️",
+   "series": "EASTER EGG",
+   "kind": "secret",
+   "look": "leonida-frontier-wire",
+   "novelty": "useful (7–8)",
+   "voice": "elevenlabs",
+   "hook": "RDR2's spider mystery might continue in GTA 6.",
+   "hook_words": 8,
+   "hook_shape": "other",
+   "words": 76,
+   "duration": 31.6,
+   "length": "over 30s",
+   "slot": "07–11 UTC",
+   "rating": 7.5,
+   "experiment": {
+    "ending": "loop",
+    "structure": "countdown"
+   },
+   "yt_views": 1107,
+   "yt_likes": 11,
    "ig_measured": false,
    "ig_views": null,
    "ig_reach": null,

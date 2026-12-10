@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T07:09:24+00:00",
- "measured_clips": 53,
+ "updated_at": "2026-12-10T20:45:29+00:00",
+ "measured_clips": 54,
  "needed_clips": 8,
  "rules": [
   {
@@ -11,8 +11,8 @@
    "text": "Clips from maherco usually get fewer views than the rest",
    "evidence": {
     "clips": 4,
-    "avg_views": 10,
-    "baseline": 94
+    "avg_views": 12,
+    "baseline": 96
    },
    "created_at": "2026-11-26T13:10:38+00:00"
   },
@@ -23,8 +23,8 @@
    "factor": 1.6,
    "text": "Clips from gta6fied usually get more views than the rest",
    "evidence": {
-    "clips": 31,
-    "avg_views": 1008,
+    "clips": 32,
+    "avg_views": 1010,
     "baseline": 12
    },
    "created_at": "2026-11-23T23:09:44+00:00"
@@ -36,9 +36,9 @@
    "factor": 0.6,
    "text": "Clips that are 30–60s usually get fewer views",
    "evidence": {
-    "clips": 26,
+    "clips": 27,
     "avg_views": 12,
-    "baseline": 1009
+    "baseline": 1011
    },
    "created_at": "2026-11-26T13:10:38+00:00"
   },
@@ -50,7 +50,7 @@
    "text": "Clips that are under 30s usually get more views",
    "evidence": {
     "clips": 27,
-    "avg_views": 1009,
+    "avg_views": 1011,
     "baseline": 12
    },
    "created_at": "2026-11-26T13:10:38+00:00"
@@ -64,7 +64,7 @@
    "evidence": {
     "clips": 6,
     "avg_views": 42,
-    "baseline": 82
+    "baseline": 88
    },
    "created_at": "2026-12-07T13:10:16+00:00"
   },
@@ -77,7 +77,7 @@
    "evidence": {
     "clips": 3,
     "avg_views": 7,
-    "baseline": 88
+    "baseline": 94
    },
    "created_at": "2026-11-24T21:09:05+00:00"
   },
@@ -90,7 +90,7 @@
    "evidence": {
     "clips": 3,
     "avg_views": 7,
-    "baseline": 88
+    "baseline": 94
    },
    "created_at": "2026-11-24T21:09:05+00:00"
   },
@@ -102,8 +102,8 @@
    "text": "Clips in Arabic usually get fewer views",
    "evidence": {
     "clips": 7,
-    "avg_views": 13,
-    "baseline": 135
+    "avg_views": 14,
+    "baseline": 173
    },
    "created_at": "2026-12-02T01:18:08+00:00"
   }
