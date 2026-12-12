@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T20:45:29+00:00",
+ "updated_at": "2026-12-12T04:05:44+00:00",
  "fair": "narrated",
  "reels": 66,
  "measured": 64,
@@ -8,7 +8,7 @@
   "ig_reach": 1099.0,
   "watched_pct": 35.0,
   "actions_per_k": 32.6,
-  "yt_views": 1009.5
+  "yt_views": 1011.0
  },
  "weeks": [
   {
@@ -417,14 +417,14 @@
    {
     "group": "SECRET FILE",
     "reels": 10,
-    "median": 1025.5,
+    "median": 1026.5,
     "vs_rest": 1.03
    },
    {
     "group": "DON'T MISS",
     "reels": 6,
-    "median": 1005.0,
-    "vs_rest": 1.0
+    "median": 1005.5,
+    "vs_rest": 0.99
    },
    {
     "group": "MONEY FILE",
@@ -441,8 +441,8 @@
    {
     "group": "GTA 6 NEWS",
     "reels": 2,
-    "median": 44.5,
-    "vs_rest": 0.04
+    "median": 56.5,
+    "vs_rest": 0.06
    }
   ],
   "hook_shape": [
@@ -455,7 +455,7 @@
    {
     "group": "other",
     "reels": 12,
-    "median": 1015.0,
+    "median": 1017.0,
     "vs_rest": 1.01
    },
    {
@@ -473,8 +473,8 @@
    {
     "group": "news",
     "reels": 3,
-    "median": 82,
-    "vs_rest": 0.08
+    "median": 96,
+    "vs_rest": 0.09
    }
   ],
   "length": [
@@ -487,13 +487,13 @@
    {
     "group": "26–30s",
     "reels": 26,
-    "median": 1009.5,
+    "median": 1011.0,
     "vs_rest": 1.05
    },
    {
     "group": "over 30s",
     "reels": 3,
-    "median": 910,
+    "median": 915,
     "vs_rest": 0.9
    }
   ],
@@ -501,7 +501,7 @@
    {
     "group": "11–15 UTC",
     "reels": 6,
-    "median": 1050.5,
+    "median": 1051.5,
     "vs_rest": 1.04
    },
    {
@@ -519,8 +519,8 @@
    {
     "group": "07–11 UTC",
     "reels": 9,
-    "median": 910,
-    "vs_rest": 0.89
+    "median": 915,
+    "vs_rest": 0.9
    }
   ]
  },
@@ -837,7 +837,7 @@
     "ending": "question",
     "structure": "payoff_first"
    },
-   "yt_views": 2,
+   "yt_views": 3,
    "yt_likes": 1,
    "ig_measured": true,
    "ig_views": 142,
@@ -873,7 +873,7 @@
     "ending": "loop",
     "structure": "countdown"
    },
-   "yt_views": 910,
+   "yt_views": 915,
    "yt_likes": 10,
    "ig_measured": true,
    "ig_views": 146,
@@ -1043,7 +1043,7 @@
     "ending": "question",
     "structure": "payoff_first"
    },
-   "yt_views": 1022,
+   "yt_views": 1025,
    "yt_likes": 10,
    "ig_measured": true,
    "ig_views": 1608,
@@ -1342,7 +1342,7 @@
    "slot": "07–11 UTC",
    "rating": 8.1,
    "experiment": {},
-   "yt_views": 10,
+   "yt_views": 13,
    "yt_likes": 0,
    "ig_measured": true,
    "ig_views": 1333,
@@ -2002,7 +2002,7 @@
    "slot": "11–15 UTC",
    "rating": 7.3,
    "experiment": {},
-   "yt_views": 1112,
+   "yt_views": 1113,
    "yt_likes": 33,
    "ig_measured": true,
    "ig_views": 1470,
@@ -2200,7 +2200,7 @@
    "slot": "20–24 UTC",
    "rating": 7.2,
    "experiment": {},
-   "yt_views": 1011,
+   "yt_views": 1013,
    "yt_likes": 17,
    "ig_measured": true,
    "ig_views": 816,
@@ -2266,7 +2266,7 @@
    "slot": "11–15 UTC",
    "rating": 7.4,
    "experiment": {},
-   "yt_views": 1158,
+   "yt_views": 1161,
    "yt_likes": 17,
    "ig_measured": true,
    "ig_views": 1424,
@@ -2596,7 +2596,7 @@
    "slot": "20–24 UTC",
    "rating": 7.4,
    "experiment": {},
-   "yt_views": 1046,
+   "yt_views": 1047,
    "yt_likes": 10,
    "ig_measured": true,
    "ig_views": 154,
@@ -2629,7 +2629,7 @@
    "slot": "07–11 UTC",
    "rating": 8.7,
    "experiment": {},
-   "yt_views": 1056,
+   "yt_views": 1057,
    "yt_likes": 13,
    "ig_measured": true,
    "ig_views": 1305,
@@ -2761,7 +2761,7 @@
    "slot": "07–11 UTC",
    "rating": 8.2,
    "experiment": {},
-   "yt_views": 1007,
+   "yt_views": 1008,
    "yt_likes": 9,
    "ig_measured": true,
    "ig_views": 153,
@@ -2827,7 +2827,7 @@
    "slot": "15–20 UTC",
    "rating": 7.85,
    "experiment": {},
-   "yt_views": 1008,
+   "yt_views": 1009,
    "yt_likes": 13,
    "ig_measured": true,
    "ig_views": 470,
@@ -2959,7 +2959,7 @@
    "slot": "11–15 UTC",
    "rating": 8.25,
    "experiment": {},
-   "yt_views": 1083,
+   "yt_views": 1085,
    "yt_likes": 24,
    "ig_measured": true,
    "ig_views": 625,
@@ -2995,8 +2995,8 @@
     "ending": "follow",
     "structure": "steps"
    },
-   "yt_views": 992,
-   "yt_likes": 11,
+   "yt_views": 993,
+   "yt_likes": 12,
    "ig_measured": true,
    "ig_views": 157,
    "ig_reach": 135,
@@ -3031,7 +3031,7 @@
     "ending": "question",
     "structure": "payoff_first"
    },
-   "yt_views": 1022,
+   "yt_views": 1025,
    "yt_likes": 10,
    "ig_measured": true,
    "ig_views": 1608,
@@ -3139,7 +3139,7 @@
     "ending": "question",
     "structure": "payoff_first"
    },
-   "yt_views": 2,
+   "yt_views": 3,
    "yt_likes": 1,
    "ig_measured": true,
    "ig_views": 142,
@@ -3175,7 +3175,7 @@
     "ending": "loop",
     "structure": "countdown"
    },
-   "yt_views": 910,
+   "yt_views": 915,
    "yt_likes": 10,
    "ig_measured": true,
    "ig_views": 146,
@@ -3247,7 +3247,7 @@
     "ending": "question",
     "structure": "payoff_first"
    },
-   "yt_views": 72,
+   "yt_views": 96,
    "yt_likes": 0,
    "ig_measured": false,
    "ig_views": null,
@@ -3283,7 +3283,7 @@
     "ending": "loop",
     "structure": "countdown"
    },
-   "yt_views": 1107,
+   "yt_views": 1112,
    "yt_likes": 11,
    "ig_measured": false,
    "ig_views": null,
